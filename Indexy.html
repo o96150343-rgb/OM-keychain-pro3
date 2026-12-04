@@ -1,0 +1,2432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#070a0f" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="manifest.json" />
+  <title>micro:bit V2 Studio</title>
+  <style>
+    /* ============================================================
+       MICRO:BIT V2 STUDIO — STEALTH COCKPIT DESIGN SYSTEM
+       Zero external fonts, zero CDNs, 100% offline-ready CSS
+       ============================================================ */
+    :root {
+      --bg: #070a0f;
+      --card: rgba(17, 23, 34, 0.78);
+      --card-solid: #111722;
+      --surface: rgba(255, 255, 255, 0.045);
+      --surface-hover: rgba(255, 255, 255, 0.085);
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.14);
+
+      --cyan: #38bdf8;
+      --cyan-soft: rgba(56, 189, 248, 0.15);
+      --emerald: #34d399;
+      --emerald-soft: rgba(52, 211, 153, 0.15);
+      --amber: #fbbf24;
+      --amber-soft: rgba(251, 191, 36, 0.15);
+      --crimson: #f43f5e;
+      --crimson-soft: rgba(244, 63, 94, 0.16);
+
+      --text: #f1f5f9;
+      --text-dim: #94a3b8;
+      --text-muted: #64748b;
+
+      --radius-xl: 20px;
+      --radius-lg: 14px;
+      --radius-md: 11px;
+      --radius-pill: 999px;
+
+      --spring: cubic-bezier(0.22, 1, 0.36, 1);
+      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      min-height: 100%;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 15% 0%, rgba(56, 189, 248, 0.09) 0%, transparent 45%),
+        radial-gradient(circle at 85% 12%, rgba(52, 211, 153, 0.06) 0%, transparent 40%);
+      color: var(--text);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      line-height: 1.4;
+    }
+
+    body {
+      padding:
+        calc(14px + env(safe-area-inset-top, 0px))
+        calc(14px + env(safe-area-inset-right, 0px))
+        calc(36px + env(safe-area-inset-bottom, 0px))
+        calc(14px + env(safe-area-inset-left, 0px));
+    }
+
+    .app {
+      width: 100%;
+      max-width: 500px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    /* ============================================================
+       GLASS CARDS & SECTION HEADERS
+       ============================================================ */
+    .card {
+      background: var(--card);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      transition: border-color 0.25s var(--spring);
+    }
+
+    .card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card-title .accent-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 8px var(--cyan);
+    }
+
+    .card-meta {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--text-muted);
+    }
+
+    /* ============================================================
+       THEFT ALERT BANNER (PULSING CRIMSON)
+       ============================================================ */
+    .alert-banner {
+      display: none;
+      position: sticky;
+      top: calc(10px + env(safe-area-inset-top, 0px));
+      z-index: 90;
+      background: linear-gradient(135deg, rgba(244, 63, 94, 0.96), rgba(159, 18, 57, 0.96));
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: var(--radius-xl);
+      padding: 16px;
+      box-shadow: 0 14px 36px rgba(244, 63, 94, 0.45);
+      animation: alertPulse 0.75s ease-in-out infinite alternate;
+    }
+
+    .alert-banner.active {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      align-items: center;
+      text-align: center;
+    }
+
+    @keyframes alertPulse {
+      from { box-shadow: 0 8px 22px rgba(244, 63, 94, 0.35); }
+      to   { box-shadow: 0 12px 40px rgba(244, 63, 94, 0.75); }
+    }
+
+    .alert-title {
+      font-size: 0.95rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: #ffffff;
+    }
+
+    .alert-reason {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      background: rgba(0, 0, 0, 0.3);
+      color: #ffe4e6;
+    }
+
+    .btn-silence {
+      width: 100%;
+      padding: 13px 16px;
+      border: none;
+      border-radius: var(--radius-lg);
+      background: #070a0f;
+      color: #ffffff;
+      font-size: 0.88rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      transition: transform 0.16s var(--spring), background 0.2s;
+    }
+
+    .btn-silence:active {
+      transform: scale(0.97);
+      background: #1e293b;
+    }
+
+    /* ============================================================
+       TOP COMPACT HEADER
+       ============================================================ */
+    .header-card {
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+    }
+
+    .brand-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.2), rgba(52, 211, 153, 0.12));
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      display: grid;
+      place-items: center;
+      color: var(--cyan);
+      flex-shrink: 0;
+    }
+
+    .brand-info {
+      min-width: 0;
+    }
+
+    .brand-name {
+      margin: 0;
+      font-size: 1.02rem;
+      font-weight: 750;
+      letter-spacing: -0.01em;
+      color: #ffffff;
+      line-height: 1.2;
+    }
+
+    .status-line {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 2px;
+      font-size: 0.74rem;
+      color: var(--text-dim);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--text-muted);
+      flex-shrink: 0;
+      transition: background 0.25s, box-shadow 0.25s;
+    }
+
+    .status-dot.connecting {
+      background: var(--amber);
+      box-shadow: 0 0 8px var(--amber);
+      animation: pulseDot 0.8s infinite;
+    }
+
+    .status-dot.connected {
+      background: var(--emerald);
+      box-shadow: 0 0 9px var(--emerald);
+    }
+
+    .status-dot.demo {
+      background: var(--cyan);
+      box-shadow: 0 0 9px var(--cyan);
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+
+    .icon-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-dim);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: transform 0.16s var(--spring), background 0.2s, color 0.2s, border-color 0.2s;
+    }
+
+    .icon-btn:hover {
+      background: var(--surface-hover);
+      color: var(--text);
+    }
+
+    .icon-btn:active {
+      transform: scale(0.92);
+    }
+
+    .icon-btn.active {
+      color: var(--cyan);
+      border-color: rgba(56, 189, 248, 0.45);
+      background: var(--cyan-soft);
+    }
+
+    .header-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-connect {
+      flex: 1;
+      height: 40px;
+      padding: 0 16px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.22), rgba(56, 189, 248, 0.08));
+      color: #ffffff;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: transform 0.16s var(--spring), background 0.2s, border-color 0.2s;
+    }
+
+    .btn-connect:active {
+      transform: scale(0.97);
+    }
+
+    .btn-connect.connected {
+      border-color: rgba(244, 63, 94, 0.45);
+      background: linear-gradient(135deg, rgba(244, 63, 94, 0.22), rgba(244, 63, 94, 0.08));
+      color: #fecdd3;
+    }
+
+    .demo-pill {
+      height: 40px;
+      padding: 0 12px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-dim);
+      font-size: 0.76rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      cursor: pointer;
+      user-select: none;
+      transition: border-color 0.2s, color 0.2s, background 0.2s;
+    }
+
+    .demo-pill.active {
+      border-color: rgba(56, 189, 248, 0.45);
+      background: var(--cyan-soft);
+      color: var(--cyan);
+    }
+
+    /* ============================================================
+       SMOOTH iOS / COCKPIT TOGGLE SWITCH
+       ============================================================ */
+    .switch {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .switch input {
+      position: absolute;
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .switch-track {
+      position: relative;
+      width: 44px;
+      height: 25px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: background 0.28s var(--spring), border-color 0.28s var(--spring);
+      flex-shrink: 0;
+    }
+
+    .switch-track::after {
+      content: "";
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      width: 19px;
+      height: 19px;
+      border-radius: 50%;
+      background: #cbd5e1;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+      transition: transform 0.28s var(--spring), background 0.25s;
+    }
+
+    .switch input:checked + .switch-track {
+      background: rgba(56, 189, 248, 0.32);
+      border-color: rgba(56, 189, 248, 0.6);
+    }
+
+    .switch input:checked + .switch-track::after {
+      transform: translateX(19px);
+      background: var(--cyan);
+    }
+
+    .switch.emerald input:checked + .switch-track {
+      background: rgba(52, 211, 153, 0.3);
+      border-color: rgba(52, 211, 153, 0.6);
+    }
+    .switch.emerald input:checked + .switch-track::after {
+      background: var(--emerald);
+    }
+
+    .switch.crimson input:checked + .switch-track {
+      background: rgba(244, 63, 94, 0.32);
+      border-color: rgba(244, 63, 94, 0.65);
+    }
+    .switch.crimson input:checked + .switch-track::after {
+      background: var(--crimson);
+    }
+
+    .switch.sm .switch-track {
+      width: 36px;
+      height: 20px;
+    }
+    .switch.sm .switch-track::after {
+      width: 14px;
+      height: 14px;
+    }
+    .switch.sm input:checked + .switch-track::after {
+      transform: translateX(16px);
+    }
+
+    /* ============================================================
+       TELEMETRY STRIP (COMPACT 2x2 METRIC GRID)
+       ============================================================ */
+    .telemetry-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .metric {
+      background: rgba(7, 10, 15, 0.45);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 11px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: border-color 0.2s, transform 0.15s var(--spring);
+    }
+
+    .metric.tap {
+      cursor: pointer;
+    }
+
+    .metric.tap:active {
+      transform: scale(0.97);
+    }
+
+    .metric-label {
+      font-size: 0.68rem;
+      font-weight: 650;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .metric-val {
+      font-family: var(--font-mono);
+      font-size: 1.15rem;
+      font-weight: 750;
+      color: var(--text);
+      display: flex;
+      align-items: baseline;
+      gap: 4px;
+    }
+
+    .metric-val.cyan { color: var(--cyan); }
+    .metric-val.amber { color: var(--amber); }
+    .metric-val.emerald { color: var(--emerald); }
+
+    .metric-unit {
+      font-size: 0.68rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .metric-sub {
+      font-family: var(--font-mono);
+      font-size: 0.67rem;
+      color: var(--text-dim);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .bar-track {
+      width: 100%;
+      height: 4px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: var(--radius-pill);
+      transition: width 0.35s var(--spring);
+    }
+
+    .bar-fill.amber { background: linear-gradient(90deg, #f59e0b, #fbbf24); }
+    .bar-fill.emerald { background: linear-gradient(90deg, #10b981, #34d399); }
+
+    .toolbar-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+
+    .toolbar-left {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .chip-btn {
+      height: 32px;
+      padding: 0 11px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.75rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: transform 0.15s var(--spring), background 0.2s, border-color 0.2s;
+    }
+
+    .chip-btn:active {
+      transform: scale(0.95);
+    }
+
+    .chip-btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-strong);
+    }
+
+    .poll-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--text-dim);
+    }
+
+    /* ============================================================
+       CORE CONTROLS: 2x2 SWITCHES + SMOOTH SLIDERS
+       ============================================================ */
+    .switch-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .switch-tile {
+      background: rgba(7, 10, 15, 0.45);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      cursor: pointer;
+      user-select: none;
+      transition: border-color 0.22s var(--spring), background 0.22s;
+    }
+
+    .switch-tile.on {
+      border-color: rgba(56, 189, 248, 0.35);
+      background: rgba(56, 189, 248, 0.06);
+    }
+
+    .switch-tile.on.emerald {
+      border-color: rgba(52, 211, 153, 0.35);
+      background: rgba(52, 211, 153, 0.06);
+    }
+
+    .switch-tile.on.crimson {
+      border-color: rgba(244, 63, 94, 0.38);
+      background: rgba(244, 63, 94, 0.07);
+    }
+
+    .switch-meta {
+      min-width: 0;
+    }
+
+    .switch-name {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.2;
+    }
+
+    .switch-state {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .sliders-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .slider-row {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .slider-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      font-weight: 650;
+      color: var(--text-dim);
+    }
+
+    .slider-val {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: var(--radius-pill);
+      background: var(--surface);
+      color: var(--cyan);
+      border: 1px solid var(--border);
+    }
+
+    .slider-val.amber {
+      color: var(--amber);
+    }
+
+    input[type="range"].studio-range {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 6px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.1);
+      outline: none;
+      cursor: pointer;
+    }
+
+    input[type="range"].studio-range::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 3px solid var(--cyan);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+      transition: transform 0.16s var(--spring);
+    }
+
+    input[type="range"].studio-range.amber::-webkit-slider-thumb {
+      border-color: var(--amber);
+    }
+
+    input[type="range"].studio-range:active::-webkit-slider-thumb {
+      transform: scale(1.15);
+    }
+
+    /* ============================================================
+       SEGMENTED PILL CONTROLS (2-WAY & 3-WAY)
+       ============================================================ */
+    .segmented {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: 1fr;
+      padding: 3px;
+      border-radius: var(--radius-pill);
+      background: rgba(7, 10, 15, 0.65);
+      border: 1px solid var(--border);
+      gap: 3px;
+    }
+
+    .seg-btn {
+      height: 32px;
+      border: none;
+      border-radius: var(--radius-pill);
+      background: transparent;
+      color: var(--text-dim);
+      font-size: 0.75rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.22s var(--spring), color 0.22s, transform 0.12s;
+    }
+
+    .seg-btn:active {
+      transform: scale(0.96);
+    }
+
+    .seg-btn.active {
+      background: rgba(56, 189, 248, 0.2);
+      color: #ffffff;
+      box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.4);
+    }
+
+    .seg-btn.active.crimson {
+      background: rgba(244, 63, 94, 0.22);
+      box-shadow: inset 0 0 0 1px rgba(244, 63, 94, 0.45);
+    }
+
+    /* ============================================================
+       SECURITY & MODES PILL BUTTONS
+       ============================================================ */
+    .pill-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 9px;
+    }
+
+    .pill-grid.three {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .action-pill {
+      height: 42px;
+      padding: 0 12px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.8rem;
+      font-weight: 650;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: transform 0.15s var(--spring), background 0.2s, border-color 0.2s, color 0.2s;
+    }
+
+    .action-pill:active {
+      transform: scale(0.96);
+    }
+
+    .action-pill:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-strong);
+    }
+
+    .action-pill.active {
+      border-color: rgba(56, 189, 248, 0.55);
+      background: var(--cyan-soft);
+      color: #ffffff;
+    }
+
+    .action-pill.crimson {
+      border-color: rgba(244, 63, 94, 0.35);
+      background: rgba(244, 63, 94, 0.12);
+      color: #fda4af;
+    }
+
+    .action-pill.crimson.active {
+      background: rgba(244, 63, 94, 0.28);
+      border-color: var(--crimson);
+      color: #ffffff;
+    }
+
+    .action-pill.emerald {
+      border-color: rgba(52, 211, 153, 0.35);
+      background: rgba(52, 211, 153, 0.12);
+      color: #6ee7b7;
+    }
+
+    .action-pill.amber {
+      border-color: rgba(251, 191, 36, 0.32);
+      background: rgba(251, 191, 36, 0.1);
+      color: #fde68a;
+    }
+
+    .action-pill.stop-btn {
+      grid-column: span 2;
+      height: 44px;
+      border-color: rgba(52, 211, 153, 0.45);
+      background: linear-gradient(135deg, rgba(52, 211, 153, 0.2), rgba(16, 185, 129, 0.08));
+      color: #ffffff;
+      font-weight: 750;
+    }
+
+    .sub-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .text-link-btn {
+      background: none;
+      border: none;
+      padding: 4px 2px;
+      color: var(--text-dim);
+      font-size: 0.74rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      white-space: nowrap;
+    }
+
+    .text-link-btn:hover {
+      color: var(--crimson);
+    }
+
+    /* ============================================================
+       TYPING BAR & COLLAPSIBLE SERIAL DRAWER
+       ============================================================ */
+    .msg-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+
+    .msg-btns {
+      display: flex;
+      gap: 6px;
+      flex: 1;
+    }
+
+    .msg-btns .chip-btn {
+      flex: 1;
+      justify-content: center;
+      height: 36px;
+    }
+
+    .cmd-form {
+      display: flex;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .cmd-input {
+      flex: 1;
+      min-width: 0;
+      height: 42px;
+      padding: 0 14px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-strong);
+      background: rgba(7, 10, 15, 0.65);
+      color: #ffffff;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .cmd-input:focus {
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.14);
+    }
+
+    .cmd-input::placeholder {
+      color: var(--text-muted);
+      font-family: var(--font-sans);
+    }
+
+    .btn-send {
+      height: 42px;
+      padding: 0 18px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      background: var(--cyan-soft);
+      color: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.15s var(--spring), background 0.2s;
+    }
+
+    .btn-send:active {
+      transform: scale(0.95);
+    }
+
+    .drawer-toggle {
+      margin-top: 10px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 12px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      background: rgba(7, 10, 15, 0.4);
+      color: var(--text-dim);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      cursor: pointer;
+    }
+
+    .serial-drawer {
+      display: none;
+      margin-top: 8px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      background: #05070b;
+      overflow: hidden;
+    }
+
+    .serial-drawer.open {
+      display: block;
+    }
+
+    .serial-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 6px 10px;
+      border-bottom: 1px solid var(--border);
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      color: var(--text-muted);
+    }
+
+    .serial-log {
+      height: 110px;
+      overflow-y: auto;
+      padding: 8px 10px;
+      font-family: var(--font-mono);
+      font-size: 0.71rem;
+      line-height: 1.45;
+    }
+
+    .log-tx { color: var(--cyan); }
+    .log-rx { color: var(--emerald); }
+    .log-alert { color: var(--crimson); font-weight: 700; }
+    .log-sys { color: var(--amber); }
+    .log-ts { color: var(--text-muted); margin-right: 6px; }
+
+    /* ============================================================
+       64-ANIMATION COLLAPSIBLE VISUAL LED MATRIX PICKER
+       ============================================================ */
+    .collapse-btn {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: inherit;
+      cursor: pointer;
+    }
+
+    .chevron {
+      color: var(--text-dim);
+      transition: transform 0.25s var(--spring);
+    }
+
+    .chevron.open {
+      transform: rotate(180deg);
+    }
+
+    .anim-wrap {
+      display: none;
+      margin-top: 14px;
+    }
+
+    .anim-wrap.open {
+      display: block;
+    }
+
+    .anim-grid {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 7px;
+    }
+
+    @media (min-width: 440px) {
+      .anim-grid {
+        grid-template-columns: repeat(8, minmax(0, 1fr));
+      }
+    }
+
+    .anim-tile {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      padding: 6px 3px 5px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: rgba(7, 10, 15, 0.7);
+      cursor: pointer;
+      transition: transform 0.14s var(--spring), border-color 0.2s, background 0.2s;
+    }
+
+    .anim-tile:active {
+      transform: scale(0.92);
+    }
+
+    .anim-tile.active {
+      border-color: var(--cyan);
+      background: rgba(56, 189, 248, 0.14);
+    }
+
+    .led-5x5 {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 2px;
+      width: 32px;
+      height: 32px;
+    }
+
+    .led-dot {
+      border-radius: 2px;
+      background: rgba(255, 255, 255, 0.07);
+    }
+
+    .led-dot.on {
+      background: var(--crimson);
+      box-shadow: 0 0 4px rgba(244, 63, 94, 0.85);
+    }
+
+    .anim-tile.active .led-dot.on {
+      background: var(--cyan);
+      box-shadow: 0 0 5px rgba(56, 189, 248, 0.9);
+    }
+
+    .anim-idx {
+      font-family: var(--font-mono);
+      font-size: 0.58rem;
+      color: var(--text-muted);
+      line-height: 1;
+    }
+
+    .anim-tile.active .anim-idx {
+      color: var(--cyan);
+      font-weight: 700;
+    }
+
+    /* ============================================================
+       OFFLINE SAVE FOOTER
+       ============================================================ */
+    .footer-card {
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .footer-desc {
+      font-size: 0.73rem;
+      color: var(--text-dim);
+      line-height: 1.4;
+    }
+
+    .footer-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-dl-main {
+      height: 36px;
+      padding: 0 14px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(52, 211, 153, 0.45);
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.15s var(--spring);
+    }
+
+    .btn-dl-main:active {
+      transform: scale(0.96);
+    }
+
+    .btn-dl-sub {
+      height: 32px;
+      padding: 0 11px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-dim);
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      cursor: pointer;
+    }
+
+    .btn-dl-sub:active {
+      transform: scale(0.96);
+    }
+
+    /* ============================================================
+       SUBTLE TOAST NOTIFICATIONS
+       ============================================================ */
+    .toast-host {
+      position: fixed;
+      bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 200;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      pointer-events: none;
+      width: calc(100% - 32px);
+      max-width: 360px;
+      align-items: center;
+    }
+
+    .toast {
+      padding: 9px 15px;
+      border-radius: var(--radius-pill);
+      background: rgba(15, 23, 42, 0.94);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      font-size: 0.76rem;
+      font-weight: 600;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55);
+      animation: toastPop 0.22s var(--spring);
+      text-align: center;
+    }
+
+    .toast.ok { border-color: rgba(52, 211, 153, 0.5); color: var(--emerald); }
+    .toast.err { border-color: rgba(244, 63, 94, 0.55); color: #fda4af; }
+
+    @keyframes toastPop {
+      from { opacity: 0; transform: translateY(8px) scale(0.96); }
+      to   { opacity: 1; transform: translateY(0) scale(1); }
+    }
+  </style>
+</head>
+<body>
+  <main class="app">
+
+    <!-- ==========================================================
+         PULSING THEFT ALERT BANNER
+         ========================================================== -->
+    <div id="alertBanner" class="alert-banner" role="alert" aria-live="assertive">
+      <div class="alert-title">SECURITY ALERT TRIGGERED</div>
+      <div id="alertReason" class="alert-reason">ALERT:THEFT!</div>
+      <button id="btnSilenceDisarm" class="btn-silence" type="button">Silence &amp; Disarm</button>
+    </div>
+
+    <!-- ==========================================================
+         TOP COMPACT HEADER
+         ========================================================== -->
+    <header class="card header-card">
+      <div class="header-row">
+        <div class="brand">
+          <div class="brand-badge" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6.5 6.5l11 11L12 23V1l5.5 5.5-11 11"/>
+            </svg>
+          </div>
+          <div class="brand-info">
+            <h1 class="brand-name">micro:bit V2</h1>
+            <div class="status-line">
+              <span id="statusDot" class="status-dot"></span>
+              <span id="statusText">Offline</span>
+            </div>
+          </div>
+        </div>
+
+        <button id="btnFullscreen" class="icon-btn" type="button" title="Toggle Fullscreen (or tap empty space)" aria-label="Toggle Fullscreen">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="header-controls">
+        <button id="btnConnect" class="btn-connect" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6.5 6.5l11 11L12 23V1l5.5 5.5-11 11"/>
+          </svg>
+          <span id="btnConnectLabel">Connect</span>
+        </button>
+
+        <button id="btnScanAll" class="icon-btn" type="button" title="Scan All BLE Devices" aria-label="Scan All BLE Devices">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </button>
+
+        <label id="demoPill" class="demo-pill" title="Simulate connection offline">
+          <span>Demo</span>
+          <span class="switch sm">
+            <input id="chkDemo" type="checkbox" />
+            <span class="switch-track"></span>
+          </span>
+        </label>
+      </div>
+    </header>
+
+    <!-- ==========================================================
+         LIVE TELEMETRY STRIP
+         ========================================================== -->
+    <section class="card" aria-label="Live Telemetry">
+      <div class="card-head">
+        <h2 class="card-title"><span class="accent-dot"></span>Telemetry</h2>
+        <span id="guardMeta" class="card-meta">STANDBY</span>
+      </div>
+
+      <div class="telemetry-grid">
+        <div class="metric tap" data-cmd="/temp" title="Tap to read CPU temperature">
+          <div class="metric-label"><span>CPU Temp</span></div>
+          <div id="valTemp" class="metric-val cyan">--<span class="metric-unit">°C</span></div>
+          <div class="metric-sub">nRF52833 die</div>
+        </div>
+
+        <div class="metric tap" data-cmd="/light" title="Tap to read ambient light">
+          <div class="metric-label"><span>Light</span></div>
+          <div id="valLight" class="metric-val amber">--<span class="metric-unit">/255</span></div>
+          <div class="bar-track"><div id="barLight" class="bar-fill amber"></div></div>
+        </div>
+
+        <div class="metric tap" data-cmd="/miclvl" title="Tap to read mic level">
+          <div class="metric-label"><span>Mic Level</span></div>
+          <div id="valMic" class="metric-val emerald">--<span class="metric-unit">/255</span></div>
+          <div class="bar-track"><div id="barMic" class="bar-fill emerald"></div></div>
+        </div>
+
+        <div class="metric">
+          <div class="metric-label"><span>Link</span><span id="valPing">-- ms</span></div>
+          <div id="valLink" class="metric-val" style="font-size:0.9rem;">Idle</div>
+          <div id="valBytes" class="metric-sub">TX 0B · RX 0B</div>
+        </div>
+      </div>
+
+      <div class="toolbar-row">
+        <div class="toolbar-left">
+          <button class="chip-btn" data-cmd="/stat" type="button">Refresh</button>
+          <button class="chip-btn" data-cmd="/temp" type="button">Temp on LED</button>
+        </div>
+        <label class="poll-wrap">
+          <span>Auto-Poll (3s)</span>
+          <span class="switch sm emerald">
+            <input id="chkAutoPoll" type="checkbox" />
+            <span class="switch-track"></span>
+          </span>
+        </label>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         CORE CONTROLS CARD (4 CONSOLIDATED SWITCHES + 2 SLIDERS)
+         ========================================================== -->
+    <section class="card" aria-label="Core Controls">
+      <div class="card-head">
+        <h2 class="card-title"><span class="accent-dot"></span>Core Controls</h2>
+        <span class="card-meta">DIRECT SYNC</span>
+      </div>
+
+      <div class="switch-grid">
+        <!-- 1. Display Power Switch -->
+        <label id="tilePower" class="switch-tile on emerald">
+          <div class="switch-meta">
+            <div class="switch-name">Display</div>
+            <div id="lblPower" class="switch-state">ON</div>
+          </div>
+          <span class="switch emerald">
+            <input id="swPower" type="checkbox" checked />
+            <span class="switch-track"></span>
+          </span>
+        </label>
+
+        <!-- 2. Auto-Tilt Gyro Switch -->
+        <label id="tileGyro" class="switch-tile on">
+          <div class="switch-meta">
+            <div class="switch-name">Auto-Tilt</div>
+            <div id="lblGyro" class="switch-state">ON</div>
+          </div>
+          <span class="switch">
+            <input id="swGyro" type="checkbox" checked />
+            <span class="switch-track"></span>
+          </span>
+        </label>
+
+        <!-- 3. Animation Sound Switch -->
+        <label id="tileSound" class="switch-tile">
+          <div class="switch-meta">
+            <div class="switch-name">Anim Sound</div>
+            <div id="lblSound" class="switch-state">OFF</div>
+          </div>
+          <span class="switch">
+            <input id="swSound" type="checkbox" />
+            <span class="switch-track"></span>
+          </span>
+        </label>
+
+        <!-- 4. Phone Theft Siren Switch -->
+        <label id="tilePhoneAlert" class="switch-tile on crimson">
+          <div class="switch-meta">
+            <div class="switch-name">Phone Alert</div>
+            <div id="lblPhoneAlert" class="switch-state">ARMED</div>
+          </div>
+          <span class="switch crimson">
+            <input id="swPhoneAlert" type="checkbox" checked />
+            <span class="switch-track"></span>
+          </span>
+        </label>
+      </div>
+
+      <div class="sliders-stack">
+        <div class="slider-row">
+          <div class="slider-top">
+            <span>LED Brightness</span>
+            <span id="badgeBrt" class="slider-val amber">200</span>
+          </div>
+          <input id="rngBrt" class="studio-range amber" type="range" min="10" max="255" value="200" aria-label="LED Brightness" />
+        </div>
+
+        <div class="slider-row">
+          <div class="slider-top">
+            <span>Speaker Volume</span>
+            <span id="badgeVol" class="slider-val">160</span>
+          </div>
+          <input id="rngVol" class="studio-range" type="range" min="0" max="255" value="160" aria-label="Speaker Volume" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         SECURITY & GUARD CARD
+         ========================================================== -->
+    <section class="card" aria-label="Security and Guard">
+      <div class="card-head">
+        <h2 class="card-title"><span class="accent-dot" style="background:var(--crimson);box-shadow:0 0 8px var(--crimson);"></span>Security &amp; Guard</h2>
+        <span id="toneMeta" class="card-meta">TONE 1</span>
+      </div>
+
+      <div class="pill-grid">
+        <button id="btnArm" class="action-pill crimson" data-cmd="/arm" type="button">Arm Theft</button>
+        <button class="action-pill crimson" data-cmd="/siren" type="button">Trigger Siren</button>
+        <button class="action-pill amber" data-cmd="/clap" type="button">Clap Find</button>
+        <button id="btnStop" class="action-pill emerald" data-cmd="/stop" type="button">Stop / Disarm</button>
+      </div>
+
+      <div class="sub-row">
+        <div class="segmented" style="flex:1;" role="group" aria-label="Alarm Tone">
+          <button id="segAl1" class="seg-btn crimson active" data-al="1" type="button">Classic</button>
+          <button id="segAl2" class="seg-btn crimson" data-al="2" type="button">Pulse</button>
+          <button id="segAl3" class="seg-btn crimson" data-al="3" type="button">Max</button>
+        </div>
+        <button id="btnTestAlarm" class="text-link-btn" type="button">Test Phone Alarm</button>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         MODES, MESSAGES & TYPING BAR
+         ========================================================== -->
+    <section class="card" aria-label="Modes and Messages">
+      <div class="card-head">
+        <h2 class="card-title"><span class="accent-dot" style="background:var(--emerald);box-shadow:0 0 8px var(--emerald);"></span>Modes &amp; Messages</h2>
+        <span id="stepsMeta" class="card-meta">STEPS --</span>
+      </div>
+
+      <div class="pill-grid three">
+        <button class="action-pill" data-cmd="/normal" type="button">Normal</button>
+        <button class="action-pill" data-cmd="/next" type="button">Next</button>
+        <button class="action-pill" data-cmd="/m 3" type="button">Fade</button>
+        <button class="action-pill" data-cmd="/m 4" type="button">Blink</button>
+        <button class="action-pill" data-cmd="/m 7" type="button">Row Slide</button>
+        <button class="action-pill" data-cmd="/micon" type="button">Mic Rows</button>
+        <button class="action-pill" data-cmd="/micfill" type="button">Mic Fill</button>
+        <button class="action-pill" data-cmd="/steps" type="button">Steps</button>
+        <button class="action-pill" data-cmd="/bt" type="button">BT Beacon</button>
+      </div>
+
+      <div class="msg-row">
+        <div class="msg-btns">
+          <button class="chip-btn" data-cmd="/t1" type="button">Msg 1</button>
+          <button class="chip-btn" data-cmd="/t2" type="button">Msg 2</button>
+          <button class="chip-btn" data-cmd="/t3" type="button">Msg 3</button>
+        </div>
+        <div class="segmented" style="width:136px;" role="group" aria-label="Text Display Style">
+          <button id="segSlide" class="seg-btn active" data-txt="slide" type="button">Slide</button>
+          <button id="segDirect" class="seg-btn" data-txt="direct" type="button">Direct</button>
+        </div>
+      </div>
+
+      <form id="cmdForm" class="cmd-form" autocomplete="off">
+        <input id="cmdInput" class="cmd-input" type="text" placeholder="Type text or /command..." aria-label="Type text or command" />
+        <button class="btn-send" type="submit">Send</button>
+      </form>
+
+      <button id="btnSerialToggle" class="drawer-toggle" type="button">
+        <span>Serial Terminal</span>
+        <span id="serialToggleLbl">Expand</span>
+      </button>
+
+      <div id="serialDrawer" class="serial-drawer">
+        <div class="serial-head">
+          <span>UART LOG</span>
+          <button id="btnClearLog" class="text-link-btn" type="button" style="font-size:0.66rem;">Clear</button>
+        </div>
+        <div id="serialLog" class="serial-log" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         64-ANIMATION VISUAL LED MATRIX PICKER (COLLAPSIBLE)
+         ========================================================== -->
+    <section class="card" aria-label="64 Animation Picker">
+      <button id="btnAnimCollapse" class="collapse-btn" type="button" aria-expanded="false">
+        <span class="card-title"><span class="accent-dot" style="background:var(--amber);box-shadow:0 0 8px var(--amber);"></span>64 LED Animations</span>
+        <span style="display:inline-flex;align-items:center;gap:8px;">
+          <span id="animMeta" class="card-meta">#1</span>
+          <svg id="animChevron" class="chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9"/>
+          </svg>
+        </span>
+      </button>
+      <div id="animWrap" class="anim-wrap">
+        <div id="animGrid" class="anim-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         OFFLINE PWA SAVE FOOTER
+         ========================================================== -->
+    <footer class="card footer-card">
+      <div class="footer-top">
+        <div class="footer-desc">
+          <strong style="color:var(--text);">Offline App Export</strong><br />
+          Upload all 3 files to GitHub Pages once, then Add to Home Screen for 100% offline use.
+        </div>
+      </div>
+      <div class="footer-actions">
+        <button id="btnDlIndex" class="btn-dl-main" type="button">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Download index.html
+        </button>
+        <button id="btnDlSw" class="btn-dl-sub" type="button">Download sw.js</button>
+        <button id="btnDlManifest" class="btn-dl-sub" type="button">Download manifest.json</button>
+      </div>
+    </footer>
+
+  </main>
+
+  <div id="toastHost" class="toast-host" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ============================================================
+         CONSTANTS & 64 ANIMATION BITMASKS (FIRMWARE f0)
+         ============================================================ */
+      const UART_SERVICE_UUID = '6e400001-b5a3-f393-e0a9-e50e24dcca9e';
+      const UART_RX_FALLBACK  = '6e400002-b5a3-f393-e0a9-e50e24dcca9e';
+      const UART_TX_FALLBACK  = '6e400003-b5a3-f393-e0a9-e50e24dcca9e';
+      const CHUNK_SIZE = 20;
+      const CHUNK_DELAY_MS = 25;
+
+      const F0 = [
+        11533764,359903,412889,4539716,33080895,5214545,29332475,15557518,
+        15400949,15400394,328238,33391150,17857602,18154485,885184,27071321,
+        4681156,11184810,13516224,21658462,26061248,490816,25436618,18415044,
+        4329924,15700620,4685258,3276778,4553728,35464,4396956,141440,
+        4664298,11205969,29196753,4347332,32537631,4357252,2242696,15259182,
+        17043521,15728064,13394700,22348117,17180,15255086,32837983,9314375,
+        18732593,4543812,30044389,4684932,22740420,11524074,18312657,6584614,
+        25952355,15398446,18405233,4675012,15022222,21255237,33084991,22369631
+      ];
+
+      /* ============================================================
+         STATE
+         ============================================================ */
+      const state = {
+        device: null,
+        txChar: null,
+        rxChar: null,
+        connected: false,
+        connecting: false,
+        demo: false,
+        armed: false,
+        rxBuf: '',
+        txBytes: 0,
+        rxBytes: 0,
+        lastTxTs: 0,
+        activeAnim: 1,
+        vol: 160,
+        brt: 200,
+        alTone: 1,
+        txtMode: 'slide',
+        pollTimer: null,
+        volDebounce: null,
+        brtDebounce: null,
+        writeQueue: [],
+        writing: false,
+        // Audio Alarm
+        audioCtx: null,
+        alarmOn: false,
+        osc1: null,
+        osc2: null,
+        gain: null,
+        alarmTimer: null,
+        vibeTimer: null
+      };
+
+      const encoder = new TextEncoder();
+      const decoder = new TextDecoder();
+
+      /* ============================================================
+         DOM REFERENCES
+         ============================================================ */
+      const $ = (id) => document.getElementById(id);
+      const el = {
+        alertBanner: $('alertBanner'),
+        alertReason: $('alertReason'),
+        btnSilenceDisarm: $('btnSilenceDisarm'),
+        statusDot: $('statusDot'),
+        statusText: $('statusText'),
+        btnFullscreen: $('btnFullscreen'),
+        btnConnect: $('btnConnect'),
+        btnConnectLabel: $('btnConnectLabel'),
+        btnScanAll: $('btnScanAll'),
+        demoPill: $('demoPill'),
+        chkDemo: $('chkDemo'),
+        guardMeta: $('guardMeta'),
+        valTemp: $('valTemp'),
+        valLight: $('valLight'),
+        barLight: $('barLight'),
+        valMic: $('valMic'),
+        barMic: $('barMic'),
+        valPing: $('valPing'),
+        valLink: $('valLink'),
+        valBytes: $('valBytes'),
+        chkAutoPoll: $('chkAutoPoll'),
+        tilePower: $('tilePower'),
+        swPower: $('swPower'),
+        lblPower: $('lblPower'),
+        tileGyro: $('tileGyro'),
+        swGyro: $('swGyro'),
+        lblGyro: $('lblGyro'),
+        tileSound: $('tileSound'),
+        swSound: $('swSound'),
+        lblSound: $('lblSound'),
+        tilePhoneAlert: $('tilePhoneAlert'),
+        swPhoneAlert: $('swPhoneAlert'),
+        lblPhoneAlert: $('lblPhoneAlert'),
+        rngBrt: $('rngBrt'),
+        badgeBrt: $('badgeBrt'),
+        rngVol: $('rngVol'),
+        badgeVol: $('badgeVol'),
+        toneMeta: $('toneMeta'),
+        btnArm: $('btnArm'),
+        btnStop: $('btnStop'),
+        btnTestAlarm: $('btnTestAlarm'),
+        stepsMeta: $('stepsMeta'),
+        cmdForm: $('cmdForm'),
+        cmdInput: $('cmdInput'),
+        btnSerialToggle: $('btnSerialToggle'),
+        serialToggleLbl: $('serialToggleLbl'),
+        serialDrawer: $('serialDrawer'),
+        serialLog: $('serialLog'),
+        btnClearLog: $('btnClearLog'),
+        btnAnimCollapse: $('btnAnimCollapse'),
+        animChevron: $('animChevron'),
+        animWrap: $('animWrap'),
+        animGrid: $('animGrid'),
+        animMeta: $('animMeta'),
+        btnDlIndex: $('btnDlIndex'),
+        btnDlSw: $('btnDlSw'),
+        btnDlManifest: $('btnDlManifest'),
+        toastHost: $('toastHost')
+      };
+
+      /* ============================================================
+         HELPERS: HAPTICS, TOAST, LOG, SLEEP
+         ============================================================ */
+      function haptic(ms = 10) {
+        if (navigator.vibrate) {
+          try { navigator.vibrate(ms); } catch (e) {}
+        }
+      }
+
+      function sleep(ms) {
+        return new Promise((r) => setTimeout(r, ms));
+      }
+
+      function fmtBytes(n) {
+        return n < 1024 ? n + 'B' : (n / 1024).toFixed(1) + 'KB';
+      }
+
+      function clamp(n, min, max) {
+        return Math.max(min, Math.min(max, n));
+      }
+
+      function toast(msg, type = '') {
+        const d = document.createElement('div');
+        d.className = 'toast' + (type ? ' ' + type : '');
+        d.textContent = msg;
+        el.toastHost.appendChild(d);
+        setTimeout(() => {
+          d.style.opacity = '0';
+          d.style.transition = 'opacity 0.25s ease';
+          setTimeout(() => d.remove(), 260);
+        }, 2100);
+      }
+
+      function logLine(dir, text) {
+        const row = document.createElement('div');
+        const ts = new Date().toTimeString().slice(0, 8);
+        const cls = dir === 'TX' ? 'log-tx' : dir === 'ALERT' ? 'log-alert' : dir === 'SYS' ? 'log-sys' : 'log-rx';
+        const safe = String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+        row.innerHTML = `<span class="log-ts">${ts}</span><span class="${cls}">[${dir}] ${safe}</span>`;
+        el.serialLog.appendChild(row);
+        while (el.serialLog.children.length > 70) el.serialLog.removeChild(el.serialLog.firstChild);
+        el.serialLog.scrollTop = el.serialLog.scrollHeight;
+      }
+
+      /* ============================================================
+         FULLSCREEN TOGGLE (BUTTON + TAP EMPTY AREA)
+         ============================================================ */
+      function toggleFullscreen() {
+        const doc = document;
+        const isFs = !!(doc.fullscreenElement || doc.webkitFullscreenElement);
+        if (!isFs) {
+          const req = doc.documentElement.requestFullscreen || doc.documentElement.webkitRequestFullscreen;
+          if (req) {
+            Promise.resolve(req.call(doc.documentElement)).then(() => {
+              el.btnFullscreen.classList.add('active');
+              toast('Fullscreen ON');
+            }).catch(() => {});
+          }
+        } else {
+          const ex = doc.exitFullscreen || doc.webkitExitFullscreen;
+          if (ex) {
+            Promise.resolve(ex.call(doc)).then(() => {
+              el.btnFullscreen.classList.remove('active');
+              toast('Fullscreen OFF');
+            }).catch(() => {});
+          }
+        }
+      }
+
+      document.addEventListener('fullscreenchange', () => {
+        el.btnFullscreen.classList.toggle('active', !!document.fullscreenElement);
+      });
+
+      document.addEventListener('click', (e) => {
+        // Ignore clicks on any interactive element or actionable card
+        const interactive = e.target.closest(
+          'button, input, label, a, select, textarea, .metric.tap, .anim-tile, .serial-drawer, .alert-banner'
+        );
+        if (!interactive) {
+          haptic(8);
+          toggleFullscreen();
+        }
+      });
+
+      /* ============================================================
+         UI SYNC HELPERS
+         ============================================================ */
+      function syncConnectionUI() {
+        el.statusDot.className = 'status-dot';
+        el.btnConnect.classList.remove('connected');
+        el.demoPill.classList.toggle('active', state.demo);
+
+        if (state.demo) {
+          el.statusDot.classList.add('demo');
+          el.statusText.textContent = 'Demo · micro:bit V2';
+          el.btnConnectLabel.textContent = 'Connect';
+          el.valLink.textContent = 'Simulated';
+          return;
+        }
+        if (state.connecting) {
+          el.statusDot.classList.add('connecting');
+          el.statusText.textContent = 'Connecting...';
+          el.btnConnectLabel.textContent = 'Pairing...';
+          el.valLink.textContent = 'Pairing';
+          return;
+        }
+        if (state.connected && state.device) {
+          el.statusDot.classList.add('connected');
+          el.statusText.textContent = 'Connected · ' + (state.device.name || 'micro:bit');
+          el.btnConnect.classList.add('connected');
+          el.btnConnectLabel.textContent = 'Disconnect';
+          el.valLink.textContent = 'Active';
+          return;
+        }
+        el.statusText.textContent = 'Offline';
+        el.btnConnectLabel.textContent = 'Connect';
+        el.valLink.textContent = 'Idle';
+        el.valPing.textContent = '-- ms';
+      }
+
+      function setSwitchUI(swEl, tileEl, lblEl, on, onText = 'ON', offText = 'OFF') {
+        swEl.checked = !!on;
+        tileEl.classList.toggle('on', !!on);
+        lblEl.textContent = on ? onText : offText;
+      }
+
+      function setArmedUI(armed) {
+        state.armed = !!armed;
+        el.guardMeta.textContent = armed ? 'ARMED' : 'STANDBY';
+        el.guardMeta.style.color = armed ? 'var(--crimson)' : 'var(--text-muted)';
+        el.btnArm.classList.toggle('active', armed);
+      }
+
+      function setAlarmToneUI(n) {
+        state.alTone = n;
+        el.toneMeta.textContent = 'TONE ' + n;
+        document.querySelectorAll('[data-al]').forEach((b) => {
+          b.classList.toggle('active', parseInt(b.dataset.al, 10) === n);
+        });
+      }
+
+      function setTextModeUI(mode) {
+        state.txtMode = mode;
+        document.querySelectorAll('[data-txt]').forEach((b) => {
+          b.classList.toggle('active', b.dataset.txt === mode);
+        });
+      }
+
+      function setAnimUI(n) {
+        state.activeAnim = n;
+        el.animMeta.textContent = '#' + n;
+        const prev = el.animGrid.querySelector('.anim-tile.active');
+        if (prev) prev.classList.remove('active');
+        const next = el.animGrid.querySelector(`.anim-tile[data-anim="${n}"]`);
+        if (next) next.classList.add('active');
+      }
+
+      function updateBytesUI() {
+        el.valBytes.textContent = `TX ${fmtBytes(state.txBytes)} · RX ${fmtBytes(state.rxBytes)}`;
+      }
+
+      /* ============================================================
+         PHONE SPEAKER SIREN + VIBRATION ENGINE
+         ============================================================ */
+      function unlockAudio() {
+        try {
+          const AC = window.AudioContext || window.webkitAudioContext;
+          if (!AC) return null;
+          if (!state.audioCtx) state.audioCtx = new AC();
+          if (state.audioCtx.state === 'suspended') state.audioCtx.resume();
+          return state.audioCtx;
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function startPhoneAlarm(reason) {
+        el.alertReason.textContent = reason || 'ALERT:THEFT!';
+        el.alertBanner.classList.add('active');
+        if (state.alarmOn) return;
+        state.alarmOn = true;
+
+        const ctx = unlockAudio();
+        if (ctx) {
+          try {
+            const gain = ctx.createGain();
+            gain.gain.setValueAtTime(0.001, ctx.currentTime);
+            gain.connect(ctx.destination);
+
+            const o1 = ctx.createOscillator();
+            const o2 = ctx.createOscillator();
+            o1.type = 'sawtooth';
+            o2.type = 'square';
+            o1.connect(gain);
+            o2.connect(gain);
+            o1.start();
+            o2.start();
+
+            state.gain = gain;
+            state.osc1 = o1;
+            state.osc2 = o2;
+
+            let hi = true;
+            const pulse = () => {
+              if (!state.alarmOn || !state.audioCtx) return;
+              const t = state.audioCtx.currentTime;
+              state.osc1.frequency.setValueAtTime(hi ? 3400 : 2750, t);
+              state.osc2.frequency.setValueAtTime(hi ? 2750 : 3400, t);
+              state.gain.gain.cancelScheduledValues(t);
+              state.gain.gain.setValueAtTime(0.7, t);
+              state.gain.gain.setValueAtTime(0.7, t + 0.16);
+              state.gain.gain.linearRampToValueAtTime(0.03, t + 0.21);
+              hi = !hi;
+            };
+            pulse();
+            state.alarmTimer = setInterval(pulse, 230);
+          } catch (e) {}
+        }
+
+        if (navigator.vibrate) {
+          const pat = [280, 100, 280, 100, 380];
+          try { navigator.vibrate(pat); } catch (e) {}
+          state.vibeTimer = setInterval(() => {
+            if (state.alarmOn && navigator.vibrate) {
+              try { navigator.vibrate(pat); } catch (e) {}
+            }
+          }, 1300);
+        }
+      }
+
+      function stopPhoneAlarm() {
+        state.alarmOn = false;
+        el.alertBanner.classList.remove('active');
+        if (state.alarmTimer) { clearInterval(state.alarmTimer); state.alarmTimer = null; }
+        if (state.vibeTimer) { clearInterval(state.vibeTimer); state.vibeTimer = null; }
+        if (navigator.vibrate) { try { navigator.vibrate(0); } catch (e) {} }
+        try {
+          if (state.osc1) { state.osc1.stop(); state.osc1.disconnect(); }
+          if (state.osc2) { state.osc2.stop(); state.osc2.disconnect(); }
+          if (state.gain) { state.gain.disconnect(); }
+        } catch (e) {}
+        state.osc1 = state.osc2 = state.gain = null;
+      }
+
+      /* ============================================================
+         WEB BLUETOOTH UART (AUTO-DETECT + 20-BYTE SERIALIZED QUEUE)
+         ============================================================ */
+      async function connectBLE(scanAll = false) {
+        unlockAudio();
+        if (!navigator.bluetooth) {
+          toast('Web Bluetooth requires Chrome over HTTPS/localhost', 'err');
+          return;
+        }
+        if (state.demo) {
+          state.demo = false;
+          el.chkDemo.checked = false;
+        }
+        if (state.connected && !scanAll) {
+          disconnectBLE();
+          return;
+        }
+
+        try {
+          state.connecting = true;
+          syncConnectionUI();
+
+          const opts = scanAll
+            ? { acceptAllDevices: true, optionalServices: [UART_SERVICE_UUID] }
+            : { filters: [{ namePrefix: 'BBC micro:bit' }], optionalServices: [UART_SERVICE_UUID] };
+
+          const device = await navigator.bluetooth.requestDevice(opts);
+          state.device = device;
+          device.addEventListener('gattserverdisconnected', onDisconnected);
+
+          const server = await device.gatt.connect();
+          const service = await server.getPrimaryService(UART_SERVICE_UUID);
+          const chars = await service.getCharacteristics();
+
+          let writeChar = null;
+          let notifyChar = null;
+          for (const c of chars) {
+            if (!notifyChar && (c.properties.notify || c.properties.indicate)) notifyChar = c;
+            if (!writeChar && (c.properties.write || c.properties.writeWithoutResponse)) writeChar = c;
+          }
+
+          if (!notifyChar) {
+            try { notifyChar = await service.getCharacteristic(UART_RX_FALLBACK); } catch (e) {}
+          }
+          if (!writeChar) {
+            try { writeChar = await service.getCharacteristic(UART_TX_FALLBACK); } catch (e) {}
+          }
+          if (!notifyChar || !writeChar) {
+            throw new Error('UART characteristics not found');
+          }
+
+          state.rxChar = notifyChar;
+          state.txChar = writeChar;
+          await state.rxChar.startNotifications();
+          state.rxChar.addEventListener('characteristicvaluechanged', onUartData);
+
+          state.connected = true;
+          state.connecting = false;
+          state.rxBuf = '';
+          syncConnectionUI();
+          logLine('SYS', 'Connected to ' + (device.name || 'micro:bit'));
+          toast('Connected to ' + (device.name || 'micro:bit'), 'ok');
+
+          setTimeout(() => {
+            if (state.connected) sendCmd('/stat');
+          }, 600);
+        } catch (err) {
+          state.connecting = false;
+          state.connected = false;
+          syncConnectionUI();
+          if (err && err.name !== 'NotFoundError') {
+            logLine('SYS', 'BLE Error: ' + err.message);
+            toast('BLE Error: ' + err.message, 'err');
+          }
+        }
+      }
+
+      function disconnectBLE() {
+        setArmedUI(false);
+        try {
+          if (state.rxChar) state.rxChar.removeEventListener('characteristicvaluechanged', onUartData);
+          if (state.device && state.device.gatt && state.device.gatt.connected) state.device.gatt.disconnect();
+        } catch (e) {}
+        state.connected = false;
+        state.txChar = state.rxChar = null;
+        state.writeQueue = [];
+        state.writing = false;
+        syncConnectionUI();
+        logLine('SYS', 'Disconnected');
+      }
+
+      function onDisconnected() {
+        const wasArmed = state.armed;
+        state.connected = false;
+        state.txChar = state.rxChar = null;
+        state.writeQueue = [];
+        state.writing = false;
+        syncConnectionUI();
+        logLine('SYS', 'Connection lost');
+        if (wasArmed && el.swPhoneAlert.checked) {
+          startPhoneAlarm('DISCONNECTED WHILE ARMED!');
+        } else {
+          toast('micro:bit disconnected', 'err');
+        }
+      }
+
+      function sendCmd(raw) {
+        unlockAudio();
+        const cmd = String(raw || '').trim();
+        if (!cmd) return;
+
+        if (cmd === '/stop' || cmd === '/disarm') {
+          stopPhoneAlarm();
+          setArmedUI(false);
+        }
+
+        if (state.demo) {
+          handleDemo(cmd);
+          return;
+        }
+
+        if (!state.connected || !state.txChar) {
+          toast('Connect micro:bit or turn on Demo', 'err');
+          return;
+        }
+
+        state.writeQueue.push(cmd);
+        drainQueue();
+      }
+
+      async function drainQueue() {
+        if (state.writing || !state.writeQueue.length) return;
+        state.writing = true;
+
+        while (state.writeQueue.length && state.connected && state.txChar) {
+          const cmd = state.writeQueue.shift();
+          const data = encoder.encode(cmd + '\n');
+          state.lastTxTs = performance.now();
+
+          try {
+            for (let i = 0; i < data.length; i += CHUNK_SIZE) {
+              const chunk = data.slice(i, i + CHUNK_SIZE);
+              if (state.txChar.properties.writeWithoutResponse && state.txChar.writeValueWithoutResponse) {
+                await state.txChar.writeValueWithoutResponse(chunk);
+              } else {
+                await state.txChar.writeValue(chunk);
+              }
+              if (i + CHUNK_SIZE < data.length) await sleep(CHUNK_DELAY_MS);
+            }
+            state.txBytes += data.length;
+            updateBytesUI();
+            logLine('TX', cmd);
+            await sleep(CHUNK_DELAY_MS);
+          } catch (err) {
+            logLine('SYS', 'TX failed: ' + (err ? err.message : err));
+            break;
+          }
+        }
+        state.writing = false;
+      }
+
+      function onUartData(ev) {
+        const val = ev.target.value;
+        if (!val) return;
+        state.rxBytes += val.byteLength;
+        updateBytesUI();
+
+        if (state.lastTxTs > 0) {
+          const ms = Math.round(performance.now() - state.lastTxTs);
+          if (ms >= 0 && ms < 5000) el.valPing.textContent = ms + ' ms';
+          state.lastTxTs = 0;
+        }
+
+        state.rxBuf += decoder.decode(val, { stream: true });
+        let idx;
+        while ((idx = state.rxBuf.indexOf('\n')) !== -1) {
+          const line = state.rxBuf.slice(0, idx).replace(/\r/g, '').trim();
+          state.rxBuf = state.rxBuf.slice(idx + 1);
+          if (line) parseLine(line);
+        }
+      }
+
+      function parseLine(line) {
+        const up = line.toUpperCase();
+        const isAlert = up.includes('ALERT:');
+        logLine(isAlert ? 'ALERT' : 'RX', line);
+
+        if (isAlert) {
+          if (el.swPhoneAlert.checked) startPhoneAlarm(line);
+          else {
+            el.alertReason.textContent = line;
+            el.alertBanner.classList.add('active');
+          }
+          return;
+        }
+
+        if (line === 'POWER:ON') setSwitchUI(el.swPower, el.tilePower, el.lblPower, true);
+        else if (line === 'POWER:OFF') setSwitchUI(el.swPower, el.tilePower, el.lblPower, false);
+        else if (line === 'GYRO:ON') setSwitchUI(el.swGyro, el.tileGyro, el.lblGyro, true);
+        else if (line === 'GYRO:OFF') setSwitchUI(el.swGyro, el.tileGyro, el.lblGyro, false);
+        else if (line === 'SOUND:ON') setSwitchUI(el.swSound, el.tileSound, el.lblSound, true);
+        else if (line === 'SOUND:OFF') setSwitchUI(el.swSound, el.tileSound, el.lblSound, false);
+        else if (line.startsWith('TEMP:')) {
+          const t = parseInt(line.slice(5), 10);
+          if (!isNaN(t)) el.valTemp.innerHTML = `${t}<span class="metric-unit">°C</span>`;
+        } else if (line.startsWith('LIGHT:')) {
+          const l = clamp(parseInt(line.slice(6), 10) || 0, 0, 255);
+          el.valLight.innerHTML = `${l}<span class="metric-unit">/255</span>`;
+          el.barLight.style.width = Math.round((l / 255) * 100) + '%';
+        } else if (line.startsWith('MIC:') || line.startsWith('MICLVL:')) {
+          const raw = line.startsWith('MICLVL:') ? line.slice(7) : line.slice(4);
+          const m = clamp(parseInt(raw, 10) || 0, 0, 255);
+          el.valMic.innerHTML = `${m}<span class="metric-unit">/255</span>`;
+          el.barMic.style.width = Math.round((m / 255) * 100) + '%';
+        } else if (line.startsWith('VOL:')) {
+          const v = clamp(parseInt(line.slice(4), 10), 0, 255);
+          if (!isNaN(v)) { state.vol = v; el.rngVol.value = v; el.badgeVol.textContent = v; }
+        } else if (line.startsWith('BRT:')) {
+          const b = clamp(parseInt(line.slice(4), 10), 10, 255);
+          if (!isNaN(b)) { state.brt = b; el.rngBrt.value = b; el.badgeBrt.textContent = b; }
+        } else if (line.startsWith('STEPS:')) {
+          el.stepsMeta.textContent = 'STEPS ' + line.slice(6).trim();
+        } else if (line.startsWith('ANIM:')) {
+          const a = parseInt(line.slice(5), 10);
+          if (a >= 1 && a <= 64) setAnimUI(a);
+        } else if (line === 'THEFT:ARMED') setArmedUI(true);
+        else if (line === 'STOPPED' || line.startsWith('DISARMED') || line === 'NORMAL') setArmedUI(false);
+        else if (line.includes('ALARM:1') || line === 'ALARM:T1') setAlarmToneUI(1);
+        else if (line.includes('ALARM:2') || line === 'ALARM:T2') setAlarmToneUI(2);
+        else if (line.includes('ALARM:3') || line === 'ALARM:T3') setAlarmToneUI(3);
+        else if (line === 'TXT:SLIDE') setTextModeUI('slide');
+        else if (line === 'TXT:DIRECT') setTextModeUI('direct');
+      }
+
+      /* ============================================================
+         DEMO MODE SIMULATOR
+         ============================================================ */
+      function handleDemo(cmd) {
+        state.txBytes += cmd.length + 1;
+        updateBytesUI();
+        logLine('TX', cmd);
+        el.valPing.textContent = (14 + Math.floor(Math.random() * 12)) + ' ms';
+
+        setTimeout(() => {
+          if (cmd === '/on') parseLine('POWER:ON');
+          else if (cmd === '/off') parseLine('POWER:OFF');
+          else if (cmd === '/gyroon') parseLine('GYRO:ON');
+          else if (cmd === '/gyrooff') parseLine('GYRO:OFF');
+          else if (cmd === '/sound') parseLine(el.swSound.checked ? 'SOUND:ON' : 'SOUND:OFF');
+          else if (cmd === '/temp') parseLine('TEMP:' + (28 + Math.floor(Math.random() * 4)) + 'C');
+          else if (cmd === '/light') parseLine('LIGHT:' + (90 + Math.floor(Math.random() * 140)));
+          else if (cmd === '/miclvl') parseLine('MIC:' + (25 + Math.floor(Math.random() * 170)));
+          else if (cmd === '/stat') {
+            parseLine('TEMP:' + (28 + Math.floor(Math.random() * 4)) + 'C');
+            parseLine('LIGHT:' + (90 + Math.floor(Math.random() * 140)));
+            parseLine('MIC:' + (25 + Math.floor(Math.random() * 170)));
+          } else if (cmd === '/arm') parseLine('THEFT:ARMED');
+          else if (cmd === '/siren') parseLine('ALERT:THEFT!');
+          else if (cmd === '/stop') parseLine('STOPPED');
+          else if (cmd === '/al1') parseLine('ALARM:1_DEFAULT');
+          else if (cmd === '/al2') parseLine('ALARM:2_BEEP230');
+          else if (cmd === '/al3') parseLine('ALARM:3_MAXLOUD');
+          else if (cmd === '/slide') parseLine('TXT:SLIDE');
+          else if (cmd === '/direct') parseLine('TXT:DIRECT');
+          else if (cmd === '/steps') parseLine('STEPS:' + (140 + Math.floor(Math.random() * 40)));
+          else if (cmd.startsWith('/a ')) parseLine('ANIM:' + cmd.slice(3));
+          else if (cmd.startsWith('/v ')) parseLine('VOL:' + cmd.slice(3));
+          else if (cmd.startsWith('/b ')) parseLine('BRT:' + cmd.slice(3));
+          else parseLine('OK:' + cmd);
+        }, 65);
+      }
+
+      /* ============================================================
+         64-ANIMATION 5x5 LED MATRIX BUILDER
+         ============================================================ */
+      function buildAnimGrid() {
+        const frag = document.createDocumentFragment();
+        for (let i = 0; i < F0.length; i++) {
+          const num = i + 1;
+          const mask = F0[i];
+          const tile = document.createElement('button');
+          tile.type = 'button';
+          tile.className = 'anim-tile' + (num === state.activeAnim ? ' active' : '');
+          tile.dataset.anim = String(num);
+
+          const grid = document.createElement('div');
+          grid.className = 'led-5x5';
+          for (let y = 0; y < 5; y++) {
+            for (let x = 0; x < 5; x++) {
+              const dot = document.createElement('span');
+              const lit = ((mask >> ((4 - y) * 5 + (4 - x))) & 1) === 1;
+              dot.className = lit ? 'led-dot on' : 'led-dot';
+              grid.appendChild(dot);
+            }
+          }
+
+          const idx = document.createElement('span');
+          idx.className = 'anim-idx';
+          idx.textContent = num;
+
+          tile.appendChild(grid);
+          tile.appendChild(idx);
+          tile.addEventListener('click', () => {
+            haptic();
+            setAnimUI(num);
+            sendCmd('/a ' + num);
+          });
+          frag.appendChild(tile);
+        }
+        el.animGrid.innerHTML = '';
+        el.animGrid.appendChild(frag);
+      }
+
+      /* ============================================================
+         OFFLINE PWA FILE EXPORTS (index.html, sw.js, manifest.json)
+         ============================================================ */
+      function triggerDownload(filename, content, mime) {
+        const blob = new Blob([content], { type: mime });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        setTimeout(() => {
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+        }, 200);
+        toast('Downloaded ' + filename, 'ok');
+      }
+
+      function downloadIndexHtml() {
+        const clone = document.documentElement.cloneNode(true);
+        const ag = clone.querySelector('#animGrid');
+        if (ag) ag.innerHTML = '';
+        const sl = clone.querySelector('#serialLog');
+        if (sl) sl.innerHTML = '';
+        const th = clone.querySelector('#toastHost');
+        if (th) th.innerHTML = '';
+        const ab = clone.querySelector('#alertBanner');
+        if (ab) ab.classList.remove('active');
+        triggerDownload('index.html', '<!DOCTYPE html>\n' + clone.outerHTML, 'text/html;charset=utf-8');
+      }
+
+      function downloadSwJs() {
+        const swCode = [
+          "const CACHE = 'microbit-v2-studio-v1';",
+          "const ASSETS = ['./', './index.html', './manifest.json'];",
+          "self.addEventListener('install', (e) => {",
+          "  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));",
+          "});",
+          "self.addEventListener('activate', (e) => {",
+          "  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));",
+          "});",
+          "self.addEventListener('fetch', (e) => {",
+          "  e.respondWith(caches.match(e.request).then((r) => r || fetch(e.request)));",
+          "});"
+        ].join('\n');
+        triggerDownload('sw.js', swCode, 'application/javascript;charset=utf-8');
+      }
+
+      function downloadManifestJson() {
+        const manifest = {
+          name: 'micro:bit V2 Studio',
+          short_name: 'micro:bit V2',
+          start_url: './index.html',
+          display: 'standalone',
+          background_color: '#070a0f',
+          theme_color: '#070a0f'
+        };
+        triggerDownload('manifest.json', JSON.stringify(manifest, null, 2), 'application/manifest+json;charset=utf-8');
+      }
+
+      /* ============================================================
+         EVENT BINDINGS
+         ============================================================ */
+      function initEvents() {
+        el.btnFullscreen.addEventListener('click', () => { haptic(); toggleFullscreen(); });
+        el.btnConnect.addEventListener('click', () => { haptic(); connectBLE(false); });
+        el.btnScanAll.addEventListener('click', () => { haptic(); connectBLE(true); });
+
+        el.chkDemo.addEventListener('change', () => {
+          haptic();
+          state.demo = el.chkDemo.checked;
+          if (state.demo) {
+            if (state.connected) disconnectBLE();
+            syncConnectionUI();
+            toast('Demo Mode ON', 'ok');
+            handleDemo('/stat');
+          } else {
+            stopPhoneAlarm();
+            setArmedUI(false);
+            syncConnectionUI();
+          }
+        });
+
+        // Auto-Poll (3s)
+        el.chkAutoPoll.addEventListener('change', () => {
+          haptic();
+          if (state.pollTimer) { clearInterval(state.pollTimer); state.pollTimer = null; }
+          if (el.chkAutoPoll.checked) {
+            if (state.connected || state.demo) sendCmd('/stat');
+            state.pollTimer = setInterval(() => {
+              if (state.connected || state.demo) sendCmd('/stat');
+            }, 3000);
+          }
+        });
+
+        // Consolidated Switches
+        el.swPower.addEventListener('change', () => {
+          haptic();
+          const on = el.swPower.checked;
+          setSwitchUI(el.swPower, el.tilePower, el.lblPower, on);
+          sendCmd(on ? '/on' : '/off');
+        });
+
+        el.swGyro.addEventListener('change', () => {
+          haptic();
+          const on = el.swGyro.checked;
+          setSwitchUI(el.swGyro, el.tileGyro, el.lblGyro, on);
+          sendCmd(on ? '/gyroon' : '/gyrooff');
+        });
+
+        el.swSound.addEventListener('change', () => {
+          haptic();
+          const on = el.swSound.checked;
+          setSwitchUI(el.swSound, el.tileSound, el.lblSound, on);
+          sendCmd('/sound');
+        });
+
+        el.swPhoneAlert.addEventListener('change', () => {
+          haptic();
+          const on = el.swPhoneAlert.checked;
+          setSwitchUI(el.swPhoneAlert, el.tilePhoneAlert, el.lblPhoneAlert, on, 'ARMED', 'MUTED');
+          if (!on) stopPhoneAlarm();
+        });
+
+        // Debounced Brightness & Volume Sliders
+        el.rngBrt.addEventListener('input', () => {
+          const v = parseInt(el.rngBrt.value, 10);
+          el.badgeBrt.textContent = v;
+          state.brt = v;
+          clearTimeout(state.brtDebounce);
+          state.brtDebounce = setTimeout(() => sendCmd('/b ' + v), 110);
+        });
+
+        el.rngVol.addEventListener('input', () => {
+          const v = parseInt(el.rngVol.value, 10);
+          el.badgeVol.textContent = v;
+          state.vol = v;
+          clearTimeout(state.volDebounce);
+          state.volDebounce = setTimeout(() => sendCmd('/v ' + v), 110);
+        });
+
+        // Alarm Tone 3-Way Segmented Control
+        document.querySelectorAll('[data-al]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            haptic();
+            const n = parseInt(btn.dataset.al, 10);
+            setAlarmToneUI(n);
+            sendCmd('/al' + n);
+          });
+        });
+
+        // Text Mode 2-Way Segmented Control
+        document.querySelectorAll('[data-txt]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            haptic();
+            const m = btn.dataset.txt;
+            setTextModeUI(m);
+            sendCmd(m === 'slide' ? '/slide' : '/direct');
+          });
+        });
+
+        // Test Phone Alarm & Silence Banner
+        el.btnTestAlarm.addEventListener('click', () => {
+          haptic(20);
+          if (state.alarmOn) stopPhoneAlarm();
+          else startPhoneAlarm('TEST PHONE ALARM');
+        });
+
+        el.btnSilenceDisarm.addEventListener('click', () => {
+          haptic(15);
+          stopPhoneAlarm();
+          if (state.connected || state.demo) sendCmd('/stop');
+        });
+
+        // All [data-cmd] buttons & tappable telemetry cards
+        document.querySelectorAll('[data-cmd]').forEach((node) => {
+          node.addEventListener('click', () => {
+            haptic();
+            sendCmd(node.dataset.cmd);
+          });
+        });
+
+        // Typing Bar
+        el.cmdForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const v = el.cmdInput.value.trim();
+          if (!v) return;
+          haptic();
+          sendCmd(v);
+          el.cmdInput.value = '';
+        });
+
+        // Serial Terminal Drawer
+        el.btnSerialToggle.addEventListener('click', () => {
+          haptic();
+          const open = el.serialDrawer.classList.toggle('open');
+          el.serialToggleLbl.textContent = open ? 'Hide' : 'Expand';
+        });
+
+        el.btnClearLog.addEventListener('click', () => {
+          el.serialLog.innerHTML = '';
+        });
+
+        // 64-Animation Collapsible Section
+        el.btnAnimCollapse.addEventListener('click', () => {
+          haptic();
+          const open = el.animWrap.classList.toggle('open');
+          el.animChevron.classList.toggle('open', open);
+          el.btnAnimCollapse.setAttribute('aria-expanded', String(open));
+        });
+
+        // Export Buttons
+        el.btnDlIndex.addEventListener('click', () => { haptic(); downloadIndexHtml(); });
+        el.btnDlSw.addEventListener('click', () => { haptic(); downloadSwJs(); });
+        el.btnDlManifest.addEventListener('click', () => { haptic(); downloadManifestJson(); });
+      }
+
+      /* ============================================================
+         SAFE SERVICE WORKER REGISTRATION (ACTIVATES WHEN HOSTED)
+         ============================================================ */
+      if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('./sw.js').catch(() => {});
+        });
+      }
+
+      buildAnimGrid();
+      initEvents();
+      syncConnectionUI();
+    })();
+  </script>
+</body>
+</html>
