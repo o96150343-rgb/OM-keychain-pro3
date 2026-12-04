@@ -3,96 +3,96 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-  <meta id="metaThemeColor" name="theme-color" content="#FDFCF7" />
+  <meta id="metaThemeColor" name="theme-color" content="#FFFFFF" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <link rel="manifest" href="manifest.json" />
+  <link rel="manifest" href="./manifest.json" />
   <title>micro:bit Keychain — BY OM PRAKASH</title>
   <style>
     /* ==========================================================================
        MICRO:BIT KEYCHAIN — BY OM PRAKASH
-       100% Self-Contained Offline PWA · 120fps GPU-Accelerated · Zero Jargon
+       100% Offline Single-File PWA · 120fps GPU-Accelerated · Zero External CDNs
        ========================================================================== */
 
     /* 1. WHITE & YELLOW (DEFAULT) */
     :root,
     [data-theme="white-yellow"] {
-      --bg: #FDFCF7;
-      --bg-glow: radial-gradient(circle at 20% -6%, rgba(245, 184, 0, 0.16) 0%, transparent 50%),
-                 radial-gradient(circle at 86% 8%, rgba(229, 164, 0, 0.10) 0%, transparent 45%);
-      --card: #FFFFFF;
-      --surface: #F7F4EA;
-      --surface-hover: #EFEAD8;
-      --border: rgba(24, 24, 27, 0.08);
-      --border-strong: rgba(24, 24, 27, 0.16);
-      --accent: #F5B800;
-      --accent-deep: #E5A400;
-      --accent-soft: rgba(245, 184, 0, 0.18);
-      --accent-glow: rgba(245, 184, 0, 0.36);
+      --bg: #FFFFFF;
+      --bg-glow: radial-gradient(circle at 18% -4%, rgba(250, 204, 21, 0.24) 0%, transparent 48%),
+                 radial-gradient(circle at 86% 6%, rgba(234, 179, 8, 0.14) 0%, transparent 44%);
+      --card: #FFFDF5;
+      --surface: #FEF9E7;
+      --surface-hover: #FEF3C7;
+      --border: rgba(24, 24, 27, 0.12);
+      --border-strong: rgba(24, 24, 27, 0.22);
+      --accent: #FACC15;
+      --accent-deep: #EAB308;
+      --accent-soft: rgba(250, 204, 21, 0.22);
+      --accent-glow: rgba(234, 179, 8, 0.38);
       --accent-ink: #18181B;
       --text: #18181B;
-      --text-dim: #52525B;
+      --text-dim: #3F3F46;
       --text-muted: #71717A;
       --ok: #10B981;
       --ok-soft: rgba(16, 185, 129, 0.14);
       --danger: #E11D48;
       --danger-soft: rgba(225, 29, 72, 0.12);
-      --danger-glow: rgba(225, 29, 72, 0.32);
-      --track: rgba(24, 24, 27, 0.09);
-      --switch-off: #E4E0D3;
+      --danger-glow: rgba(225, 29, 72, 0.34);
+      --track: rgba(24, 24, 27, 0.10);
+      --switch-off: #E7E2CE;
       --switch-knob: #FFFFFF;
-      --shadow: 0 10px 28px rgba(24, 24, 27, 0.055), 0 1px 2px rgba(24, 24, 27, 0.04);
+      --shadow: 0 8px 26px rgba(24, 24, 27, 0.055), 0 1px 2px rgba(24, 24, 27, 0.04);
       --board-bg: #18181B;
-      --board-border: rgba(245, 184, 0, 0.45);
-      --led-on: #FFD028;
-      --led-glow: rgba(255, 208, 40, 0.78);
-      --led-off: rgba(255, 255, 255, 0.10);
-      --tile-board: #1B1B1F;
+      --board-border: #EAB308;
+      --led-on: #FACC15;
+      --led-glow: rgba(250, 204, 21, 0.85);
+      --led-off: rgba(255, 255, 255, 0.11);
+      --tile-board: #18181B;
     }
 
     /* 2. BLACK & WHITE (TRUE AMOLED) */
     [data-theme="black-white"] {
       --bg: #000000;
       --bg-glow: radial-gradient(circle at 20% -8%, rgba(255, 255, 255, 0.08) 0%, transparent 46%);
-      --card: #0A0A0A;
-      --surface: #141414;
-      --surface-hover: #1E1E1E;
-      --border: rgba(255, 255, 255, 0.22);
-      --border-strong: rgba(255, 255, 255, 0.38);
+      --card: #080808;
+      --surface: #121212;
+      --surface-hover: #1C1C1C;
+      --border: rgba(255, 255, 255, 0.24);
+      --border-strong: rgba(255, 255, 255, 0.48);
       --accent: #FFFFFF;
       --accent-deep: #E4E4E7;
       --accent-soft: rgba(255, 255, 255, 0.14);
-      --accent-glow: rgba(255, 255, 255, 0.30);
+      --accent-glow: rgba(255, 255, 255, 0.28);
       --accent-ink: #000000;
       --text: #FFFFFF;
-      --text-dim: #D4D4D8;
+      --text-dim: #E4E4E7;
       --text-muted: #A1A1AA;
       --ok: #34D399;
       --ok-soft: rgba(52, 211, 153, 0.16);
       --danger: #FB7185;
       --danger-soft: rgba(251, 113, 133, 0.18);
       --danger-glow: rgba(251, 113, 133, 0.36);
-      --track: rgba(255, 255, 255, 0.15);
+      --track: rgba(255, 255, 255, 0.16);
       --switch-off: #27272A;
       --switch-knob: #FFFFFF;
-      --shadow: 0 12px 32px rgba(0, 0, 0, 0.85);
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.90);
       --board-bg: #000000;
-      --board-border: rgba(255, 255, 255, 0.45);
+      --board-border: #FFFFFF;
       --led-on: #FFFFFF;
-      --led-glow: rgba(255, 255, 255, 0.85);
-      --led-off: rgba(255, 255, 255, 0.11);
-      --tile-board: #050505;
+      --led-glow: rgba(255, 255, 255, 0.90);
+      --led-off: rgba(255, 255, 255, 0.12);
+      --tile-board: #000000;
     }
 
-    /* 3. WHITE & BLACK (CRISP MONOCHROME INK) */
+    /* 3. WHITE & BLACK (PURE MONOCHROME INK) */
     [data-theme="white-black"] {
       --bg: #FFFFFF;
       --bg-glow: none;
-      --card: #F6F6F7;
-      --surface: #FFFFFF;
-      --surface-hover: #ECECEE;
-      --border: #111111;
+      --card: #FFFFFF;
+      --surface: #F4F4F5;
+      --surface-hover: #E4E4E7;
+      --border: #000000;
       --border-strong: #000000;
       --accent: #000000;
       --accent-deep: #18181B;
@@ -100,99 +100,99 @@
       --accent-glow: rgba(0, 0, 0, 0.18);
       --accent-ink: #FFFFFF;
       --text: #000000;
-      --text-dim: #27272A;
-      --text-muted: #52525B;
+      --text-dim: #18181B;
+      --text-muted: #3F3F46;
       --ok: #059669;
       --ok-soft: rgba(5, 150, 105, 0.12);
       --danger: #DC2626;
       --danger-soft: rgba(220, 38, 38, 0.12);
-      --danger-glow: rgba(220, 38, 38, 0.25);
+      --danger-glow: rgba(220, 38, 38, 0.28);
       --track: rgba(0, 0, 0, 0.14);
       --switch-off: #D4D4D8;
       --switch-knob: #FFFFFF;
-      --shadow: 0 4px 0 rgba(0, 0, 0, 0.08);
+      --shadow: 0 3px 0 #000000;
       --board-bg: #FFFFFF;
-      --board-border: #111111;
+      --board-border: #000000;
       --led-on: #000000;
-      --led-glow: rgba(0, 0, 0, 0.22);
+      --led-glow: rgba(0, 0, 0, 0.20);
       --led-off: rgba(0, 0, 0, 0.11);
       --tile-board: #FFFFFF;
     }
 
-    /* 4. LIGHT BLUE & WHITE (AIRY SKY) */
+    /* 4. LIGHT BLUE & WHITE (CLEAN SKY) */
     [data-theme="lightblue-white"] {
       --bg: #E0F2FE;
-      --bg-glow: radial-gradient(circle at 18% -6%, rgba(14, 165, 233, 0.22) 0%, transparent 50%),
-                 radial-gradient(circle at 86% 10%, rgba(56, 189, 248, 0.16) 0%, transparent 45%);
+      --bg-glow: radial-gradient(circle at 18% -6%, rgba(56, 189, 248, 0.28) 0%, transparent 50%),
+                 radial-gradient(circle at 86% 8%, rgba(186, 230, 253, 0.45) 0%, transparent 45%);
       --card: #FFFFFF;
       --surface: #F0F9FF;
-      --surface-hover: #E0F2FE;
-      --border: rgba(12, 35, 64, 0.10);
-      --border-strong: rgba(14, 165, 233, 0.34);
+      --surface-hover: #BAE6FD;
+      --border: rgba(14, 116, 144, 0.18);
+      --border-strong: rgba(2, 132, 199, 0.42);
       --accent: #0EA5E9;
       --accent-deep: #0284C7;
-      --accent-soft: rgba(14, 165, 233, 0.14);
+      --accent-soft: rgba(14, 165, 233, 0.15);
       --accent-glow: rgba(14, 165, 233, 0.34);
       --accent-ink: #FFFFFF;
       --text: #0C2340;
-      --text-dim: #33557A;
-      --text-muted: #5C7C9E;
+      --text-dim: #1E4976;
+      --text-muted: #517599;
       --ok: #059669;
-      --ok-soft: rgba(5, 150, 105, 0.13);
+      --ok-soft: rgba(5, 150, 105, 0.14);
       --danger: #E11D48;
       --danger-soft: rgba(225, 29, 72, 0.12);
-      --danger-glow: rgba(225, 29, 72, 0.28);
+      --danger-glow: rgba(225, 29, 72, 0.30);
       --track: rgba(12, 35, 64, 0.10);
       --switch-off: #BAE6FD;
       --switch-knob: #FFFFFF;
-      --shadow: 0 10px 28px rgba(14, 165, 233, 0.11), 0 1px 2px rgba(12, 35, 64, 0.05);
+      --shadow: 0 10px 26px rgba(14, 165, 233, 0.12), 0 1px 2px rgba(12, 35, 64, 0.05);
       --board-bg: #0C2340;
-      --board-border: rgba(56, 189, 248, 0.55);
+      --board-border: #38BDF8;
       --led-on: #38BDF8;
-      --led-glow: rgba(56, 189, 248, 0.82);
-      --led-off: rgba(255, 255, 255, 0.12);
+      --led-glow: rgba(56, 189, 248, 0.85);
+      --led-off: rgba(255, 255, 255, 0.13);
       --tile-board: #0F294A;
     }
 
-    /* 5. NEON GREEN & BLACK (HIGH-CONTRAST ELECTRIC) */
+    /* 5. NEON GREEN & BLACK (VIBRANT ELECTRIC) */
     [data-theme="neongreen-black"] {
       --bg: #76FF03;
-      --bg-glow: radial-gradient(circle at 20% -5%, rgba(255, 255, 255, 0.28) 0%, transparent 45%);
-      --card: #A2FF4D;
-      --surface: #8CFF26;
-      --surface-hover: #7CF514;
+      --bg-glow: radial-gradient(circle at 22% -4%, rgba(255, 255, 255, 0.25) 0%, transparent 45%);
+      --card: #8EFF36;
+      --surface: #7CFF2B;
+      --surface-hover: #6BEB14;
       --border: #000000;
       --border-strong: #000000;
       --accent: #000000;
       --accent-deep: #111111;
       --accent-soft: rgba(0, 0, 0, 0.12);
-      --accent-glow: rgba(0, 0, 0, 0.25);
+      --accent-glow: rgba(0, 0, 0, 0.26);
       --accent-ink: #76FF03;
       --text: #000000;
-      --text-dim: #0A0A0A;
-      --text-muted: #1F2914;
+      --text-dim: #09090B;
+      --text-muted: #1A2411;
       --ok: #000000;
       --ok-soft: rgba(0, 0, 0, 0.14);
       --danger: #B91C1C;
       --danger-soft: rgba(185, 28, 28, 0.18);
-      --danger-glow: rgba(185, 28, 28, 0.35);
+      --danger-glow: rgba(185, 28, 28, 0.36);
       --track: rgba(0, 0, 0, 0.20);
       --switch-off: rgba(0, 0, 0, 0.22);
       --switch-knob: #76FF03;
-      --shadow: 0 4px 0 #000000;
+      --shadow: 0 3px 0 #000000;
       --board-bg: #000000;
       --board-border: #000000;
       --led-on: #76FF03;
-      --led-glow: rgba(118, 255, 3, 0.85);
-      --led-off: rgba(118, 255, 3, 0.14);
+      --led-glow: rgba(118, 255, 3, 0.90);
+      --led-off: rgba(118, 255, 3, 0.16);
       --tile-board: #000000;
     }
 
     :root {
-      --r-xl: 24px;
-      --r-lg: 18px;
-      --r-md: 14px;
-      --r-sm: 11px;
+      --r-xl: 22px;
+      --r-lg: 16px;
+      --r-md: 13px;
+      --r-sm: 10px;
       --ease: cubic-bezier(0.22, 1, 0.36, 1);
       --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     }
@@ -209,7 +209,7 @@
       -webkit-font-smoothing: antialiased;
       overscroll-behavior-y: contain;
       touch-action: manipulation;
-      transition: background-color 0.24s var(--ease), color 0.24s var(--ease);
+      transition: background-color 0.22s var(--ease), color 0.22s var(--ease);
     }
 
     body {
@@ -221,12 +221,12 @@
       color: var(--text);
       overflow-x: hidden;
       -webkit-overflow-scrolling: touch;
-      line-height: 1.38;
+      line-height: 1.36;
       padding:
-        calc(14px + env(safe-area-inset-top, 0px))
-        calc(14px + env(safe-area-inset-right, 0px))
-        calc(42px + env(safe-area-inset-bottom, 0px))
-        calc(14px + env(safe-area-inset-left, 0px));
+        calc(12px + env(safe-area-inset-top, 0px))
+        calc(13px + env(safe-area-inset-right, 0px))
+        calc(44px + env(safe-area-inset-bottom, 0px))
+        calc(13px + env(safe-area-inset-left, 0px));
     }
 
     .app {
@@ -235,21 +235,21 @@
       margin: 0 auto;
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 13px;
     }
 
     /* ==========================================================================
-       ACTIVE ALERT BANNER
+       ACTIVE SECURITY ALERT BANNER
        ========================================================================== */
     .alert-banner {
       display: none;
       position: sticky;
-      top: calc(10px + env(safe-area-inset-top, 0px));
+      top: calc(8px + env(safe-area-inset-top, 0px));
       z-index: 160;
       background: linear-gradient(135deg, #E11D48, #9F1239);
-      border: 1px solid rgba(255, 255, 255, 0.35);
+      border: 1.5px solid rgba(255, 255, 255, 0.40);
       border-radius: var(--r-xl);
-      padding: 14px 16px;
+      padding: 13px 15px;
       color: #FFFFFF;
       box-shadow: 0 14px 36px rgba(225, 29, 72, 0.45);
       will-change: transform;
@@ -276,7 +276,7 @@
     }
 
     .alert-title {
-      font-size: 0.86rem;
+      font-size: 0.84rem;
       font-weight: 800;
       letter-spacing: 0.08em;
       text-transform: uppercase;
@@ -309,19 +309,19 @@
 
     .btn-alert:active { transform: translate3d(0, 0, 0) scale(0.96); }
     .btn-alert.light { background: #FFFFFF; color: #111111; }
-    .btn-alert.dark { background: rgba(0, 0, 0, 0.42); color: #FFFFFF; border: 1px solid rgba(255, 255, 255, 0.3); }
+    .btn-alert.dark { background: rgba(0, 0, 0, 0.45); color: #FFFFFF; border: 1px solid rgba(255, 255, 255, 0.35); }
 
     /* ==========================================================================
-       CARDS & HEADINGS
+       CARDS & HEADERS
        ========================================================================== */
     .card {
       background: var(--card);
       border: 1.5px solid var(--border);
       border-radius: var(--r-xl);
-      padding: 16px;
+      padding: 15px;
       box-shadow: var(--shadow);
       contain: layout style;
-      transition: background-color 0.24s var(--ease), border-color 0.24s var(--ease);
+      transition: background-color 0.22s var(--ease), border-color 0.22s var(--ease);
     }
 
     .card-head {
@@ -329,13 +329,13 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      margin-bottom: 13px;
+      margin-bottom: 12px;
       flex-wrap: wrap;
     }
 
     .card-title {
       margin: 0;
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       font-weight: 800;
       letter-spacing: 0.09em;
       text-transform: uppercase;
@@ -363,7 +363,7 @@
       padding: 4px 10px;
       border-radius: 999px;
       background: var(--surface);
-      border: 1px solid var(--border);
+      border: 1.5px solid var(--border);
       color: var(--text-dim);
       white-space: nowrap;
     }
@@ -387,7 +387,7 @@
     }
 
     /* ==========================================================================
-       TOP BAR & 5 LUXURY THEME SWITCHER
+       TOP BAR & 5 INSTANT LUXURY COLOR THEMES
        ========================================================================== */
     .top-bar {
       display: flex;
@@ -410,7 +410,7 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      box-shadow: 0 6px 18px var(--accent-glow);
+      box-shadow: 0 5px 16px var(--accent-glow);
       will-change: transform;
       transition: transform 0.12s var(--ease);
     }
@@ -420,7 +420,7 @@
       background: var(--danger);
       border-color: var(--danger);
       color: #FFFFFF;
-      box-shadow: 0 6px 18px var(--danger-glow);
+      box-shadow: 0 5px 16px var(--danger-glow);
     }
 
     .status-dot {
@@ -428,7 +428,7 @@
       height: 8px;
       border-radius: 50%;
       background: currentColor;
-      opacity: 0.7;
+      opacity: 0.72;
       flex-shrink: 0;
     }
 
@@ -439,7 +439,7 @@
     }
 
     .status-dot.connecting {
-      animation: blink 0.7s infinite;
+      animation: blink 0.65s infinite;
     }
 
     @keyframes blink {
@@ -454,7 +454,7 @@
       border: 1.5px solid var(--border-strong);
       background: var(--card);
       color: var(--text);
-      font-size: 0.77rem;
+      font-size: 0.76rem;
       font-weight: 800;
       cursor: pointer;
       white-space: nowrap;
@@ -534,22 +534,22 @@
       box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--text);
     }
 
-    .theme-dot[data-set-theme="white-yellow"]    { background: linear-gradient(135deg, #FFFFFF 44%, #F5B800 45%); }
+    .theme-dot[data-set-theme="white-yellow"]    { background: linear-gradient(135deg, #FFFFFF 44%, #FACC15 45%); }
     .theme-dot[data-set-theme="black-white"]     { background: linear-gradient(135deg, #000000 48%, #FFFFFF 49%); }
     .theme-dot[data-set-theme="white-black"]     { background: linear-gradient(135deg, #FFFFFF 48%, #000000 49%); }
     .theme-dot[data-set-theme="lightblue-white"] { background: linear-gradient(135deg, #E0F2FE 44%, #0EA5E9 45%); }
     .theme-dot[data-set-theme="neongreen-black"] { background: linear-gradient(135deg, #76FF03 48%, #000000 49%); }
 
     /* ==========================================================================
-       HERO KEYCHAIN CARD (LIVE 5x5 ANIMATED SILHOUETTE + BY OM PRAKASH)
+       HERO KEYCHAIN CARD + INSTANT STOP ALL & NORMAL QUICK ROW
        ========================================================================== */
     .hero-card {
       display: flex;
       flex-direction: column;
       align-items: center;
       text-align: center;
-      padding: 20px 16px 18px;
-      gap: 12px;
+      padding: 18px 15px 16px;
+      gap: 11px;
     }
 
     .keychain-shell {
@@ -558,40 +558,40 @@
       flex-direction: column;
       align-items: center;
       width: 100%;
-      max-width: 270px;
+      max-width: 266px;
     }
 
     .keychain-ring {
       width: 34px;
-      height: 16px;
+      height: 15px;
       border: 3px solid var(--border-strong);
       border-bottom: none;
       border-radius: 18px 18px 0 0;
       margin-bottom: -2px;
-      opacity: 0.7;
+      opacity: 0.72;
     }
 
     .microbit-board {
       position: relative;
       width: 100%;
-      padding: 16px 18px 18px;
+      padding: 15px 17px 17px;
       border-radius: 22px;
       background: var(--board-bg);
       border: 2px solid var(--board-border);
-      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.22);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.22);
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 10px;
+      gap: 9px;
     }
 
     .board-logo {
       width: 34px;
-      height: 14px;
+      height: 13px;
       border-radius: 999px;
-      background: linear-gradient(135deg, #F5B800, #FDE047);
+      background: linear-gradient(135deg, #EAB308, #FDE047);
       border: 1px solid rgba(0, 0, 0, 0.25);
-      box-shadow: 0 0 10px rgba(245, 184, 0, 0.4);
+      box-shadow: 0 0 10px rgba(250, 204, 21, 0.42);
     }
 
     .board-mid {
@@ -608,7 +608,7 @@
       border-radius: 50%;
       background: rgba(255, 255, 255, 0.14);
       border: 1.5px solid rgba(255, 255, 255, 0.28);
-      color: rgba(255, 255, 255, 0.72);
+      color: rgba(255, 255, 255, 0.78);
       font-size: 0.6rem;
       font-weight: 800;
       display: grid;
@@ -618,8 +618,8 @@
 
     [data-theme="white-black"] .hw-btn {
       background: rgba(0, 0, 0, 0.08);
-      border-color: #111111;
-      color: #111111;
+      border-color: #000000;
+      color: #000000;
     }
 
     #heroCanvas {
@@ -635,12 +635,12 @@
       border-radius: 999px;
       background: repeating-linear-gradient(
         90deg,
-        #F5B800 0px,
-        #F5B800 8px,
+        #EAB308 0px,
+        #EAB308 8px,
         transparent 8px,
         transparent 14px
       );
-      opacity: 0.85;
+      opacity: 0.88;
     }
 
     .hero-title {
@@ -653,9 +653,9 @@
     }
 
     .hero-byline {
-      margin: -6px 0 2px;
+      margin: -6px 0 1px;
       font-size: 0.72rem;
-      font-weight: 800;
+      font-weight: 850;
       letter-spacing: 0.24em;
       text-transform: uppercase;
       color: var(--text-dim);
@@ -669,18 +669,82 @@
       border-radius: 999px;
       background: var(--surface);
       border: 1.5px solid var(--border);
-      font-size: 0.76rem;
+      font-size: 0.75rem;
       font-weight: 800;
       color: var(--text);
+      max-width: 100%;
     }
 
+    .now-playing-pill.stopped {
+      background: var(--danger-soft);
+      border-color: var(--danger);
+      color: var(--danger);
+    }
+
+    .now-playing-pill span:last-child {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .quick-hero-row {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      margin-top: 2px;
+    }
+
+    .btn-stop-urgent {
+      min-height: 46px;
+      border-radius: 999px;
+      border: 1.5px solid #E11D48;
+      background: #E11D48;
+      color: #FFFFFF;
+      font-size: 0.82rem;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      box-shadow: 0 6px 18px rgba(225, 29, 72, 0.36);
+      will-change: transform;
+      transition: transform 0.12s var(--ease);
+    }
+
+    .btn-stop-urgent:active { transform: translate3d(0, 0, 0) scale(0.95); }
+
+    .btn-normal-instant {
+      min-height: 46px;
+      border-radius: 999px;
+      border: 1.5px solid var(--accent);
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-size: 0.82rem;
+      font-weight: 850;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      box-shadow: 0 5px 16px var(--accent-glow);
+      will-change: transform;
+      transition: transform 0.12s var(--ease);
+    }
+
+    .btn-normal-instant:active { transform: translate3d(0, 0, 0) scale(0.95); }
+
     /* ==========================================================================
-       64 LIVE ANIMATED 5x5 LED MATRIX TILES (NO NUMBERS!)
+       64 LIVE ANIMATED 5x5 LED MATRIX TILES (ZERO NUMBERS!)
        ========================================================================== */
     .anim-toolbar {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
       flex-wrap: wrap;
     }
 
@@ -691,7 +755,7 @@
       border: 1.5px solid var(--border-strong);
       background: var(--surface);
       color: var(--text);
-      font-size: 0.73rem;
+      font-size: 0.72rem;
       font-weight: 800;
       cursor: pointer;
       display: inline-flex;
@@ -714,11 +778,11 @@
       gap: 8px;
     }
 
-    @media (min-width: 460px) {
+    @media (min-width: 450px) {
       .anim-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
     }
 
-    @media (min-width: 560px) {
+    @media (min-width: 540px) {
       .anim-grid { grid-template-columns: repeat(8, minmax(0, 1fr)); }
     }
 
@@ -733,13 +797,13 @@
       display: grid;
       place-items: center;
       will-change: transform;
-      transition: transform 0.12s var(--ease), border-color 0.16s, box-shadow 0.16s;
+      transition: transform 0.12s var(--ease), border-color 0.15s, box-shadow 0.15s;
     }
 
-    .led-tile:active { transform: translate3d(0, 0, 0) scale(0.92); }
+    .led-tile:active { transform: translate3d(0, 0, 0) scale(0.91); }
     .led-tile.active {
       border-color: var(--accent);
-      box-shadow: 0 0 0 2px var(--accent), 0 6px 16px var(--accent-glow);
+      box-shadow: 0 0 0 2px var(--accent), 0 6px 15px var(--accent-glow);
     }
 
     .led-tile canvas {
@@ -750,7 +814,7 @@
     }
 
     /* ==========================================================================
-       CLEAN PILLS, SWITCHES, SLIDERS, INPUTS
+       BUTTONS, PILLS, SWITCHES, SLIDERS
        ========================================================================== */
     .pill-grid {
       display: grid;
@@ -762,13 +826,13 @@
 
     .pill-btn {
       min-height: 44px;
-      padding: 6px 10px;
+      padding: 7px 10px;
       border-radius: var(--r-md);
       border: 1.5px solid var(--border);
       background: var(--surface);
       color: var(--text);
-      font-size: 0.76rem;
-      font-weight: 750;
+      font-size: 0.75rem;
+      font-weight: 800;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
@@ -776,7 +840,7 @@
       gap: 6px;
       text-align: center;
       will-change: transform;
-      transition: transform 0.12s var(--ease), background-color 0.16s, border-color 0.16s, color 0.16s;
+      transition: transform 0.12s var(--ease), background-color 0.15s, border-color 0.15s, color 0.15s;
     }
 
     .pill-btn:active { transform: translate3d(0, 0, 0) scale(0.95); }
@@ -793,8 +857,10 @@
       color: var(--danger);
     }
 
-    .pill-btn.danger.active {
-      background: var(--danger);
+    .pill-btn.danger.active,
+    .pill-btn.danger-solid {
+      background: #E11D48;
+      border-color: #E11D48;
       color: #FFFFFF;
     }
 
@@ -804,7 +870,9 @@
       color: var(--ok);
     }
 
-    /* Smooth iOS-Style GPU Sliding Switches */
+    .pill-btn.full { grid-column: 1 / -1; }
+
+    /* Smooth GPU Sliding Switches */
     .switch {
       position: relative;
       display: inline-flex;
@@ -827,7 +895,7 @@
       height: 28px;
       border-radius: 999px;
       background: var(--switch-off);
-      border: 1px solid var(--border);
+      border: 1.5px solid var(--border);
       transition: background-color 0.2s var(--ease), border-color 0.2s var(--ease);
     }
 
@@ -836,14 +904,14 @@
       position: absolute;
       top: 2px;
       left: 2px;
-      width: 22px;
-      height: 22px;
+      width: 21px;
+      height: 21px;
       border-radius: 50%;
       background: var(--switch-knob);
-      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.22);
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.24);
       will-change: transform;
       transform: translate3d(0, 0, 0);
-      transition: transform 0.22s var(--ease);
+      transition: transform 0.2s var(--ease);
     }
 
     .switch input:checked + .switch-track {
@@ -885,10 +953,10 @@
     }
 
     .sw-tile.full { grid-column: 1 / -1; }
-    .sw-name { font-size: 0.78rem; font-weight: 800; color: var(--text); line-height: 1.15; }
+    .sw-name { font-size: 0.77rem; font-weight: 800; color: var(--text); line-height: 1.15; }
     .sw-note { font-size: 0.65rem; color: var(--text-muted); margin-top: 2px; }
 
-    /* Segmented Pills */
+    /* Segmented Controls */
     .segmented {
       display: grid;
       grid-auto-flow: column;
@@ -910,7 +978,7 @@
       font-weight: 800;
       cursor: pointer;
       will-change: transform;
-      transition: transform 0.12s var(--ease), background-color 0.16s, color 0.16s;
+      transition: transform 0.12s var(--ease), background-color 0.15s, color 0.15s;
     }
 
     .seg-btn:active { transform: translate3d(0, 0, 0) scale(0.95); }
@@ -956,7 +1024,7 @@
       background: var(--surface);
       border: 1.5px solid var(--border);
       border-radius: var(--r-lg);
-      padding: 13px;
+      padding: 12px 13px;
       display: flex;
       flex-direction: column;
       gap: 8px;
@@ -969,7 +1037,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 6px;
-      font-size: 0.67rem;
+      font-size: 0.66rem;
       font-weight: 800;
       letter-spacing: 0.06em;
       text-transform: uppercase;
@@ -979,7 +1047,7 @@
     .metric-val {
       font-family: var(--mono);
       font-variant-numeric: tabular-nums;
-      font-size: 1.38rem;
+      font-size: 1.36rem;
       font-weight: 850;
       letter-spacing: -0.025em;
       color: var(--text);
@@ -989,8 +1057,8 @@
       line-height: 1.1;
     }
 
-    .metric-val.volt { font-size: 1.2rem; }
-    .metric-unit { font-size: 0.69rem; font-weight: 700; color: var(--text-muted); }
+    .metric-val.volt { font-size: 1.18rem; }
+    .metric-unit { font-size: 0.68rem; font-weight: 700; color: var(--text-muted); }
 
     .bar-track {
       width: 100%;
@@ -1023,13 +1091,13 @@
     .sig-stats {
       display: flex;
       align-items: baseline;
-      gap: 12px;
+      gap: 11px;
       flex-wrap: wrap;
     }
 
     .sig-sub {
       font-family: var(--mono);
-      font-size: 0.78rem;
+      font-size: 0.77rem;
       font-weight: 750;
       color: var(--text-dim);
     }
@@ -1056,7 +1124,7 @@
     .sig-bar.lit { background: var(--accent); }
 
     /* ==========================================================================
-       SLIDERS, MESSENGER & VOICE-TO-BIT
+       SLIDERS, MESSENGER & 3 EXACT QUICK MESSAGE CARDS
        ========================================================================== */
     .slider-box {
       padding: 12px 13px;
@@ -1065,7 +1133,7 @@
       border: 1.5px solid var(--border);
       display: flex;
       flex-direction: column;
-      gap: 10px;
+      gap: 9px;
     }
 
     .slider-box + .slider-box { margin-top: 9px; }
@@ -1074,8 +1142,18 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      font-size: 0.78rem;
+      gap: 8px;
+      font-size: 0.77rem;
       font-weight: 800;
+    }
+
+    .slider-scale {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.64rem;
+      font-weight: 750;
+      color: var(--text-muted);
+      margin-top: -3px;
     }
 
     input[type="range"].studio-range {
@@ -1103,7 +1181,7 @@
     }
 
     input[type="range"].studio-range:active::-webkit-slider-thumb {
-      transform: translate3d(0, 0, 0) scale(1.15);
+      transform: translate3d(0, 0, 0) scale(1.16);
     }
 
     .input-row {
@@ -1121,13 +1199,20 @@
       border: 1.5px solid var(--border-strong);
       background: var(--surface);
       color: var(--text);
-      font-size: 0.85rem;
-      font-weight: 600;
+      font-size: 0.84rem;
+      font-weight: 750;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
       outline: none;
     }
 
     .text-input:focus { border-color: var(--accent); }
-    .text-input::placeholder { color: var(--text-muted); }
+    .text-input::placeholder {
+      color: var(--text-muted);
+      text-transform: none;
+      font-weight: 600;
+      letter-spacing: 0;
+    }
 
     .btn-voice {
       width: 46px;
@@ -1141,13 +1226,13 @@
       cursor: pointer;
       flex-shrink: 0;
       will-change: transform;
-      transition: transform 0.12s var(--ease), background-color 0.16s;
+      transition: transform 0.12s var(--ease), background-color 0.15s;
     }
 
     .btn-voice:active { transform: translate3d(0, 0, 0) scale(0.92); }
     .btn-voice.listening {
-      background: var(--danger);
-      border-color: var(--danger);
+      background: #E11D48;
+      border-color: #E11D48;
       color: #FFFFFF;
       animation: alertPulse 0.6s infinite alternate;
     }
@@ -1160,7 +1245,7 @@
       background: var(--accent);
       color: var(--accent-ink);
       font-size: 0.82rem;
-      font-weight: 800;
+      font-weight: 850;
       cursor: pointer;
       flex-shrink: 0;
       will-change: transform;
@@ -1170,10 +1255,73 @@
     .btn-send:active { transform: translate3d(0, 0, 0) scale(0.95); }
 
     .voice-caption {
-      margin: 8px 2px 0;
-      font-size: 0.69rem;
+      margin: 7px 2px 0;
+      font-size: 0.68rem;
       color: var(--text-muted);
-      line-height: 1.4;
+      line-height: 1.38;
+    }
+
+    .quick-msg-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .quick-msg-btn {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: var(--r-md);
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      text-align: left;
+      will-change: transform;
+      transition: transform 0.12s var(--ease), border-color 0.15s, background-color 0.15s;
+    }
+
+    .quick-msg-btn:active { transform: translate3d(0, 0, 0) scale(0.97); }
+    .quick-msg-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+      box-shadow: 0 4px 12px var(--accent-glow);
+    }
+
+    .qm-left {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .qm-title {
+      font-size: 0.64rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      opacity: 0.72;
+    }
+
+    .qm-text {
+      font-size: 0.82rem;
+      font-weight: 850;
+      letter-spacing: 0.03em;
+      word-break: break-word;
+    }
+
+    .qm-send-tag {
+      font-size: 0.68rem;
+      font-weight: 800;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid currentColor;
+      opacity: 0.78;
+      flex-shrink: 0;
     }
 
     /* 8-Mode Mobile Alarm Grid */
@@ -1191,7 +1339,7 @@
     /* Collapsible Drawers */
     .acc-btn {
       width: 100%;
-      min-height: 40px;
+      min-height: 38px;
       background: none;
       border: none;
       padding: 0;
@@ -1210,11 +1358,11 @@
     }
 
     .chev.open { transform: translate3d(0, 0, 0) rotate(180deg); }
-    .acc-body { display: none; margin-top: 12px; }
+    .acc-body { display: none; margin-top: 11px; }
     .acc-body.open { display: block; }
 
     .activity-log {
-      max-height: 165px;
+      max-height: 160px;
       overflow-y: auto;
       -webkit-overflow-scrolling: touch;
       border-radius: var(--r-md);
@@ -1224,7 +1372,7 @@
       display: flex;
       flex-direction: column;
       gap: 6px;
-      font-size: 0.74rem;
+      font-size: 0.73rem;
     }
 
     .log-row {
@@ -1236,7 +1384,7 @@
 
     .log-time {
       font-family: var(--mono);
-      font-size: 0.66rem;
+      font-size: 0.65rem;
       color: var(--text-muted);
       flex-shrink: 0;
     }
@@ -1264,9 +1412,9 @@
       color: var(--text);
       font-size: 0.76rem;
       font-weight: 800;
-      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.22);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.24);
       text-align: center;
-      animation: toastPop 0.18s var(--ease);
+      animation: toastPop 0.16s var(--ease);
     }
 
     @keyframes toastPop {
@@ -1277,11 +1425,11 @@
     .signature {
       text-align: center;
       font-size: 0.72rem;
-      font-weight: 800;
-      letter-spacing: 0.14em;
+      font-weight: 850;
+      letter-spacing: 0.15em;
       text-transform: uppercase;
       color: var(--text-muted);
-      padding: 6px 0 10px;
+      padding: 6px 0 12px;
     }
   </style>
 </head>
@@ -1295,7 +1443,7 @@
         <div id="alertReason" class="alert-pill">Security Alert</div>
       </div>
       <div class="alert-actions">
-        <button id="btnSilenceBanner" class="btn-alert light" type="button">Silence Phone</button>
+        <button id="btnSilenceBanner" class="btn-alert light" type="button">Stop Siren</button>
         <button id="btnDisarmBanner" class="btn-alert dark" type="button">Disarm All</button>
       </div>
     </section>
@@ -1318,15 +1466,15 @@
     <div class="theme-bar" role="group" aria-label="Color Themes">
       <span class="theme-label"><span id="themeName">White &amp; Yellow</span></span>
       <div class="theme-dots">
-        <button class="theme-dot active" data-set-theme="white-yellow"    title="White & Yellow"    aria-label="White and Yellow theme"    type="button"></button>
-        <button class="theme-dot"        data-set-theme="black-white"     title="Black & White"     aria-label="Black and White theme"     type="button"></button>
-        <button class="theme-dot"        data-set-theme="white-black"     title="White & Black"     aria-label="White and Black theme"     type="button"></button>
+        <button class="theme-dot active" data-set-theme="white-yellow"    title="White & Yellow"     aria-label="White and Yellow theme"     type="button"></button>
+        <button class="theme-dot"        data-set-theme="black-white"     title="Black & White"      aria-label="Black and White theme"      type="button"></button>
+        <button class="theme-dot"        data-set-theme="white-black"     title="White & Black"      aria-label="White and Black theme"      type="button"></button>
         <button class="theme-dot"        data-set-theme="lightblue-white" title="Light Blue & White" aria-label="Light Blue and White theme" type="button"></button>
         <button class="theme-dot"        data-set-theme="neongreen-black" title="Neon Green & Black" aria-label="Neon Green and Black theme" type="button"></button>
       </div>
     </div>
 
-    <!-- HERO KEYCHAIN CARD -->
+    <!-- HERO KEYCHAIN CARD WITH INSTANT STOP ALL & NORMAL BUTTONS -->
     <header class="card hero-card">
       <div class="keychain-shell">
         <div class="keychain-ring" aria-hidden="true"></div>
@@ -1344,20 +1492,36 @@
       <h1 class="hero-title">micro:bit Keychain</h1>
       <div class="hero-byline">BY OM PRAKASH</div>
 
-      <div class="now-playing-pill">
-        <span class="dot"></span>
+      <div id="nowPlayingPill" class="now-playing-pill">
+        <span id="nowPlayingDot" class="dot"></span>
         <span id="nowPlayingName">Heartbeat</span>
+      </div>
+
+      <!-- INSTANT QUICK ACTION ROW -->
+      <div class="quick-hero-row">
+        <button id="btnStopAllHero" class="btn-stop-urgent" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <rect x="4" y="4" width="16" height="16" rx="3"/>
+          </svg>
+          <span>STOP ALL</span>
+        </button>
+        <button id="btnNormalHero" class="btn-normal-instant" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="5 3 19 12 5 21 5 3"/>
+          </svg>
+          <span>Normal</span>
+        </button>
       </div>
     </header>
 
-    <!-- 64 LIVE ANIMATED 5x5 LED MATRIX TILES (NO NUMBERS!) -->
+    <!-- 1. 64 LIVE ANIMATED 5x5 LED MATRIX TILES -->
     <section class="card" aria-label="LED Animations">
       <div class="card-head">
         <h2 class="card-title"><span class="dot"></span>LED Animations</h2>
         <div class="anim-toolbar">
           <button id="btnNextAnim" class="btn-mini accent" type="button">Next</button>
           <label class="btn-mini" style="cursor:pointer;">
-            <span>Animate Grid</span>
+            <span>Animate</span>
             <input id="chkAnimateGrid" type="checkbox" checked style="accent-color:var(--accent);margin:0;" />
           </label>
         </div>
@@ -1365,29 +1529,31 @@
       <div id="animGrid" class="anim-grid"></div>
     </section>
 
-    <!-- CLEAN DISPLAY MODES -->
+    <!-- 2. DISPLAY MODES CARD -->
     <section class="card" aria-label="Display Modes">
       <div class="card-head">
         <h2 class="card-title"><span class="dot"></span>Display Modes</h2>
-        <span id="modeBadge" class="badge accent">Auto Loop</span>
+        <span id="modeBadge" class="badge accent">Normal</span>
       </div>
       <div class="pill-grid">
-        <button class="pill-btn active" data-mode="Auto Loop"    data-cmd="/m 0"  type="button">Auto Loop</button>
-        <button class="pill-btn"        data-mode="Preset 1"     data-cmd="/m 1"  type="button">Preset 1</button>
-        <button class="pill-btn"        data-mode="Smooth Fade"  data-cmd="/m 3"  type="button">Smooth Fade</button>
-        <button class="pill-btn"        data-mode="Pulse Eyes"   data-cmd="/m 4"  type="button">Pulse Eyes</button>
-        <button class="pill-btn"        data-mode="Mic Bars"     data-cmd="/m 5"  type="button">Mic Bars</button>
-        <button class="pill-btn"        data-mode="Mic Fill"     data-cmd="/m 6"  type="button">Mic Fill</button>
-        <button class="pill-btn"        data-mode="Waterfall"    data-cmd="/m 7"  type="button">Waterfall</button>
-        <button class="pill-btn"        data-mode="Clap Finder"  data-cmd="/m 9"  type="button">Clap Finder</button>
-        <button class="pill-btn"        data-mode="Step Counter" data-cmd="/m 10" type="button">Step Counter</button>
-        <button class="pill-btn"        data-mode="Theft Guard"  data-cmd="/m 11" type="button">Theft Guard</button>
-        <button class="pill-btn"        data-mode="BT Beacon"    data-cmd="/bt"   type="button">BT Beacon</button>
+        <button class="pill-btn active" data-mode="Normal"       data-mode-id="0"  data-cmd="/normal" type="button">Normal</button>
+        <button class="pill-btn"        data-mode="Auto Loop"    data-mode-id="0"  data-cmd="/m 0"    type="button">Auto Loop</button>
+        <button class="pill-btn"        data-mode="Preset 1"     data-mode-id="1"  data-cmd="/m 1"    type="button">Preset 1</button>
+        <button class="pill-btn"        data-mode="Smooth Fade"  data-mode-id="3"  data-cmd="/m 3"    type="button">Smooth Fade</button>
+        <button class="pill-btn"        data-mode="Pulse Eyes"   data-mode-id="4"  data-cmd="/m 4"    type="button">Pulse Eyes</button>
+        <button class="pill-btn"        data-mode="Mic Bars"     data-mode-id="5"  data-cmd="/m 5"    type="button">Mic Bars</button>
+        <button class="pill-btn"        data-mode="Mic Fill"     data-mode-id="6"  data-cmd="/m 6"    type="button">Mic Fill</button>
+        <button class="pill-btn"        data-mode="Waterfall"    data-mode-id="7"  data-cmd="/m 7"    type="button">Waterfall</button>
+        <button class="pill-btn"        data-mode="Clap Finder"  data-mode-id="9"  data-cmd="/m 9"    type="button">Clap Finder</button>
+        <button class="pill-btn"        data-mode="Step Counter" data-mode-id="10" data-cmd="/m 10"   type="button">Step Counter</button>
+        <button class="pill-btn"        data-mode="Theft Guard"  data-mode-id="11" data-cmd="/m 11"   type="button">Theft Guard</button>
+        <button class="pill-btn"        data-mode="BT Beacon"    data-mode-id="22" data-cmd="/m 22"   type="button">BT Beacon</button>
+        <button id="btnStopAllModes" class="pill-btn danger-solid full" type="button">Stop All</button>
       </div>
     </section>
 
-    <!-- 7 REAL-TIME TELEMETRY CARDS -->
-    <section class="card" aria-label="Live Telemetry">
+    <!-- 3. LIVE SENSORS CARD (7 TELEMETRY CARDS) -->
+    <section class="card" aria-label="Live Sensors">
       <div class="card-head">
         <h2 class="card-title"><span class="dot ok"></span>Live Sensors</h2>
         <span id="lastUpdated" class="badge">Ready</span>
@@ -1469,7 +1635,7 @@
         </div>
 
         <div class="metric-card">
-          <div class="metric-head"><span>CPU Voltage</span><span id="tagCpu">Core</span></div>
+          <div class="metric-head"><span>CPU Voltage</span><span id="tagCpu">CORE</span></div>
           <div id="valCpu" class="metric-val volt">-.----<span class="metric-unit">V</span></div>
           <div class="bar-track"><div id="barCpu" class="bar-fill"></div></div>
         </div>
@@ -1495,7 +1661,7 @@
       </div>
     </section>
 
-    <!-- SMOOTH CONTROLS & SWITCHES -->
+    <!-- 4. CONTROLS & SWITCHES CARD -->
     <section class="card" aria-label="Controls and Switches">
       <div class="card-head">
         <h2 class="card-title"><span class="dot"></span>Controls &amp; Switches</h2>
@@ -1550,25 +1716,25 @@
       <div class="slider-box">
         <div class="slider-head">
           <span>LED Brightness</span>
-          <span id="badgeBrt" class="badge accent">200</span>
+          <span id="badgeBrt" class="badge accent">255</span>
         </div>
-        <input id="rngBrt" class="studio-range" type="range" min="0" max="255" value="200" aria-label="LED Brightness" />
+        <input id="rngBrt" class="studio-range" type="range" min="0" max="255" value="255" aria-label="LED Brightness" />
       </div>
 
       <div class="slider-box">
         <div class="slider-head">
           <span>Speaker Volume</span>
-          <span id="badgeVol" class="badge accent">160</span>
+          <span id="badgeVol" class="badge accent">255</span>
         </div>
-        <input id="rngVol" class="studio-range" type="range" min="0" max="255" value="160" aria-label="Speaker Volume" />
+        <input id="rngVol" class="studio-range" type="range" min="0" max="255" value="255" aria-label="Speaker Volume" />
       </div>
     </section>
 
-    <!-- MESSENGER & VOICE-TO-BIT -->
-    <section class="card" aria-label="Messenger and Voice to Bit">
+    <!-- 5. MESSENGER & VOICE CARD (AUTO-CAPITALIZE + SLIDE SPEED + 3 QUICK MESSAGES) -->
+    <section class="card" aria-label="Messenger and Voice">
       <div class="card-head">
         <h2 class="card-title"><span class="dot"></span>Messenger &amp; Voice</h2>
-        <span id="txtStyleBadge" class="badge">Slide Scroll</span>
+        <span id="txtStyleBadge" class="badge accent">Slide Scroll</span>
       </div>
 
       <form id="textForm" class="input-row" autocomplete="off">
@@ -1583,7 +1749,7 @@
         </button>
         <button class="btn-send" type="submit">Send</button>
       </form>
-      <p class="voice-caption">Speak to send text to your Micro:bit • Raw audio streaming isn't supported over Micro:bit BLE UART.</p>
+      <p class="voice-caption">Always sent in crisp CAPITAL LETTERS • Tap the mic to dictate and send instantly.</p>
 
       <div class="sub-label">Text Style</div>
       <div class="segmented" role="group" aria-label="Text Style">
@@ -1591,33 +1757,68 @@
         <button class="seg-btn" data-txt-style="direct" type="button">Flash Direct</button>
       </div>
 
+      <div class="sub-label">Letter Slide Speed</div>
+      <div class="slider-box">
+        <div class="slider-head">
+          <span>Slide Speed</span>
+          <span id="badgeSpeed" class="badge accent">6 · Normal</span>
+        </div>
+        <input id="rngSpeed" class="studio-range" type="range" min="1" max="10" step="1" value="6" aria-label="Letter Slide Speed" />
+        <div class="slider-scale">
+          <span>1 · Slow</span>
+          <span>6 · Normal</span>
+          <span>10 · Turbo</span>
+        </div>
+      </div>
+
       <div class="sub-label">Quick Messages</div>
-      <div class="pill-grid">
-        <button class="pill-btn" data-quick-msg="Message 1" data-cmd="/t1" type="button">Message 1</button>
-        <button class="pill-btn" data-quick-msg="Message 2" data-cmd="/t2" type="button">Message 2</button>
-        <button class="pill-btn" data-quick-msg="Message 3" data-cmd="/t3" type="button">Message 3</button>
+      <div class="quick-msg-stack">
+        <button class="quick-msg-btn" data-quick-cmd="/msg1" data-quick-text="HII GUY'S KEEP SILENT" type="button">
+          <span class="qm-left">
+            <span class="qm-title">Message 1</span>
+            <span class="qm-text">HII GUY'S KEEP SILENT</span>
+          </span>
+          <span class="qm-send-tag">Send</span>
+        </button>
+
+        <button class="quick-msg-btn" data-quick-cmd="/msg2" data-quick-text="BITCH I HAVE MY <3" type="button">
+          <span class="qm-left">
+            <span class="qm-title">Message 2</span>
+            <span class="qm-text">BITCH I HAVE MY &lt;3</span>
+          </span>
+          <span class="qm-send-tag">Send</span>
+        </button>
+
+        <button class="quick-msg-btn" data-quick-cmd="/msg3" data-quick-text="KEEP DISTANCE" type="button">
+          <span class="qm-left">
+            <span class="qm-title">Message 3</span>
+            <span class="qm-text">KEEP DISTANCE</span>
+          </span>
+          <span class="qm-send-tag">Send</span>
+        </button>
       </div>
     </section>
 
-    <!-- SECURITY & 8-MODE HIGH-POWER MOBILE ALARM ENGINE -->
-    <section class="card" aria-label="Security and Mobile Alarm Engine">
+    <!-- 6. SECURITY & 8-MODE HIGH-POWER MOBILE ALARM ENGINE -->
+    <section class="card" aria-label="Security and Mobile Alarm">
       <div class="card-head">
         <h2 class="card-title"><span class="dot danger"></span>Security &amp; Mobile Alarm</h2>
         <span id="alarmModeBadge" class="badge accent">Air Raid</span>
       </div>
 
       <div class="grid-2" style="margin-bottom:10px;">
-        <button id="btnArm" class="pill-btn danger" data-cmd="/arm" type="button">Arm Guard</button>
-        <button class="pill-btn danger" data-cmd="/siren" type="button">Board Siren</button>
-        <button class="pill-btn" data-cmd="/clap" type="button">Clap Find</button>
-        <button class="pill-btn ok-btn" data-cmd="/stop" type="button">Disarm All</button>
+        <button id="btnArm" class="pill-btn danger" data-sec-cmd="/arm" type="button">Arm Guard</button>
+        <button class="pill-btn danger" data-sec-cmd="/siren" type="button">Board Siren</button>
+        <button class="pill-btn" data-sec-cmd="/clap" type="button">Clap Find</button>
+        <button id="btnDisarmAll" class="pill-btn ok-btn" type="button">Disarm All</button>
+        <button id="btnStopAllSec" class="pill-btn danger-solid full" type="button">Stop All</button>
       </div>
 
       <div class="sub-label">Board Siren Tone</div>
       <div class="segmented" role="group" aria-label="Board Siren Tone">
-        <button class="seg-btn active" data-tone="1" type="button">Classic</button>
-        <button class="seg-btn" data-tone="2" type="button">Pulse</button>
-        <button class="seg-btn" data-tone="3" type="button">Max Blast</button>
+        <button class="seg-btn active" data-tone="0" type="button">Classic</button>
+        <button class="seg-btn" data-tone="1" type="button">Pulse</button>
+        <button class="seg-btn" data-tone="2" type="button">Max Blast</button>
       </div>
 
       <div class="sub-label">Mobile Alarm Engine</div>
@@ -1641,8 +1842,8 @@
       </div>
 
       <div class="grid-2">
-        <button id="btnTestAlarm" class="pill-btn danger" type="button">Test Alarm</button>
-        <button id="btnSilence" class="pill-btn ok-btn" type="button">Silence</button>
+        <button id="btnTestAlarm" class="pill-btn danger" type="button">Test Siren</button>
+        <button id="btnSilence" class="pill-btn ok-btn" type="button">Stop Siren</button>
       </div>
     </section>
 
@@ -1659,20 +1860,6 @@
       </div>
     </section>
 
-    <!-- EXPANDABLE OFFLINE SETUP DRAWER -->
-    <section class="card" aria-label="Offline Setup">
-      <button id="btnOfflineAcc" class="acc-btn" type="button" aria-expanded="false">
-        <span class="card-title"><span class="dot"></span>Offline Setup</span>
-        <span id="cacheBadge" class="badge">Ready</span>
-      </button>
-      <div id="offlineBody" class="acc-body">
-        <div class="grid-2">
-          <button id="dlSw" class="pill-btn" type="button">Download Service Worker</button>
-          <button id="dlManifest" class="pill-btn" type="button">Download App Manifest</button>
-        </div>
-      </div>
-    </section>
-
     <footer class="signature">micro:bit Keychain • BY OM PRAKASH</footer>
   </main>
 
@@ -1683,18 +1870,18 @@
       'use strict';
 
       /* ========================================================================
-         CONSTANTS & 5 LUXURY THEMES
+         CONSTANTS, NORDIC UART UUIDS & 5 LUXURY THEMES
          ======================================================================== */
       const UART_SERVICE_UUID = '6e400001-b5a3-f393-e0a9-e50e24dcca9e';
       const UART_RX_UUID      = '6e400002-b5a3-f393-e0a9-e50e24dcca9e';
       const UART_TX_UUID      = '6e400003-b5a3-f393-e0a9-e50e24dcca9e';
       const BLE_CHUNK_BYTES   = 20;
-      const BLE_CHUNK_DELAY   = 22;
+      const BLE_CHUNK_DELAY   = 20;
 
       const THEMES = {
-        'white-yellow':    { label: 'White & Yellow',    bg: '#FDFCF7' },
-        'black-white':     { label: 'Black & White',     bg: '#000000' },
-        'white-black':     { label: 'White & Black',     bg: '#FFFFFF' },
+        'white-yellow':    { label: 'White & Yellow',     bg: '#FFFFFF' },
+        'black-white':     { label: 'Black & White',      bg: '#000000' },
+        'white-black':     { label: 'White & Black',      bg: '#FFFFFF' },
         'lightblue-white': { label: 'Light Blue & White', bg: '#E0F2FE' },
         'neongreen-black': { label: 'Neon Green & Black', bg: '#76FF03' }
       };
@@ -1710,10 +1897,13 @@
         'hyper-sonic':    'Hyper Sonic'
       };
 
+      const SPEED_LABELS = {
+        1: 'Slow', 2: 'Calm', 3: 'Easy', 4: 'Steady', 5: 'Smooth',
+        6: 'Normal', 7: 'Brisk', 8: 'Fast', 9: 'Rapid', 10: 'Turbo'
+      };
+
       /* ========================================================================
-         64 DISTINCT MULTI-FRAME 5x5 LED ANIMATIONS
-         Each frame is encoded as a 25-character string ('1' = lit, '0' = off)
-         converted to a 25-bit integer at boot for ultra-fast 120fps rendering.
+         64 LIVE MULTI-FRAME 5x5 LED ANIMATIONS (BITMASK PACKED)
          ======================================================================== */
       function pack(rows) {
         let mask = 0;
@@ -1787,7 +1977,7 @@
         ['Pulse Ring',       [['.###.','#...#','#...#','#...#','.###.'], ['.....','..#..','.#.#.','..#..','.....']]],
         ['Matrix Drop',      [['#...#','.#.#.','..#..','.....','.....'], ['.....','#...#','.#.#.','..#..','.....'], ['.....','.....','#...#','.#.#.','..#..']]],
         ['Eyes Glance',      [['.....','##.##','##.##','.....','.....'], ['.....','.#..#','.#..#','.....','.....'], ['.....','#..#.','#..#.','.....','.....']]],
-        ['Smile Wave',       [['.....','.#.#.','.....','#...#','.###.'], ['.#.#.','.....','#...#','.###.','.....']]],
+        ['Alien',            [['#...#','.###.','#.#.#','#####','.#.#.'], ['#...#','.###.','#####','#####','#...#']]],
         ['Twin Peaks',       [['.....','.#.#.','#.#.#','#...#','#####'], ['.#.#.','#.#.#','#...#','#####','.....']]],
         ['Orbit',            [['..#..','.....','..#..','.....','..#..'], ['....#','.....','..#..','.....','#....'], ['.....','.....','#.#.#','.....','.....'], ['#....','.....','..#..','.....','....#']]],
         ['Confetti',         [['#...#','..#..','.#.#.','.....','#.#.#'], ['.#.#.','.....','#...#','..#..','.#.#.']]]
@@ -1798,7 +1988,7 @@
         frames: frames.map(pack)
       }));
 
-      /* Compact 5x5 Bitmap Font for Hero Text Scrolling */
+      /* 5x5 Uppercase Font + Apostrophe + Heart Glyph ('\u2665' mapped from '<3') */
       const FONT_5X5 = {
         ' ': [0,0,0,0,0],
         'A': [0x0E,0x11,0x1F,0x11,0x11], 'B': [0x1E,0x11,0x1E,0x11,0x1E], 'C': [0x0E,0x11,0x10,0x11,0x0E],
@@ -1814,19 +2004,21 @@
         '3': [0x1E,0x01,0x0E,0x01,0x1E], '4': [0x12,0x12,0x1F,0x02,0x02], '5': [0x1F,0x10,0x1E,0x01,0x1E],
         '6': [0x0E,0x10,0x1E,0x11,0x0E], '7': [0x1F,0x01,0x02,0x04,0x04], '8': [0x0E,0x11,0x0E,0x11,0x0E],
         '9': [0x0E,0x11,0x0F,0x01,0x0E], '!': [0x04,0x04,0x04,0x00,0x04], '?': [0x0E,0x11,0x02,0x00,0x04],
-        '-': [0x00,0x00,0x0E,0x00,0x00], '.': [0x00,0x00,0x00,0x00,0x04]
+        '-': [0x00,0x00,0x0E,0x00,0x00], '.': [0x00,0x00,0x00,0x00,0x04], "'": [0x04,0x04,0x00,0x00,0x00],
+        '<': [0x02,0x04,0x08,0x04,0x02], '\u2665': [0x0A,0x1F,0x1F,0x0E,0x04]
       };
 
       /* ========================================================================
-         STATE
+         APPLICATION STATE
          ======================================================================== */
       const state = {
         device: null,
-        txNotifyChar: null,
-        rxWriteChar: null,
+        notifyChar: null,
+        writeChar: null,
         connected: false,
         connecting: false,
         demo: false,
+        halted: false,
         rxBuffer: '',
         writeQueue: [],
         writing: false,
@@ -1835,8 +2027,9 @@
         lastRssiAt: 0,
         live2s: false,
         liveTimer: null,
+        pingTimer: null,
         demoTimer: null,
-        demoSteps: 148,
+        demoSteps: 142,
         armed: false,
         phoneAuto: true,
         alarmMode: 'air-raid',
@@ -1845,18 +2038,25 @@
         animateGrid: true,
         animStep: 0,
         lastAnimTick: 0,
+        textStyle: 'slide',
+        slideLevel: 6,
+        slideDelayMs: 130,
         scrollCols: null,
         scrollPos: 0,
-        lastScrollTick: 0,
+        flashGlyphs: null,
+        flashIdx: 0,
+        lastTextTick: 0,
         brtTimer: null,
         brtPending: null,
         volTimer: null,
         volPending: null,
+        spdTimer: null,
+        spdPending: null,
         keepAlive: false,
         wakeLock: null,
         keepAliveCtx: null,
         keepAliveOsc: null,
-        ledColors: { on: '#FFD028', glow: 'rgba(255,208,40,0.78)', off: 'rgba(255,255,255,0.1)' }
+        ledColors: { on: '#FACC15', glow: 'rgba(250,204,21,0.85)', off: 'rgba(255,255,255,0.11)' }
       };
 
       const encoder = new TextEncoder();
@@ -1879,11 +2079,16 @@
         btnScanAll: $('btnScanAll'),
         btnFullscreen: $('btnFullscreen'),
         heroCanvas: $('heroCanvas'),
+        nowPlayingPill: $('nowPlayingPill'),
+        nowPlayingDot: $('nowPlayingDot'),
         nowPlayingName: $('nowPlayingName'),
+        btnStopAllHero: $('btnStopAllHero'),
+        btnNormalHero: $('btnNormalHero'),
         btnNextAnim: $('btnNextAnim'),
         chkAnimateGrid: $('chkAnimateGrid'),
         animGrid: $('animGrid'),
         modeBadge: $('modeBadge'),
+        btnStopAllModes: $('btnStopAllModes'),
         lastUpdated: $('lastUpdated'),
         btnRefresh: $('btnRefresh'),
         guardBadge: $('guardBadge'),
@@ -1925,7 +2130,11 @@
         textForm: $('textForm'),
         textInput: $('textInput'),
         btnVoice: $('btnVoice'),
+        rngSpeed: $('rngSpeed'),
+        badgeSpeed: $('badgeSpeed'),
         btnArm: $('btnArm'),
+        btnDisarmAll: $('btnDisarmAll'),
+        btnStopAllSec: $('btnStopAllSec'),
         alarmModeBadge: $('alarmModeBadge'),
         rngAlarmVol: $('rngAlarmVol'),
         badgeAlarmVol: $('badgeAlarmVol'),
@@ -1935,11 +2144,6 @@
         logChev: $('logChev'),
         logBody: $('logBody'),
         activityLog: $('activityLog'),
-        btnOfflineAcc: $('btnOfflineAcc'),
-        offlineBody: $('offlineBody'),
-        cacheBadge: $('cacheBadge'),
-        dlSw: $('dlSw'),
-        dlManifest: $('dlManifest'),
         toastHost: $('toastHost')
       };
 
@@ -1947,13 +2151,13 @@
       const tileContexts = [];
 
       /* ========================================================================
-         THEME ENGINE (5 EXACT LUXURY THEMES)
+         THEME ENGINE (5 EXACT LUXURY COLOR THEMES)
          ======================================================================== */
       function refreshLedPalette() {
         const cs = getComputedStyle(document.documentElement);
-        state.ledColors.on   = cs.getPropertyValue('--led-on').trim() || '#FFD028';
-        state.ledColors.glow = cs.getPropertyValue('--led-glow').trim() || 'rgba(255,208,40,0.75)';
-        state.ledColors.off  = cs.getPropertyValue('--led-off').trim() || 'rgba(255,255,255,0.1)';
+        state.ledColors.on   = cs.getPropertyValue('--led-on').trim() || '#FACC15';
+        state.ledColors.glow = cs.getPropertyValue('--led-glow').trim() || 'rgba(250,204,21,0.85)';
+        state.ledColors.off  = cs.getPropertyValue('--led-off').trim() || 'rgba(255,255,255,0.11)';
       }
 
       function applyTheme(key, persist = true) {
@@ -1968,12 +2172,12 @@
         drawHeroMatrix();
         drawAllTiles();
         if (persist) {
-          try { localStorage.setItem('mb_keychain_theme_v1', t); } catch (e) {}
+          try { localStorage.setItem('mb_keychain_theme_v2', t); } catch (e) {}
         }
       }
 
       /* ========================================================================
-         5x5 LED RENDERER & UNIFIED 120FPS LOOP
+         5x5 LED MATRIX ENGINE & UNIFIED 120FPS LOOP
          ======================================================================== */
       function drawMatrix(ctx, size, mask, isHero) {
         ctx.clearRect(0, 0, size, size);
@@ -2004,7 +2208,22 @@
         }
       }
 
+      function glyphRowsToMask(rows) {
+        let mask = 0;
+        for (let r = 0; r < 5; r++) {
+          const bits = rows[r] || 0;
+          for (let c = 0; c < 5; c++) {
+            if (bits & (1 << (4 - c))) mask |= (1 << (r * 5 + c));
+          }
+        }
+        return mask;
+      }
+
       function drawHeroMatrix() {
+        if (state.halted) {
+          drawMatrix(heroCtx, 132, 0, true);
+          return;
+        }
         let mask = 0;
         if (state.scrollCols) {
           for (let c = 0; c < 5; c++) {
@@ -2013,6 +2232,8 @@
               if (colBits & (1 << r)) mask |= (1 << (r * 5 + c));
             }
           }
+        } else if (state.flashGlyphs) {
+          mask = state.flashGlyphs[state.flashIdx] || 0;
         } else {
           const anim = ANIMS[state.activeAnim] || ANIMS[0];
           mask = anim.frames[state.animStep % anim.frames.length];
@@ -2023,7 +2244,7 @@
       function drawAllTiles() {
         for (let i = 0; i < tileContexts.length; i++) {
           const anim = ANIMS[i];
-          const frameIdx = state.animateGrid ? (state.animStep % anim.frames.length) : 0;
+          const frameIdx = (state.animateGrid && !state.halted) ? (state.animStep % anim.frames.length) : 0;
           drawMatrix(tileContexts[i], 60, anim.frames[frameIdx], false);
         }
       }
@@ -2053,39 +2274,68 @@
         el.animGrid.appendChild(frag);
       }
 
-      function selectAnimation(idx, sendToBoard) {
-        state.activeAnim = ((idx % ANIMS.length) + ANIMS.length) % ANIMS.length;
+      function setHeroStatus(label, isStopped = false) {
+        el.nowPlayingName.textContent = label;
+        el.nowPlayingPill.classList.toggle('stopped', isStopped);
+        el.nowPlayingDot.className = isStopped ? 'dot danger' : 'dot';
+      }
+
+      function clearTextPreview() {
         state.scrollCols = null;
-        el.nowPlayingName.textContent = ANIMS[state.activeAnim].name;
+        state.flashGlyphs = null;
+      }
+
+      function selectAnimation(idx, sendToBoard) {
+        state.halted = false;
+        clearTextPreview();
+        state.activeAnim = ((idx % ANIMS.length) + ANIMS.length) % ANIMS.length;
+        setHeroStatus(ANIMS[state.activeAnim].name, false);
         const prev = el.animGrid.querySelector('.led-tile.active');
         if (prev) prev.classList.remove('active');
         const next = el.animGrid.querySelector(`.led-tile[data-anim-idx="${state.activeAnim}"]`);
         if (next) next.classList.add('active');
         drawHeroMatrix();
         if (sendToBoard) {
-          sendCmd('/a ' + (state.activeAnim + 1), 'Playing ' + ANIMS[state.activeAnim].name);
+          sendCmd('/a ' + (state.activeAnim + 1), 'Animation: ' + ANIMS[state.activeAnim].name);
         }
       }
 
-      function startHeroTextScroll(text) {
-        const upper = String(text || '').toUpperCase();
-        const cols = [0, 0, 0, 0, 0];
-        for (let chIdx = 0; chIdx < upper.length; chIdx++) {
-          const glyph = FONT_5X5[upper[chIdx]] || FONT_5X5[' '];
-          for (let c = 0; c < 5; c++) {
-            let colBits = 0;
-            for (let r = 0; r < 5; r++) {
-              if (glyph[r] & (1 << (4 - c))) colBits |= (1 << r);
-            }
-            cols.push(colBits);
+      function startHeroMessagePreview(rawText) {
+        state.halted = false;
+        clearTextPreview();
+        const upper = String(rawText || '').trim().toUpperCase();
+        if (!upper) return;
+        const normalized = upper.replace(/<3/g, '\u2665');
+
+        if (state.textStyle === 'direct') {
+          const glyphs = [];
+          for (let i = 0; i < normalized.length; i++) {
+            const g = FONT_5X5[normalized[i]] || FONT_5X5[' '];
+            glyphs.push(glyphRowsToMask(g));
+            glyphs.push(0);
           }
-          cols.push(0);
+          state.flashGlyphs = glyphs;
+          state.flashIdx = 0;
+        } else {
+          const cols = [0, 0, 0, 0, 0];
+          for (let i = 0; i < normalized.length; i++) {
+            const glyph = FONT_5X5[normalized[i]] || FONT_5X5[' '];
+            for (let c = 0; c < 5; c++) {
+              let colBits = 0;
+              for (let r = 0; r < 5; r++) {
+                if (glyph[r] & (1 << (4 - c))) colBits |= (1 << r);
+              }
+              cols.push(colBits);
+            }
+            cols.push(0);
+          }
+          cols.push(0, 0, 0, 0, 0);
+          state.scrollCols = cols;
+          state.scrollPos = 0;
         }
-        cols.push(0, 0, 0, 0, 0);
-        state.scrollCols = cols;
-        state.scrollPos = 0;
-        state.lastScrollTick = performance.now();
-        el.nowPlayingName.textContent = 'Scrolling: ' + text;
+        state.lastTextTick = performance.now();
+        setHeroStatus(upper, false);
+        drawHeroMatrix();
       }
 
       /* Smooth 120fps GPU Bar Interpolation */
@@ -2104,9 +2354,8 @@
         if (b) b.target = Math.max(0, Math.min(1, frac));
       }
 
-      /* Single Unified requestAnimationFrame Loop */
+      /* Single Unified 120fps requestAnimationFrame Loop */
       function masterLoop(now) {
-        // 1. Interpolate telemetry bars smoothly at 120Hz
         for (const k in bars) {
           const b = bars[k];
           const diff = b.target - b.cur;
@@ -2119,34 +2368,82 @@
           }
         }
 
-        // 2. Scroll text on Hero Keychain if active
-        if (state.scrollCols && now - state.lastScrollTick >= 115) {
-          state.lastScrollTick = now;
-          state.scrollPos++;
-          if (state.scrollPos > state.scrollCols.length - 5) {
-            state.scrollCols = null;
-            el.nowPlayingName.textContent = ANIMS[state.activeAnim].name;
+        if (!state.halted) {
+          // Scroll or Flash preview synchronized to Letter Slide Speed
+          if (state.scrollCols && now - state.lastTextTick >= state.slideDelayMs) {
+            state.lastTextTick = now;
+            state.scrollPos++;
+            if (state.scrollPos > state.scrollCols.length - 5) {
+              state.scrollCols = null;
+              setHeroStatus(ANIMS[state.activeAnim].name, false);
+            }
+            drawHeroMatrix();
+          } else if (state.flashGlyphs && now - state.lastTextTick >= Math.max(120, state.slideDelayMs * 2.2)) {
+            state.lastTextTick = now;
+            state.flashIdx++;
+            if (state.flashIdx >= state.flashGlyphs.length) {
+              state.flashGlyphs = null;
+              setHeroStatus(ANIMS[state.activeAnim].name, false);
+            }
+            drawHeroMatrix();
           }
-          drawHeroMatrix();
-        }
 
-        // 3. Step 5x5 animations every ~380ms
-        if (now - state.lastAnimTick >= 380) {
-          state.lastAnimTick = now;
-          state.animStep++;
-          if (!state.scrollCols) drawHeroMatrix();
-          if (state.animateGrid) drawAllTiles();
+          if (now - state.lastAnimTick >= 380) {
+            state.lastAnimTick = now;
+            state.animStep++;
+            if (!state.scrollCols && !state.flashGlyphs) drawHeroMatrix();
+            if (state.animateGrid) drawAllTiles();
+          }
         }
 
         requestAnimationFrame(masterLoop);
       }
 
       /* ========================================================================
+         INSTANT STOP ALL & NORMAL ACTIONS
+         ======================================================================== */
+      function triggerStopAll() {
+        haptic([25, 30, 25]);
+        MobileAlarm.stop(true);
+        state.halted = true;
+        clearTextPreview();
+        setArmedUI(false);
+        setHeroStatus('STOPPED', true);
+        el.modeBadge.textContent = 'STOPPED';
+        el.modeBadge.className = 'badge danger';
+        document.querySelectorAll('[data-mode]').forEach((x) => x.classList.remove('active'));
+        document.querySelectorAll('.quick-msg-btn').forEach((x) => x.classList.remove('active'));
+        drawHeroMatrix();
+        drawAllTiles();
+        sendCmd('/halt', 'Stopped everything');
+        showToast('STOPPED');
+      }
+
+      function triggerNormalMode() {
+        haptic(12);
+        MobileAlarm.stop(true);
+        state.halted = false;
+        clearTextPreview();
+        setArmedUI(false);
+        document.querySelectorAll('[data-mode]').forEach((x) => {
+          x.classList.toggle('active', x.dataset.mode === 'Normal');
+        });
+        document.querySelectorAll('.quick-msg-btn').forEach((x) => x.classList.remove('active'));
+        el.modeBadge.textContent = 'Normal';
+        el.modeBadge.className = 'badge accent';
+        setHeroStatus(ANIMS[state.activeAnim].name, false);
+        drawHeroMatrix();
+        drawAllTiles();
+        sendCmd('/normal', 'Returned to Normal loop');
+        showToast('Normal Mode');
+      }
+
+      /* ========================================================================
          HELPERS: HAPTICS, TOASTS, HUMAN-READABLE ACTIVITY LOG
          ======================================================================== */
-      function haptic(ms = 10) {
+      function haptic(pattern = 10) {
         if (navigator.vibrate) {
-          try { navigator.vibrate(ms); } catch (e) {}
+          try { navigator.vibrate(pattern); } catch (e) {}
         }
       }
 
@@ -2161,9 +2458,9 @@
         el.toastHost.appendChild(node);
         setTimeout(() => {
           node.style.opacity = '0';
-          node.style.transition = 'opacity 0.2s ease';
-          setTimeout(() => node.remove(), 210);
-        }, 2000);
+          node.style.transition = 'opacity 0.18s ease';
+          setTimeout(() => node.remove(), 190);
+        }, 1850);
       }
 
       function addActivity(text) {
@@ -2185,7 +2482,7 @@
       }
 
       /* ========================================================================
-         8-MODE HIGH-POWER MOBILE ALARM ENGINE
+         8-MODE HIGH-POWER MOBILE ALARM ENGINE (WEB AUDIO + COMPRESSOR)
          ======================================================================== */
       const MobileAlarm = {
         ctx: null,
@@ -2358,10 +2655,12 @@
       };
 
       /* ========================================================================
-         KEEP-ALIVE (WAKE LOCK + SILENT AUDIO)
+         KEEP-ALIVE (WAKE LOCK + SILENT AUDIO + 15s BACKGROUND PING)
          ======================================================================== */
       async function setKeepAlive(enabled) {
         state.keepAlive = enabled;
+        if (state.pingTimer) { clearInterval(state.pingTimer); state.pingTimer = null; }
+
         if (enabled) {
           if ('wakeLock' in navigator) {
             try {
@@ -2387,6 +2686,9 @@
               state.keepAliveOsc = osc;
             }
           } catch (e) {}
+          state.pingTimer = setInterval(() => {
+            if (state.keepAlive && state.connected) sendCmd('/ping');
+          }, 15000);
           addActivity('Keep Alive enabled');
           showToast('Keep Alive ON');
         } else {
@@ -2398,7 +2700,7 @@
       }
 
       /* ========================================================================
-         TAP EMPTY SPACE FOR FULLSCREEN
+         FULLSCREEN TOGGLE
          ======================================================================== */
       function toggleFullscreen() {
         const isFs = !!(document.fullscreenElement || document.webkitFullscreenElement);
@@ -2415,58 +2717,50 @@
         el.btnFullscreen.classList.toggle('active', !!document.fullscreenElement);
       });
 
-      let touchY = 0, moved = false;
-      document.addEventListener('touchstart', (e) => {
-        if (e.touches && e.touches[0]) { touchY = e.touches[0].clientY; moved = false; }
-      }, { passive: true });
-      document.addEventListener('touchmove', (e) => {
-        if (e.touches && e.touches[0] && Math.abs(e.touches[0].clientY - touchY) > 10) moved = true;
-      }, { passive: true });
-      document.addEventListener('click', (e) => {
-        if (moved) { moved = false; return; }
-        const hit = e.target.closest('button, input, label, a, select, textarea, .card, .top-bar, .theme-bar, .alert-banner');
-        if (!hit) {
-          haptic(8);
-          toggleFullscreen();
-        }
-      });
-
       /* ========================================================================
-         7 TELEMETRY UPDATERS & SMART PARSER
+         7 TELEMETRY UPDATERS + ZERO-SAFE MULTI-PAIR PARSER
          ======================================================================== */
       function updateTemp(val) {
-        const n = parseFloat(val);
-        if (isNaN(n)) return;
+        if (val === null || val === undefined || val === '') return;
+        const n = Number(val);
+        if (Number.isNaN(n)) return;
         el.valTemp.innerHTML = `${Math.round(n)}<span class="metric-unit">°C</span>`;
         setBarTarget('temp', Math.max(0, Math.min(50, n)) / 50);
       }
 
       function updateLight(val) {
-        const n = Math.max(0, Math.min(255, parseInt(val, 10)));
-        if (isNaN(n)) return;
-        el.valLight.innerHTML = `${n}<span class="metric-unit">/255</span>`;
-        el.pctLight.textContent = Math.round((n / 255) * 100) + '%';
-        setBarTarget('light', n / 255);
+        if (val === null || val === undefined || val === '') return;
+        const n = Number(val);
+        if (Number.isNaN(n)) return;
+        const clamped = Math.max(0, Math.min(255, Math.round(n)));
+        el.valLight.innerHTML = `${clamped}<span class="metric-unit">/255</span>`;
+        el.pctLight.textContent = Math.round((clamped / 255) * 100) + '%';
+        setBarTarget('light', clamped / 255);
       }
 
       function updateMic(val) {
-        const n = Math.max(0, Math.min(255, parseInt(val, 10)));
-        if (isNaN(n)) return;
-        el.valMic.innerHTML = `${n}<span class="metric-unit">/255</span>`;
-        el.pctMic.textContent = Math.round((n / 255) * 100) + '%';
-        setBarTarget('mic', n / 255);
+        if (val === null || val === undefined || val === '') return;
+        const n = Number(val);
+        if (Number.isNaN(n)) return;
+        const clamped = Math.max(0, Math.min(255, Math.round(n)));
+        el.valMic.innerHTML = `${clamped}<span class="metric-unit">/255</span>`;
+        el.pctMic.textContent = Math.round((clamped / 255) * 100) + '%';
+        setBarTarget('mic', clamped / 255);
       }
 
       function updateSteps(val) {
-        const n = Math.max(0, parseInt(val, 10));
-        if (isNaN(n)) return;
-        el.valSteps.innerHTML = `${n}<span class="metric-unit">steps</span>`;
-        setBarTarget('steps', n === 0 ? 0 : Math.min(1, ((n % 1000) || 1000) / 1000));
+        if (val === null || val === undefined || val === '') return;
+        const n = Number(val);
+        if (Number.isNaN(n)) return;
+        const clamped = Math.max(0, Math.round(n));
+        el.valSteps.innerHTML = `${clamped}<span class="metric-unit">steps</span>`;
+        setBarTarget('steps', clamped === 0 ? 0 : Math.min(1, ((clamped % 1000) || 1000) / 1000));
       }
 
       function updateVcc(val) {
-        let v = parseFloat(val);
-        if (isNaN(v)) return;
+        if (val === null || val === undefined || val === '') return;
+        let v = Number(val);
+        if (Number.isNaN(v)) return;
         if (v > 20) v /= 1000;
         el.valVcc.innerHTML = `${v.toFixed(4)}<span class="metric-unit">V</span>`;
         const pct = Math.max(0, Math.min(100, Math.round(((v - 2.4) / 0.9) * 100)));
@@ -2475,17 +2769,19 @@
       }
 
       function updateCpuV(val) {
-        let v = parseFloat(val);
-        if (isNaN(v)) return;
+        if (val === null || val === undefined || val === '') return;
+        let v = Number(val);
+        if (Number.isNaN(v)) return;
         if (v > 20) v /= 1000;
         el.valCpu.innerHTML = `${v.toFixed(4)}<span class="metric-unit">V</span>`;
         setBarTarget('cpu', Math.max(0, Math.min(1, (v - 1.5) / 1.8)));
-        el.tagCpu.textContent = v >= 1.72 ? 'Stable' : 'Low';
+        el.tagCpu.textContent = v >= 1.72 ? 'STABLE' : 'LOW';
       }
 
       function updateSignal(rssiDbm, srcLabel) {
-        const rssi = Math.max(-100, Math.min(-30, Math.round(parseFloat(rssiDbm))));
-        if (isNaN(rssi)) return;
+        if (rssiDbm === null || rssiDbm === undefined || rssiDbm === '') return;
+        const rssi = Math.max(-100, Math.min(-30, Math.round(Number(rssiDbm))));
+        if (Number.isNaN(rssi)) return;
         const pct = Math.max(0, Math.min(100, Math.round(((rssi + 100) / 60) * 100)));
         const dist = Math.pow(10, (-54 - rssi) / 22);
         el.valRssi.innerHTML = `${rssi}<span class="metric-unit">dBm</span>`;
@@ -2504,10 +2800,10 @@
       }
 
       function parseIncomingLine(raw) {
-        const line = raw.trim();
+        const line = String(raw || '').trim();
         if (!line) return;
         const now = Date.now();
-        if (state.lastTxAt && now - state.lastTxAt < 1500 && !state.demo) {
+        if (state.lastTxAt && now - state.lastTxAt < 1800 && !state.demo) {
           updateSignalFromRtt(now - state.lastTxAt);
         }
         state.lastPacketAt = now;
@@ -2515,7 +2811,8 @@
 
         const upper = line.toUpperCase();
 
-        if (upper.includes('ALERT:') || upper === 'ALARM') {
+        // Alert detection -> automatic mobile alarm
+        if (upper.includes('ALERT:') || upper === 'ALARM' || upper.includes('THEFT!')) {
           const nice = upper.includes('THEFT') ? 'Theft Motion Detected'
                      : upper.includes('TOUCH') ? 'Touch Tamper Detected'
                      : upper.includes('KEYS')  ? 'Keys Found!' : 'Security Alert';
@@ -2524,55 +2821,47 @@
           return;
         }
 
-        if (upper.startsWith('STAT:')) {
-          const pairs = upper.slice(5).split(',');
-          for (const p of pairs) {
-            const kv = p.split(/[=:]/);
-            if (kv.length < 2) continue;
-            const k = kv[0].trim(), v = kv[1].trim();
-            if (k === 'T' || k === 'TEMP') updateTemp(v);
-            else if (k === 'L' || k === 'LIGHT' || k === 'LUX') updateLight(v);
-            else if (k === 'M' || k === 'MIC' || k === 'SND') updateMic(v);
-            else if (k === 'S' || k === 'STEP' || k === 'STEPS') updateSteps(v);
-            else if (k === 'V' || k === 'VCC' || k === 'VBAT') updateVcc(v);
-            else if (k === 'C' || k === 'CPU' || k === 'VCORE') updateCpuV(v);
-            else if (k === 'R' || k === 'RSSI') {
-              state.lastRssiAt = Date.now();
-              updateSignal(v, state.demo ? 'Simulated' : 'Live');
-            }
-          }
-          return;
-        }
-
-        let m;
-        if ((m = upper.match(/^(?:TEMP|T)\s*[:=]\s*(-?\d+(?:\.\d+)?)/))) { updateTemp(m[1]); return; }
-        if ((m = upper.match(/^(?:LIGHT|LUX|L)\s*[:=]\s*(\d+)/))) { updateLight(m[1]); return; }
-        if ((m = upper.match(/^(?:MIC|MICLVL|SND|SOUND|M)\s*[:=]\s*(\d+)/))) { updateMic(m[1]); return; }
-        if ((m = upper.match(/^(?:STEPS|STEP|S)\s*[:=]\s*(\d+)/))) { updateSteps(m[1]); return; }
-        if ((m = upper.match(/^(?:VCC|VBAT|BAT|V)\s*[:=]\s*(\d+(?:\.\d+)?)/))) { updateVcc(m[1]); return; }
-        if ((m = upper.match(/^(?:CPU|VCORE|VCPU|CV)\s*[:=]\s*(\d+(?:\.\d+)?)/))) { updateCpuV(m[1]); return; }
-        if ((m = upper.match(/^(?:RSSI|R)\s*[:=]\s*(-?\d+)/))) {
-          state.lastRssiAt = Date.now();
-          updateSignal(m[1], state.demo ? 'Simulated' : 'Live');
-          return;
-        }
-
-        if (upper === 'POWER:ON') el.swPower.checked = true;
-        else if (upper === 'POWER:OFF') el.swPower.checked = false;
-        else if (upper === 'GYRO:ON') el.swGyro.checked = true;
-        else if (upper === 'GYRO:OFF') el.swGyro.checked = false;
+        // Status acknowledgements
+        if (upper === 'POWER:ON' || upper === 'LED:ON') el.swPower.checked = true;
+        else if (upper === 'POWER:OFF' || upper === 'LED:OFF') el.swPower.checked = false;
+        else if (upper === 'GYRO:ON' || upper === 'FLIP:ON') el.swGyro.checked = true;
+        else if (upper === 'GYRO:OFF' || upper === 'FLIP:OFF') el.swGyro.checked = false;
         else if (upper === 'SOUND:ON') el.swSound.checked = true;
         else if (upper === 'SOUND:OFF') el.swSound.checked = false;
         else if (upper === 'THEFT:ARMED') setArmedUI(true);
-        else if (upper === 'STOPPED' || upper.startsWith('DISARMED') || upper === 'NORMAL') setArmedUI(false);
-        else if (upper.startsWith('ANIM:')) {
+        else if (upper === 'STOPPED' || upper === 'HALTED' || upper.startsWith('DISARMED') || upper === 'NORMAL') {
+          setArmedUI(false);
+        } else if (upper.startsWith('ANIM:')) {
           const a = parseInt(upper.slice(5), 10);
-          if (a >= 1 && a <= ANIMS.length) selectAnimation(a - 1, false);
+          if (!Number.isNaN(a) && a >= 1 && a <= ANIMS.length) selectAnimation(a - 1, false);
+          return;
+        }
+
+        // Universal Multi-Pair Telemetry Parser (handles "T:25,L:0", "STAT:T=25,L=0,...", "CPU:1.7998", etc.)
+        const cleaned = upper.replace(/^STAT[:=]\s*/, '');
+        const pairRegex = /\b([A-Z]+)\s*[:=]\s*(-?\d+(?:\.\d+)?)\b/g;
+        let match;
+        while ((match = pairRegex.exec(cleaned)) !== null) {
+          const k = match[1];
+          const valStr = match[2];
+          const numVal = Number(valStr);
+          if (Number.isNaN(numVal)) continue;
+
+          if (k === 'T' || k === 'TEMP') updateTemp(numVal);
+          else if (k === 'L' || k === 'LIGHT' || k === 'LUX') updateLight(numVal);
+          else if (k === 'M' || k === 'MIC' || k === 'MICLVL' || k === 'SND') updateMic(numVal);
+          else if (k === 'S' || k === 'STEP' || k === 'STEPS') updateSteps(numVal);
+          else if (k === 'V' || k === 'VCC' || k === 'VBAT' || k === 'BAT') updateVcc(numVal);
+          else if (k === 'C' || k === 'CPU' || k === 'VCORE' || k === 'VCPU') updateCpuV(numVal);
+          else if (k === 'R' || k === 'RSSI') {
+            state.lastRssiAt = Date.now();
+            updateSignal(numVal, state.demo ? 'Simulated' : 'Live');
+          }
         }
       }
 
       /* ========================================================================
-         WEB BLUETOOTH UART ENGINE (SILENT UNDER THE HOOD)
+         WEB BLUETOOTH UART ENGINE (AUTO CHARACTERISTIC DETECTION + WRITE QUEUE)
          ======================================================================== */
       function syncConnectionUI() {
         el.statusDot.className = 'status-dot';
@@ -2591,7 +2880,7 @@
         if (state.connected && state.device) {
           el.statusDot.classList.add('connected');
           el.btnConnect.classList.add('connected');
-          el.btnConnectLabel.textContent = 'Connected';
+          el.btnConnectLabel.textContent = 'Disconnect';
           return;
         }
         el.btnConnectLabel.textContent = 'Connect';
@@ -2642,17 +2931,21 @@
           const service = await server.getPrimaryService(UART_SERVICE_UUID);
           const chars = await service.getCharacteristics();
 
-          const notifyChar = chars.find((c) => c.uuid === UART_RX_UUID && (c.properties.notify || c.properties.indicate))
-                          || chars.find((c) => c.properties.notify || c.properties.indicate);
-          const writeChar  = chars.find((c) => c.uuid === UART_TX_UUID && (c.properties.write || c.properties.writeWithoutResponse))
-                          || chars.find((c) => c.properties.write || c.properties.writeWithoutResponse);
+          // Reliable firmware-agnostic characteristic detection
+          const notifyChar =
+            chars.find((c) => c.uuid === UART_RX_UUID && (c.properties.notify || c.properties.indicate)) ||
+            chars.find((c) => c.properties.notify || c.properties.indicate);
 
-          if (!notifyChar || !writeChar) throw new Error('UART service unavailable');
+          const writeChar =
+            chars.find((c) => c.uuid === UART_TX_UUID && (c.properties.write || c.properties.writeWithoutResponse)) ||
+            chars.find((c) => c.properties.write || c.properties.writeWithoutResponse);
 
-          state.txNotifyChar = notifyChar;
-          state.rxWriteChar = writeChar;
-          await state.txNotifyChar.startNotifications();
-          state.txNotifyChar.addEventListener('characteristicvaluechanged', onUartNotify);
+          if (!notifyChar || !writeChar) throw new Error('UART characteristics unavailable');
+
+          state.notifyChar = notifyChar;
+          state.writeChar = writeChar;
+          await state.notifyChar.startNotifications();
+          state.notifyChar.addEventListener('characteristicvaluechanged', onUartNotify);
 
           state.connected = true;
           state.connecting = false;
@@ -2661,7 +2954,7 @@
           addActivity('Connected to ' + (device.name || 'micro:bit Keychain'));
           showToast('Connected');
 
-          setTimeout(() => { if (state.connected) sendCmd('/stat'); }, 400);
+          setTimeout(() => { if (state.connected) sendCmd('/stat'); }, 350);
         } catch (err) {
           state.connecting = false;
           state.connected = false;
@@ -2676,12 +2969,12 @@
       function disconnectBLE() {
         setArmedUI(false);
         try {
-          if (state.txNotifyChar) state.txNotifyChar.removeEventListener('characteristicvaluechanged', onUartNotify);
+          if (state.notifyChar) state.notifyChar.removeEventListener('characteristicvaluechanged', onUartNotify);
           if (state.device && state.device.gatt && state.device.gatt.connected) state.device.gatt.disconnect();
         } catch (e) {}
         state.connected = false;
-        state.txNotifyChar = null;
-        state.rxWriteChar = null;
+        state.notifyChar = null;
+        state.writeChar = null;
         state.writeQueue = [];
         state.writing = false;
         syncConnectionUI();
@@ -2692,8 +2985,8 @@
       function onGattDisconnected() {
         const wasArmed = state.armed;
         state.connected = false;
-        state.txNotifyChar = null;
-        state.rxWriteChar = null;
+        state.notifyChar = null;
+        state.writeChar = null;
         state.writeQueue = [];
         state.writing = false;
         syncConnectionUI();
@@ -2716,11 +3009,6 @@
         const cmd = String(raw || '').trim();
         if (!cmd) return;
 
-        if (cmd === '/stop' || cmd === '/disarm') {
-          MobileAlarm.stop(true);
-          setArmedUI(false);
-        }
-
         if (friendlyNote) addActivity(friendlyNote);
 
         if (state.demo) {
@@ -2728,9 +3016,15 @@
           return;
         }
 
-        if (!state.connected || !state.rxWriteChar) {
-          showToast('Connect Keychain or enable Demo Mode');
+        if (!state.connected || !state.writeChar) {
+          if (friendlyNote) showToast('Connect Keychain or enable Demo Mode');
           return;
+        }
+
+        // Prevent slider command pile-up: replace queued same-prefix slider command
+        const prefix = cmd.split(' ')[0];
+        if (prefix === '/bri' || prefix === '/vol' || prefix === '/spd') {
+          state.writeQueue = state.writeQueue.filter((q) => !q.startsWith(prefix + ' '));
         }
 
         state.writeQueue.push(cmd);
@@ -2740,18 +3034,18 @@
       async function drainWriteQueue() {
         if (state.writing || !state.writeQueue.length) return;
         state.writing = true;
-        while (state.writeQueue.length && state.connected && state.rxWriteChar) {
+        while (state.writeQueue.length && state.connected && state.writeChar) {
           const cmd = state.writeQueue.shift();
           const payload = encoder.encode(cmd + '\n');
           try {
             state.lastTxAt = Date.now();
             for (let i = 0; i < payload.length; i += BLE_CHUNK_BYTES) {
               const chunk = payload.slice(i, i + BLE_CHUNK_BYTES);
-              if (state.rxWriteChar.writeValueWithoutResponse && state.rxWriteChar.properties.writeWithoutResponse) {
-                try { await state.rxWriteChar.writeValueWithoutResponse(chunk); }
-                catch (e) { await state.rxWriteChar.writeValue(chunk); }
+              if (state.writeChar.properties.writeWithoutResponse && typeof state.writeChar.writeValueWithoutResponse === 'function') {
+                try { await state.writeChar.writeValueWithoutResponse(chunk); }
+                catch (e) { await state.writeChar.writeValue(chunk); }
               } else {
-                await state.rxWriteChar.writeValue(chunk);
+                await state.writeChar.writeValue(chunk);
               }
               if (i + BLE_CHUNK_BYTES < payload.length) await sleep(BLE_CHUNK_DELAY);
             }
@@ -2774,22 +3068,23 @@
           if (state.connected || state.demo) sendCmd('/liveon', 'Live 2s Updates ON');
           state.liveTimer = setInterval(() => {
             if (!state.live2s || (!state.connected && !state.demo)) return;
-            if (Date.now() - state.lastPacketAt >= 1900) sendCmd('/stat');
-          }, 2000);
+            // Safety fallback poll only if no packet arrived in last 2.4s
+            if (Date.now() - state.lastPacketAt >= 2400) sendCmd('/stat');
+          }, 2500);
         } else {
           if (state.connected || state.demo) sendCmd('/liveoff', 'Live 2s Updates OFF');
         }
       }
 
       function emitDemoTelemetry() {
-        const temp = 27 + Math.floor(Math.random() * 6);
-        const light = 85 + Math.floor(Math.random() * 155);
-        const mic = 18 + Math.floor(Math.random() * 185);
-        state.demoSteps += Math.floor(Math.random() * 4) + 1;
-        const vcc = (3.2790 + Math.random() * 0.0220).toFixed(4);
-        const cpu = (1.7990 + Math.random() * 0.0080).toFixed(4);
-        const rssi = -48 - Math.floor(Math.random() * 15);
-        parseIncomingLine(`STAT:T=${temp},L=${light},M=${mic},S=${state.demoSteps},VCC=${vcc},CPU=${cpu},RSSI=${rssi}`);
+        const temp = 26 + Math.floor(Math.random() * 6);
+        const light = Math.random() < 0.15 ? 0 : (65 + Math.floor(Math.random() * 175));
+        const mic = 12 + Math.floor(Math.random() * 190);
+        state.demoSteps += Math.floor(Math.random() * 3) + 1;
+        const vcc = (3.2810 + Math.random() * 0.0190).toFixed(4);
+        const cpu = (1.7985 + Math.random() * 0.0050).toFixed(4);
+        const rssi = -46 - Math.floor(Math.random() * 18);
+        parseIncomingLine(`T:${temp},L:${light},M:${mic},S:${state.demoSteps},V:${vcc},CPU:${cpu},RSSI:${rssi}`);
       }
 
       function startDemoMode() {
@@ -2819,21 +3114,16 @@
 
       function handleDemoCmd(cmd) {
         setTimeout(() => {
-          if (cmd === '/stat') emitDemoTelemetry();
-          else if (cmd === '/steps') parseIncomingLine('STEPS:' + state.demoSteps);
-          else if (cmd === '/on') parseIncomingLine('POWER:ON');
-          else if (cmd === '/off') parseIncomingLine('POWER:OFF');
-          else if (cmd === '/gyroon') parseIncomingLine('GYRO:ON');
-          else if (cmd === '/gyrooff') parseIncomingLine('GYRO:OFF');
+          if (cmd === '/stat' || cmd === '/liveon') emitDemoTelemetry();
+          else if (cmd === '/resetsteps') { state.demoSteps = 0; parseIncomingLine('S:0'); }
           else if (cmd === '/arm') parseIncomingLine('THEFT:ARMED');
           else if (cmd === '/siren') parseIncomingLine('ALERT:THEFT!');
-          else if (cmd === '/stop') parseIncomingLine('STOPPED');
-          else if (cmd === '/liveon') emitDemoTelemetry();
-        }, 35);
+          else if (cmd === '/disarm' || cmd === '/halt' || cmd === '/normal') parseIncomingLine('STOPPED');
+        }, 30);
       }
 
       /* ========================================================================
-         VOICE-TO-BIT DICTATION
+         VOICE-TO-BIT DICTATION (AUTO-UPPERCASE + INSTANT SEND)
          ======================================================================== */
       let recognition = null;
       let listening = false;
@@ -2860,12 +3150,13 @@
             showToast('Listening...');
           };
           recognition.onresult = (ev) => {
-            const spoken = ev.results && ev.results[0] && ev.results[0][0] ? ev.results[0][0].transcript.trim() : '';
-            if (spoken) {
-              el.textInput.value = spoken;
-              startHeroTextScroll(spoken);
-              sendCmd(spoken, 'Voice message: ' + spoken);
-              showToast('Sent: ' + spoken);
+            const rawSpoken = ev.results && ev.results[0] && ev.results[0][0] ? ev.results[0][0].transcript : '';
+            const upperSpoken = rawSpoken.trim().toUpperCase();
+            if (upperSpoken) {
+              el.textInput.value = upperSpoken;
+              startHeroMessagePreview(upperSpoken);
+              sendCmd('/msg ' + upperSpoken, 'Voice: ' + upperSpoken);
+              showToast('Sent: ' + upperSpoken);
             }
           };
           recognition.onerror = () => {
@@ -2884,94 +3175,59 @@
       }
 
       /* ========================================================================
-         OFFLINE PWA SERVICE WORKER & EXPORT HELPERS
+         OFFLINE PWA SERVICE WORKER REGISTRATION
          ======================================================================== */
       function registerSW() {
-        if (!('serviceWorker' in navigator) || !location.protocol.startsWith('http')) {
-          el.cacheBadge.textContent = 'Local Mode';
-          return;
-        }
-        navigator.serviceWorker.register('./sw.js').then((reg) => {
-          const ready = () => {
-            el.cacheBadge.textContent = 'Offline Ready';
-            el.cacheBadge.className = 'badge ok';
-          };
-          if (reg.active || navigator.serviceWorker.controller) ready();
-          else navigator.serviceWorker.ready.then(ready).catch(() => {});
-        }).catch(() => {
-          el.cacheBadge.textContent = 'Web Mode';
-        });
-      }
-
-      function downloadFile(name, content, mime) {
-        try {
-          const blob = new Blob([content], { type: mime });
-          const url = URL.createObjectURL(blob);
-          const a = document.createElement('a');
-          a.href = url;
-          a.download = name;
-          document.body.appendChild(a);
-          a.click();
-          a.remove();
-          setTimeout(() => URL.revokeObjectURL(url), 1000);
-          showToast('Saved ' + name);
-        } catch (e) {
-          showToast('Download blocked in preview');
+        if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+          navigator.serviceWorker.register('./sw.js').catch(() => {});
         }
       }
 
-      const SW_SOURCE = [
-        "const CACHE = 'mb-keychain-v4';",
-        "const FILES = ['./', './index.html', './manifest.json'];",
-        "self.addEventListener('install', e => {",
-        "  e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)));",
-        "  self.skipWaiting();",
-        "});",
-        "self.addEventListener('activate', e => {",
-        "  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))));",
-        "  self.clients.claim();",
-        "});",
-        "self.addEventListener('fetch', e => {",
-        "  if (e.request.method !== 'GET') return;",
-        "  e.respondWith(",
-        "    caches.match(e.request).then(r => r || fetch(e.request).then(res => {",
-        "      const cp = res.clone();",
-        "      caches.open(CACHE).then(c => c.put(e.request, cp));",
-        "      return res;",
-        "    }).catch(() => caches.match('./index.html')))",
-        "  );",
-        "});"
-      ].join('\n');
+      /* ========================================================================
+         SLIDE SPEED MAPPING (1..10 -> 230ms..50ms)
+         ======================================================================== */
+      function speedLevelToDelay(level) {
+        const lv = Math.max(1, Math.min(10, parseInt(level, 10) || 6));
+        return Math.round(230 - (lv - 1) * 20);
+      }
 
-      const MANIFEST_SOURCE = JSON.stringify({
-        name: 'micro:bit Keychain',
-        short_name: 'Keychain',
-        start_url: './index.html',
-        scope: './',
-        display: 'standalone',
-        background_color: '#FDFCF7',
-        theme_color: '#FDFCF7'
-      }, null, 2);
+      function updateSpeedUI(level) {
+        const lv = Math.max(1, Math.min(10, parseInt(level, 10) || 6));
+        state.slideLevel = lv;
+        state.slideDelayMs = speedLevelToDelay(lv);
+        el.badgeSpeed.textContent = `${lv} · ${SPEED_LABELS[lv] || 'Normal'}`;
+      }
 
       /* ========================================================================
          EVENT BINDINGS
          ======================================================================== */
       function bindEvents() {
+        // 5 Color Themes
         document.querySelectorAll('[data-set-theme]').forEach((b) => {
           b.addEventListener('click', () => { haptic(10); applyTheme(b.dataset.setTheme, true); });
         });
 
+        // Top Bar
         el.btnConnect.addEventListener('click', () => { haptic(12); connectBLE(false); });
         el.btnScanAll.addEventListener('click', () => { haptic(12); connectBLE(true); });
         el.btnFullscreen.addEventListener('click', () => { haptic(10); toggleFullscreen(); });
 
+        // Urgent Alert Banner
         el.btnSilenceBanner.addEventListener('click', () => { haptic(12); MobileAlarm.stop(true); });
         el.btnDisarmBanner.addEventListener('click', () => {
           haptic(12);
           MobileAlarm.stop(true);
-          sendCmd('/stop', 'Disarmed all alarms');
+          setArmedUI(false);
+          sendCmd('/disarm', 'Disarmed all alarms');
         });
 
+        // Hero Quick Action Row + Stop All buttons
+        el.btnStopAllHero.addEventListener('click', triggerStopAll);
+        el.btnStopAllModes.addEventListener('click', triggerStopAll);
+        el.btnStopAllSec.addEventListener('click', triggerStopAll);
+        el.btnNormalHero.addEventListener('click', triggerNormalMode);
+
+        // 64-Icon Grid Toolbar
         el.btnNextAnim.addEventListener('click', () => {
           haptic(10);
           selectAnimation(state.activeAnim + 1, true);
@@ -2984,17 +3240,26 @@
         // Display Modes
         document.querySelectorAll('[data-mode]').forEach((b) => {
           b.addEventListener('click', () => {
+            if (b.dataset.mode === 'Normal') {
+              triggerNormalMode();
+              return;
+            }
             haptic(10);
+            state.halted = false;
+            clearTextPreview();
             document.querySelectorAll('[data-mode]').forEach((x) => x.classList.remove('active'));
             b.classList.add('active');
             const label = b.dataset.mode;
             el.modeBadge.textContent = label;
-            el.nowPlayingName.textContent = label;
-            sendCmd(b.dataset.cmd, 'Switched mode to ' + label);
+            el.modeBadge.className = 'badge accent';
+            setHeroStatus(label, false);
+            drawHeroMatrix();
+            drawAllTiles();
+            sendCmd(b.dataset.cmd, 'Mode: ' + label);
           });
         });
 
-        // Telemetry Controls
+        // Live Sensors Controls
         el.btnRefresh.addEventListener('click', () => { haptic(10); sendCmd('/stat', 'Refreshed sensors'); });
         el.swLive2s.addEventListener('change', () => { haptic(10); setLive2s(el.swLive2s.checked); });
         el.swKeepAlive.addEventListener('change', () => { haptic(10); setKeepAlive(el.swKeepAlive.checked); });
@@ -3007,21 +3272,21 @@
           haptic(12);
           state.demoSteps = 0;
           updateSteps(0);
-          sendCmd('/steps', 'Reset step counter');
+          sendCmd('/resetsteps', 'Reset step counter');
         });
 
-        // Core Switches
+        // Controls & Switches
         el.swPower.addEventListener('change', () => {
           haptic(10);
-          sendCmd(el.swPower.checked ? '/on' : '/off', el.swPower.checked ? 'LED Display ON' : 'LED Display OFF');
+          sendCmd(el.swPower.checked ? '/led 1' : '/led 0', el.swPower.checked ? 'LED Display ON' : 'LED Display OFF');
         });
         el.swGyro.addEventListener('change', () => {
           haptic(10);
-          sendCmd(el.swGyro.checked ? '/gyroon' : '/gyrooff', el.swGyro.checked ? 'Auto-Tilt Flip ON' : 'Auto-Tilt Flip OFF');
+          sendCmd(el.swGyro.checked ? '/flip 1' : '/flip 0', el.swGyro.checked ? 'Auto-Tilt Flip ON' : 'Auto-Tilt Flip OFF');
         });
         el.swSound.addEventListener('change', () => {
           haptic(10);
-          sendCmd('/sound', el.swSound.checked ? 'Board Sound ON' : 'Board Sound OFF');
+          sendCmd(el.swSound.checked ? '/sound 1' : '/sound 0', el.swSound.checked ? 'Board Sound ON' : 'Board Sound OFF');
         });
         el.swPhoneAuto.addEventListener('change', () => {
           haptic(10);
@@ -3029,7 +3294,7 @@
           if (!state.phoneAuto) MobileAlarm.stop(true);
         });
 
-        // Debounced Sliders
+        // Throttled 75ms Brightness & Volume Sliders
         el.rngBrt.addEventListener('input', () => {
           const v = parseInt(el.rngBrt.value, 10);
           el.badgeBrt.textContent = v;
@@ -3039,11 +3304,12 @@
               state.brtTimer = null;
               if (state.brtPending !== null) {
                 const val = state.brtPending; state.brtPending = null;
-                sendCmd('/b ' + val);
+                sendCmd('/bri ' + val);
               }
-            }, 120);
+            }, 75);
           }
         });
+
         el.rngVol.addEventListener('input', () => {
           const v = parseInt(el.rngVol.value, 10);
           el.badgeVol.textContent = v;
@@ -3053,55 +3319,98 @@
               state.volTimer = null;
               if (state.volPending !== null) {
                 const val = state.volPending; state.volPending = null;
-                sendCmd('/v ' + val);
+                sendCmd('/vol ' + val);
               }
-            }, 120);
+            }, 75);
           }
         });
 
-        // Messenger & Voice
+        // Messenger: Force UPPERCASE live while typing
+        el.textInput.addEventListener('input', () => {
+          const pos = el.textInput.selectionStart;
+          const up = el.textInput.value.toUpperCase();
+          if (el.textInput.value !== up) {
+            el.textInput.value = up;
+            try { el.textInput.setSelectionRange(pos, pos); } catch (e) {}
+          }
+        });
+
         el.btnVoice.addEventListener('click', () => { haptic(10); startVoiceDictation(); });
+
         el.textForm.addEventListener('submit', (e) => {
           e.preventDefault();
-          const msg = el.textInput.value.trim();
-          if (!msg) return;
+          const upperMsg = el.textInput.value.trim().toUpperCase();
+          if (!upperMsg) return;
           haptic(10);
-          startHeroTextScroll(msg);
-          sendCmd(msg, 'Sent message: ' + msg);
+          startHeroMessagePreview(upperMsg);
+          sendCmd('/msg ' + upperMsg, 'Sent: ' + upperMsg);
           el.textInput.value = '';
         });
 
+        // Text Style Toggle (Slide Scroll vs Flash Direct)
         document.querySelectorAll('[data-txt-style]').forEach((b) => {
           b.addEventListener('click', () => {
             haptic(10);
             const s = b.dataset.txtStyle;
+            state.textStyle = s;
             document.querySelectorAll('[data-txt-style]').forEach((x) => x.classList.toggle('active', x === b));
             el.txtStyleBadge.textContent = s === 'slide' ? 'Slide Scroll' : 'Flash Direct';
-            sendCmd(s === 'slide' ? '/slide' : '/direct', 'Text style: ' + el.txtStyleBadge.textContent);
+            sendCmd(s === 'slide' ? '/scroll 1' : '/scroll 0', 'Text Style: ' + el.txtStyleBadge.textContent);
           });
         });
 
-        document.querySelectorAll('[data-quick-msg]').forEach((b) => {
+        // Letter Slide Speed Slider (1..10 -> 230ms..50ms, throttled 80ms)
+        el.rngSpeed.addEventListener('input', () => {
+          const lv = parseInt(el.rngSpeed.value, 10);
+          updateSpeedUI(lv);
+          state.spdPending = state.slideDelayMs;
+          if (!state.spdTimer) {
+            state.spdTimer = setTimeout(() => {
+              state.spdTimer = null;
+              if (state.spdPending !== null) {
+                const ms = state.spdPending; state.spdPending = null;
+                sendCmd('/spd ' + ms);
+              }
+            }, 80);
+          }
+        });
+
+        // 3 Exact Quick Message Buttons
+        document.querySelectorAll('[data-quick-cmd]').forEach((b) => {
           b.addEventListener('click', () => {
             haptic(10);
-            startHeroTextScroll(b.dataset.quickMsg);
-            sendCmd(b.dataset.cmd, 'Sent ' + b.dataset.quickMsg);
+            const txt = b.dataset.quickText;
+            document.querySelectorAll('[data-quick-cmd]').forEach((x) => x.classList.toggle('active', x === b));
+            startHeroMessagePreview(txt);
+            sendCmd(b.dataset.quickCmd, 'Quick Msg: ' + txt);
           });
         });
 
-        // Board Security & Siren Tones
-        document.querySelectorAll('[data-cmd]:not([data-mode]):not([data-quick-msg])').forEach((b) => {
+        // Security Action Buttons
+        document.querySelectorAll('[data-sec-cmd]').forEach((b) => {
           b.addEventListener('click', () => {
-            haptic(10);
-            sendCmd(b.dataset.cmd, b.textContent.trim());
+            haptic(12);
+            const cmd = b.dataset.secCmd;
+            state.halted = false;
+            if (cmd === '/arm') setArmedUI(true);
+            sendCmd(cmd, b.textContent.trim());
           });
         });
 
+        el.btnDisarmAll.addEventListener('click', () => {
+          haptic(12);
+          MobileAlarm.stop(true);
+          setArmedUI(false);
+          sendCmd('/disarm', 'Disarmed all alarms');
+          showToast('Disarmed');
+        });
+
+        // Board Siren Tone Selector (/tone 0, /tone 1, /tone 2)
         document.querySelectorAll('[data-tone]').forEach((b) => {
           b.addEventListener('click', () => {
             haptic(10);
             document.querySelectorAll('[data-tone]').forEach((x) => x.classList.toggle('active', x === b));
-            sendCmd('/al' + b.dataset.tone, 'Board Siren Tone: ' + b.textContent.trim());
+            sendCmd('/tone ' + b.dataset.tone, 'Board Siren Tone: ' + b.textContent.trim());
           });
         });
 
@@ -3126,33 +3435,28 @@
           haptic(12);
           MobileAlarm.trigger('Test • ' + (ALARM_MODES[state.alarmMode] || 'Alarm'), true);
         });
+
         el.btnSilence.addEventListener('click', () => {
           haptic(10);
           MobileAlarm.stop(true);
         });
 
-        // Drawers & Offline Downloads
+        // Collapsible Activity Log
         el.btnLogAcc.addEventListener('click', () => {
           haptic(8);
           const open = el.logBody.classList.toggle('open');
           el.logChev.classList.toggle('open', open);
           el.btnLogAcc.setAttribute('aria-expanded', String(open));
         });
-        el.btnOfflineAcc.addEventListener('click', () => {
-          haptic(8);
-          const open = el.offlineBody.classList.toggle('open');
-          el.btnOfflineAcc.setAttribute('aria-expanded', String(open));
-        });
-        el.dlSw.addEventListener('click', () => { haptic(10); downloadFile('sw.js', SW_SOURCE, 'application/javascript'); });
-        el.dlManifest.addEventListener('click', () => { haptic(10); downloadFile('manifest.json', MANIFEST_SOURCE, 'application/json'); });
       }
 
       /* ========================================================================
-         BOOT
+         BOOT SEQUENCE
          ======================================================================== */
       buildAnimGrid();
+      updateSpeedUI(6);
       let savedTheme = 'white-yellow';
-      try { savedTheme = localStorage.getItem('mb_keychain_theme_v1') || 'white-yellow'; } catch (e) {}
+      try { savedTheme = localStorage.getItem('mb_keychain_theme_v2') || 'white-yellow'; } catch (e) {}
       applyTheme(savedTheme, false);
       bindEvents();
       syncConnectionUI();
