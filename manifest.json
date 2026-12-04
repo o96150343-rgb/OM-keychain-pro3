@@ -1,9 +1,0 @@
-{
-  "name": "micro:bit V2 Studio",
-  "short_name": "micro:bit",
-  "start_url": "./index.html",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#070a0f",
-  "theme_color": "#070a0f"
-}
