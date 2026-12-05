@@ -12,124 +12,124 @@
   <style>
     /* ==========================================================================
        MICRO:BIT KEYCHAIN — BY OM PRAKASH
-       100% Offline Single-File PWA · Zero External CDNs · 2K/4K HiDPI 120fps
-       5 Themes: White & Yellow | Acid Lime | Nothing OS | Cyan & Black | Ivory & Coral
+       100% Offline Single-File PWA · Zero External CDNs · 4K HiDPI 120fps
+       5 Themes: White & Yellow | Lime & Black | Nothing OS | Cyan & Black | Ivory & Coral
        ========================================================================== */
 
     /* 1. WHITE & YELLOW (DEFAULT) */
     :root,
     [data-theme="white-yellow"] {
-      --bg: #FFFFFF;
-      --bg-pattern: radial-gradient(circle at 16% -4%, rgba(255, 214, 10, 0.28) 0%, transparent 48%),
-                    radial-gradient(circle at 86% 6%, rgba(255, 214, 10, 0.16) 0%, transparent 44%);
-      --card: #FFFDF6;
-      --surface: #FEF8E2;
-      --border: rgba(13, 13, 13, 0.15);
-      --border-strong: rgba(13, 13, 13, 0.30);
+      --bg: #FAFAFA;
+      --bg-pattern: radial-gradient(circle at 14% -4%, rgba(255, 212, 0, 0.24) 0%, transparent 46%),
+                    radial-gradient(circle at 88% 8%, rgba(255, 212, 0, 0.14) 0%, transparent 42%);
+      --card: #FFFFFF;
+      --surface: #F7F5EC;
+      --border: rgba(17, 17, 17, 0.14);
+      --border-strong: rgba(17, 17, 17, 0.30);
       --border-style: solid;
       --border-w: 1.5px;
-      --accent: #FFD60A;
-      --accent-soft: rgba(255, 214, 10, 0.25);
-      --accent-glow: rgba(234, 179, 8, 0.36);
-      --accent-ink: #0D0D0D;
-      --text: #0D0D0D;
-      --text-dim: #303036;
+      --accent: #FFD400;
+      --accent-soft: rgba(255, 212, 0, 0.22);
+      --accent-glow: rgba(230, 184, 0, 0.35);
+      --accent-ink: #111111;
+      --text: #111111;
+      --text-dim: #2E2E34;
       --text-muted: #666670;
       --ok: #059669;
-      --ok-soft: rgba(5, 150, 105, 0.14);
+      --ok-soft: rgba(5, 150, 105, 0.13);
       --warn: #D97706;
-      --warn-soft: rgba(217, 119, 6, 0.15);
+      --warn-soft: rgba(217, 119, 6, 0.14);
       --danger: #D71921;
       --danger-soft: rgba(215, 25, 33, 0.12);
-      --track: rgba(13, 13, 13, 0.12);
-      --switch-off: #E6DFC5;
+      --track: rgba(17, 17, 17, 0.12);
+      --switch-off: #E2DFD0;
       --switch-knob: #FFFFFF;
-      --shadow: 0 8px 26px rgba(13, 13, 13, 0.06), 0 1px 2px rgba(13, 13, 13, 0.04);
+      --shadow: 0 8px 24px rgba(17, 17, 17, 0.06), 0 1px 2px rgba(17, 17, 17, 0.04);
       --compass-bg: #FFFFFF;
-      --compass-ring: rgba(13, 13, 13, 0.18);
-      --compass-tick: rgba(13, 13, 13, 0.35);
-      --compass-tick-major: #0D0D0D;
-      --compass-label: #0D0D0D;
-      --compass-tail: #3F3F46;
+      --compass-ring: rgba(17, 17, 17, 0.18);
+      --compass-tick: rgba(17, 17, 17, 0.34);
+      --compass-major: #111111;
+      --compass-label: #111111;
+      --compass-tail: #4B5563;
       --compass-north: #D71921;
     }
 
-    /* 2. ACID LIME */
-    [data-theme="acid-lime"] {
-      --bg: #8BFF1F;
-      --bg-pattern: radial-gradient(circle at 20% -5%, rgba(255, 255, 255, 0.26) 0%, transparent 46%);
-      --card: #98FF38;
-      --surface: #8BFF1F;
-      --border: #000000;
-      --border-strong: #000000;
+    /* 2. LIME & BLACK */
+    [data-theme="lime-black"] {
+      --bg: #8CFF00;
+      --bg-pattern: radial-gradient(circle at 20% -6%, rgba(255, 255, 255, 0.26) 0%, transparent 45%);
+      --card: #9EFF00;
+      --surface: #8CFF00;
+      --border: #0B0B0B;
+      --border-strong: #0B0B0B;
       --border-style: solid;
       --border-w: 2px;
-      --accent: #000000;
-      --accent-soft: rgba(0, 0, 0, 0.12);
-      --accent-glow: rgba(0, 0, 0, 0.25);
-      --accent-ink: #8BFF1F;
-      --text: #000000;
-      --text-dim: #0B0B0B;
-      --text-muted: #1D2E09;
-      --ok: #000000;
-      --ok-soft: rgba(0, 0, 0, 0.13);
+      --accent: #0B0B0B;
+      --accent-soft: rgba(11, 11, 11, 0.12);
+      --accent-glow: rgba(11, 11, 11, 0.24);
+      --accent-ink: #9EFF00;
+      --text: #0B0B0B;
+      --text-dim: #111111;
+      --text-muted: #1E3104;
+      --ok: #0B0B0B;
+      --ok-soft: rgba(11, 11, 11, 0.13);
       --warn: #7C2D12;
       --warn-soft: rgba(124, 45, 18, 0.16);
       --danger: #C81018;
       --danger-soft: rgba(200, 16, 24, 0.16);
-      --track: rgba(0, 0, 0, 0.22);
-      --switch-off: rgba(0, 0, 0, 0.24);
-      --switch-knob: #8BFF1F;
-      --shadow: 0 3px 0 #000000;
-      --compass-bg: #8BFF1F;
-      --compass-ring: #000000;
-      --compass-tick: rgba(0, 0, 0, 0.45);
-      --compass-tick-major: #000000;
-      --compass-label: #000000;
-      --compass-tail: #000000;
+      --track: rgba(11, 11, 11, 0.22);
+      --switch-off: rgba(11, 11, 11, 0.24);
+      --switch-knob: #9EFF00;
+      --shadow: 0 3px 0 #0B0B0B;
+      --compass-bg: #8CFF00;
+      --compass-ring: #0B0B0B;
+      --compass-tick: rgba(11, 11, 11, 0.45);
+      --compass-major: #0B0B0B;
+      --compass-label: #0B0B0B;
+      --compass-tail: #0B0B0B;
       --compass-north: #D71921;
     }
 
-    /* 3. NOTHING OS (AUTHENTIC MONOCHROME INDUSTRIAL + NOTHING RED #D71921) */
+    /* 3. NOTHING OS (MONOCHROME + #D71921 NOTHING RED + DOTTED BORDERS) */
     [data-theme="nothing-os"] {
       --bg: #000000;
       --bg-pattern: radial-gradient(rgba(255, 255, 255, 0.085) 1px, transparent 1px);
-      --card: #0C0C0C;
-      --surface: #141414;
-      --border: #2E2E2E;
-      --border-strong: #525252;
-      --border-style: solid;
-      --border-w: 1px;
+      --card: #0E0E0E;
+      --surface: #161616;
+      --border: #333333;
+      --border-strong: #585858;
+      --border-style: dotted;
+      --border-w: 1.5px;
       --accent: #FFFFFF;
       --accent-soft: rgba(255, 255, 255, 0.10);
-      --accent-glow: rgba(255, 255, 255, 0.22);
+      --accent-glow: rgba(255, 255, 255, 0.20);
       --accent-ink: #000000;
       --text: #FFFFFF;
       --text-dim: #E5E5E5;
-      --text-muted: #8E8E93;
+      --text-muted: #92929A;
       --ok: #FFFFFF;
-      --ok-soft: rgba(255, 255, 255, 0.11);
+      --ok-soft: rgba(255, 255, 255, 0.12);
       --warn: #D71921;
-      --warn-soft: rgba(215, 25, 33, 0.18);
+      --warn-soft: rgba(215, 25, 33, 0.20);
       --danger: #D71921;
-      --danger-soft: rgba(215, 25, 33, 0.20);
+      --danger-soft: rgba(215, 25, 33, 0.22);
       --track: #262626;
-      --switch-off: #262626;
+      --switch-off: #2A2A2A;
       --switch-knob: #FFFFFF;
       --shadow: none;
       --compass-bg: #050505;
-      --compass-ring: #2E2E2E;
-      --compass-tick: #454545;
-      --compass-tick-major: #FFFFFF;
+      --compass-ring: #3A3A3A;
+      --compass-tick: #4A4A4A;
+      --compass-major: #FFFFFF;
       --compass-label: #FFFFFF;
       --compass-tail: #737373;
       --compass-north: #D71921;
     }
 
-    /* 4. CYAN & BLACK (VIVID ELECTRIC CYAN + FULL BLACK LETTERS) */
+    /* 4. CYAN & BLACK */
     [data-theme="cyan-black"] {
       --bg: #00E5FF;
-      --bg-pattern: radial-gradient(circle at 18% -6%, rgba(255, 255, 255, 0.30) 0%, transparent 46%);
+      --bg-pattern: radial-gradient(circle at 18% -6%, rgba(255, 255, 255, 0.28) 0%, transparent 46%);
       --card: #1CEBFF;
       --surface: #00E5FF;
       --border: #000000;
@@ -138,11 +138,11 @@
       --border-w: 2px;
       --accent: #000000;
       --accent-soft: rgba(0, 0, 0, 0.12);
-      --accent-glow: rgba(0, 0, 0, 0.26);
+      --accent-glow: rgba(0, 0, 0, 0.24);
       --accent-ink: #00E5FF;
       --text: #000000;
       --text-dim: #000000;
-      --text-muted: #062830;
+      --text-muted: #062A33;
       --ok: #000000;
       --ok-soft: rgba(0, 0, 0, 0.12);
       --warn: #7C2D12;
@@ -156,7 +156,7 @@
       --compass-bg: #00E5FF;
       --compass-ring: #000000;
       --compass-tick: rgba(0, 0, 0, 0.42);
-      --compass-tick-major: #000000;
+      --compass-major: #000000;
       --compass-label: #000000;
       --compass-tail: #000000;
       --compass-north: #D71921;
@@ -164,65 +164,59 @@
 
     /* 5. IVORY & CORAL */
     [data-theme="ivory-coral"] {
-      --bg: #FFF8EE;
-      --bg-pattern: radial-gradient(circle at 18% -5%, rgba(255, 77, 46, 0.18) 0%, transparent 46%),
-                    radial-gradient(circle at 86% 8%, rgba(255, 154, 118, 0.18) 0%, transparent 44%);
+      --bg: #FFF6EE;
+      --bg-pattern: radial-gradient(circle at 18% -5%, rgba(255, 85, 51, 0.18) 0%, transparent 46%),
+                    radial-gradient(circle at 86% 8%, rgba(255, 150, 118, 0.16) 0%, transparent 44%);
       --card: #FFFFFF;
-      --surface: #FFF1E2;
-      --border: rgba(17, 17, 17, 0.14);
-      --border-strong: rgba(17, 17, 17, 0.28);
+      --surface: #FFF0E3;
+      --border: rgba(26, 20, 18, 0.14);
+      --border-strong: rgba(26, 20, 18, 0.28);
       --border-style: solid;
       --border-w: 1.5px;
-      --accent: #FF4D2E;
-      --accent-soft: rgba(255, 77, 46, 0.14);
-      --accent-glow: rgba(255, 77, 46, 0.34);
+      --accent: #FF5533;
+      --accent-soft: rgba(255, 85, 51, 0.14);
+      --accent-glow: rgba(255, 85, 51, 0.34);
       --accent-ink: #FFFFFF;
-      --text: #111111;
-      --text-dim: #333338;
-      --text-muted: #6B6560;
+      --text: #1A1412;
+      --text-dim: #382E2B;
+      --text-muted: #706460;
       --ok: #059669;
       --ok-soft: rgba(5, 150, 105, 0.14);
       --warn: #D97706;
       --warn-soft: rgba(217, 119, 6, 0.15);
       --danger: #D71921;
       --danger-soft: rgba(215, 25, 33, 0.12);
-      --track: rgba(17, 17, 17, 0.12);
-      --switch-off: #EBD8C5;
+      --track: rgba(26, 20, 18, 0.12);
+      --switch-off: #ECD8C8;
       --switch-knob: #FFFFFF;
-      --shadow: 0 10px 26px rgba(255, 77, 46, 0.08), 0 1px 2px rgba(17, 17, 17, 0.04);
-      --compass-bg: #FFFDF9;
-      --compass-ring: rgba(17, 17, 17, 0.18);
-      --compass-tick: rgba(17, 17, 17, 0.34);
-      --compass-tick-major: #111111;
-      --compass-label: #111111;
-      --compass-tail: #555555;
-      --compass-north: #FF4D2E;
+      --shadow: 0 10px 26px rgba(255, 85, 51, 0.08), 0 1px 2px rgba(26, 20, 18, 0.04);
+      --compass-bg: #FFFBF7;
+      --compass-ring: rgba(26, 20, 18, 0.18);
+      --compass-tick: rgba(26, 20, 18, 0.34);
+      --compass-major: #1A1412;
+      --compass-label: #1A1412;
+      --compass-tail: #5C524E;
+      --compass-north: #FF5533;
     }
 
-    /* ANIMATION MATRIX PALETTES (CYAN + FULL BLACK BY DEFAULT — NO BLACK BG) */
+    /* MATRIX COLOR STYLES (DEFAULT: CYAN + FULL BLACK) */
     :root,
     [data-matrix="cyan"] {
-      --board-bg: #00E5FF;
-      --board-border: #000000;
-      --board-ink: #000000;
-      --board-btn-bg: rgba(0, 0, 0, 0.10);
-      --board-btn-border: #000000;
       --tile-bg: #00E5FF;
       --tile-border: #000000;
+      --matrix-bg: #00E5FF;
       --matrix-led-on: #000000;
       --matrix-led-off: rgba(0, 0, 0, 0.13);
+      --matrix-accent: #000000;
     }
 
     [data-matrix="nothing-bw"] {
-      --board-bg: #050505;
-      --board-border: #2E2E2E;
-      --board-ink: #FFFFFF;
-      --board-btn-bg: rgba(255, 255, 255, 0.08);
-      --board-btn-border: #444444;
-      --tile-bg: #080808;
-      --tile-border: #2E2E2E;
+      --tile-bg: #000000;
+      --tile-border: #333333;
+      --matrix-bg: #000000;
       --matrix-led-on: #FFFFFF;
       --matrix-led-off: rgba(255, 255, 255, 0.13);
+      --matrix-accent: #D71921;
     }
 
     :root {
@@ -275,14 +269,8 @@
       background: #D71921;
     }
 
-    [data-theme="nothing-os"] .card {
-      border-style: dashed;
-      border-color: #2E2E2E;
-    }
-
     /* ==========================================================================
-       NOTHING OS DOT-MATRIX TYPOGRAPHY SYSTEM (100% OFFLINE CSS NDOT ENGINE)
-       Works on ANY theme when data-font="nothing" is active
+       NOTHING OS DOT-MATRIX TYPOGRAPHY (100% OFFLINE CSS PIXEL-GRID SYSTEM)
        ========================================================================== */
     [data-font="nothing"] body,
     [data-font="nothing"] button,
@@ -296,23 +284,23 @@
       font-family: var(--mono);
       font-weight: 900;
       text-transform: uppercase;
-      letter-spacing: 0.09em;
-      -webkit-mask-image: radial-gradient(circle, #000 56%, transparent 62%);
-      mask-image: radial-gradient(circle, #000 56%, transparent 62%);
-      -webkit-mask-size: 2.6px 2.6px;
-      mask-size: 2.6px 2.6px;
+      letter-spacing: 0.1em;
+      -webkit-mask-image: radial-gradient(circle, #000 57%, transparent 63%);
+      mask-image: radial-gradient(circle, #000 57%, transparent 63%);
+      -webkit-mask-size: 2.5px 2.5px;
+      mask-size: 2.5px 2.5px;
       -webkit-mask-repeat: repeat;
       mask-repeat: repeat;
     }
 
     [data-font="nothing"] .hero-title {
       font-size: 1.32rem;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.09em;
     }
 
     [data-font="nothing"] .compass-cardinal {
-      font-size: 2.35rem;
-      letter-spacing: 0.11em;
+      font-size: 2.15rem;
+      letter-spacing: 0.12em;
     }
 
     [data-font="nothing"] .metric-val {
@@ -321,7 +309,7 @@
     }
 
     /* ==========================================================================
-       MAIN CONTAINER
+       APP LAYOUT SHELL
        ========================================================================== */
     .app {
       width: 100%;
@@ -333,7 +321,7 @@
     }
 
     /* ==========================================================================
-       ACTIVE SECURITY ALERT BANNER
+       STICKY ACTIVE SECURITY ALERT BANNER
        ========================================================================== */
     .alert-banner {
       display: none;
@@ -371,7 +359,7 @@
     }
 
     .alert-title {
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 900;
       letter-spacing: 0.09em;
       text-transform: uppercase;
@@ -379,7 +367,7 @@
 
     .alert-pill {
       font-size: 0.72rem;
-      font-weight: 750;
+      font-weight: 800;
       padding: 4px 10px;
       border-radius: 999px;
       background: rgba(0, 0, 0, 0.34);
@@ -403,13 +391,13 @@
     }
 
     .btn-alert:active { transform: translate3d(0, 0, 0) scale(0.96); }
-    .btn-alert.light { background: #FFFFFF; color: #0D0D0D; }
+    .btn-alert.light { background: #FFFFFF; color: #111111; }
     .btn-alert.dark { background: rgba(0, 0, 0, 0.48); color: #FFFFFF; border: 1px solid rgba(255, 255, 255, 0.35); }
 
     /* ==========================================================================
-       TOP BAR: 5 THEMES + NORMAL / NOTHING LETTER TOGGLE
+       TOP BAR: 5 THEMES + NORMAL / NOTHING LETTER STYLE TOGGLE
        ========================================================================== */
-    .top-control-bar {
+    .top-bar {
       display: flex;
       flex-direction: column;
       gap: 8px;
@@ -472,11 +460,11 @@
       box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--text);
     }
 
-    .theme-dot[data-set-theme="white-yellow"] { background: linear-gradient(135deg, #FFFFFF 46%, #FFD60A 47%); }
-    .theme-dot[data-set-theme="acid-lime"]    { background: linear-gradient(135deg, #8BFF1F 48%, #000000 49%); }
+    .theme-dot[data-set-theme="white-yellow"] { background: linear-gradient(135deg, #FFFFFF 46%, #FFD400 47%); }
+    .theme-dot[data-set-theme="lime-black"]   { background: linear-gradient(135deg, #8CFF00 48%, #0B0B0B 49%); }
     .theme-dot[data-set-theme="nothing-os"]   { background: radial-gradient(circle at 72% 28%, #D71921 20%, transparent 22%), linear-gradient(135deg, #000000 50%, #FFFFFF 51%); }
     .theme-dot[data-set-theme="cyan-black"]   { background: linear-gradient(135deg, #00E5FF 48%, #000000 49%); }
-    .theme-dot[data-set-theme="ivory-coral"]  { background: linear-gradient(135deg, #FFF8EE 46%, #FF4D2E 47%); }
+    .theme-dot[data-set-theme="ivory-coral"]  { background: linear-gradient(135deg, #FFF6EE 46%, #FF5533 47%); }
 
     .font-row {
       display: flex;
@@ -489,15 +477,15 @@
 
     .font-caption {
       font-size: 0.67rem;
-      font-weight: 800;
+      font-weight: 850;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--text-muted);
     }
 
-    .font-toggle {
+    .pill-toggle {
       display: inline-grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: auto auto;
       gap: 3px;
       padding: 3px;
       border-radius: 999px;
@@ -505,14 +493,14 @@
       border: 1.5px solid var(--border);
     }
 
-    .font-btn {
-      min-height: 30px;
+    .pill-toggle-btn {
+      min-height: 29px;
       padding: 0 12px;
       border: none;
       border-radius: 999px;
       background: transparent;
       color: var(--text-dim);
-      font-size: 0.7rem;
+      font-size: 0.69rem;
       font-weight: 850;
       cursor: pointer;
       white-space: nowrap;
@@ -520,8 +508,8 @@
       transition: transform 0.12s var(--ease), background-color 0.14s, color 0.14s;
     }
 
-    .font-btn:active { transform: translate3d(0, 0, 0) scale(0.94); }
-    .font-btn.active {
+    .pill-toggle-btn:active { transform: translate3d(0, 0, 0) scale(0.94); }
+    .pill-toggle-btn.active {
       background: var(--accent);
       color: var(--accent-ink);
     }
@@ -573,7 +561,7 @@
 
     .badge {
       font-size: 0.68rem;
-      font-weight: 800;
+      font-weight: 850;
       padding: 4px 10px;
       border-radius: 999px;
       background: var(--surface);
@@ -610,7 +598,7 @@
     }
 
     /* ==========================================================================
-       HERO HEADER & ULTRA-HD CYAN + BLACK 5x5 KEYCHAIN MATRIX
+       HERO CARD & 4K HiDPI 120FPS MICRO:BIT BOARD CANVAS
        ========================================================================== */
     .hero-card {
       display: flex;
@@ -621,7 +609,7 @@
       gap: 11px;
     }
 
-    .hero-top-row {
+    .hero-top {
       width: 100%;
       display: flex;
       align-items: center;
@@ -634,7 +622,7 @@
 
     .hero-title {
       margin: 0;
-      font-size: 1.3rem;
+      font-size: 1.32rem;
       font-weight: 900;
       letter-spacing: -0.02em;
       color: var(--text);
@@ -674,7 +662,7 @@
       background: var(--accent);
       color: var(--accent-ink);
       font-size: 0.84rem;
-      font-weight: 850;
+      font-weight: 900;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
@@ -698,7 +686,7 @@
       height: 8px;
       border-radius: 50%;
       background: currentColor;
-      opacity: 0.7;
+      opacity: 0.72;
       flex-shrink: 0;
     }
 
@@ -707,7 +695,7 @@
 
     @keyframes blink {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.2; }
+      50% { opacity: 0.22; }
     }
 
     .btn-scan {
@@ -718,7 +706,7 @@
       background: var(--surface);
       color: var(--text);
       font-size: 0.74rem;
-      font-weight: 800;
+      font-weight: 850;
       cursor: pointer;
       white-space: nowrap;
       will-change: transform;
@@ -749,94 +737,31 @@
       color: var(--accent-ink);
     }
 
-    /* Stylized micro:bit Keychain Bezel (Cyan + Full Black by default!) */
-    .keychain-shell {
+    .keychain-stage {
+      width: 100%;
       display: flex;
       flex-direction: column;
       align-items: center;
-      width: 100%;
-      max-width: 276px;
       margin-top: 2px;
     }
 
     .keychain-ring {
-      width: 36px;
+      width: 40px;
       height: 14px;
       border: 3px solid var(--border-strong);
       border-bottom: none;
-      border-radius: 18px 18px 0 0;
-      margin-bottom: -2px;
-      opacity: 0.78;
-    }
-
-    .microbit-board {
-      width: 100%;
-      padding: 14px 16px 16px;
-      border-radius: 22px;
-      background: var(--board-bg);
-      border: 2.5px solid var(--board-border);
-      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 9px;
-      transition: background-color 0.2s var(--ease), border-color 0.2s var(--ease);
-    }
-
-    .board-logo {
-      width: 36px;
-      height: 11px;
-      border-radius: 999px;
-      background: var(--board-ink);
-      opacity: 0.85;
-    }
-
-    [data-theme="nothing-os"][data-matrix="nothing-bw"] .board-logo {
-      background: #D71921;
-      opacity: 1;
-    }
-
-    .board-mid {
-      width: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    .hw-btn {
-      width: 26px;
-      height: 26px;
-      border-radius: 50%;
-      background: var(--board-btn-bg);
-      border: 1.5px solid var(--board-btn-border);
-      color: var(--board-ink);
-      font-size: 0.65rem;
-      font-weight: 900;
-      display: grid;
-      place-items: center;
-      flex-shrink: 0;
+      border-radius: 20px 20px 0 0;
+      margin-bottom: -3px;
+      opacity: 0.8;
     }
 
     #heroCanvas {
-      width: 144px;
-      height: 144px;
+      width: 280px;
+      height: 224px;
+      max-width: 100%;
       display: block;
-      border-radius: 12px;
-    }
-
-    .board-pins {
-      width: 80%;
-      height: 6px;
-      border-radius: 999px;
-      background: repeating-linear-gradient(
-        90deg,
-        var(--board-ink) 0px,
-        var(--board-ink) 8px,
-        transparent 8px,
-        transparent 14px
-      );
-      opacity: 0.72;
+      border-radius: 22px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
     }
 
     .now-playing-pill {
@@ -865,7 +790,6 @@
       white-space: nowrap;
     }
 
-    /* 3 Quick Hero Action Buttons: Normal · Show Temp · STOP ALL */
     .quick-hero-row {
       width: 100%;
       display: grid;
@@ -882,7 +806,7 @@
       background: var(--surface);
       color: var(--text);
       font-size: 0.74rem;
-      font-weight: 850;
+      font-weight: 900;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
@@ -909,7 +833,7 @@
     }
 
     /* ==========================================================================
-       64 PIXEL-IDENTICAL LIVE ANIMATED 5x5 LED MATRIX GRID
+       64-ICON LED ANIMATIONS GRID + ANIMATION TEMPO SLIDER
        ========================================================================== */
     .anim-toolbar {
       display: flex;
@@ -919,18 +843,20 @@
     }
 
     .btn-mini {
-      min-height: 32px;
+      min-height: 31px;
       padding: 0 10px;
       border-radius: 999px;
       border: 1.5px solid var(--border-strong);
       background: var(--surface);
       color: var(--text);
-      font-size: 0.69rem;
+      font-size: 0.68rem;
       font-weight: 850;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 5px;
+      white-space: nowrap;
       will-change: transform;
       transition: transform 0.12s var(--ease);
     }
@@ -942,51 +868,21 @@
       color: var(--accent-ink);
     }
 
-    .matrix-pill-toggle {
-      display: inline-grid;
-      grid-template-columns: auto auto;
-      gap: 2px;
-      padding: 2px;
-      border-radius: 999px;
-      background: var(--surface);
-      border: 1.5px solid var(--border-strong);
-    }
-
-    .matrix-pill-btn {
-      min-height: 26px;
-      padding: 0 9px;
-      border: none;
-      border-radius: 999px;
-      background: transparent;
-      color: var(--text-dim);
-      font-size: 0.65rem;
-      font-weight: 850;
-      cursor: pointer;
-      white-space: nowrap;
-    }
-
-    .matrix-pill-btn.active {
-      background: var(--accent);
-      color: var(--accent-ink);
-    }
-
-    .anim-grid-wrap {
-      max-height: 368px;
-      overflow-y: auto;
-      -webkit-overflow-scrolling: touch;
-      padding: 3px;
-      border-radius: var(--r-md);
-    }
-
-    .anim-grid-wrap.expanded {
-      max-height: none;
-      overflow-y: visible;
+    .btn-mini.danger {
+      background: var(--danger);
+      border-color: var(--danger);
+      color: #FFFFFF;
     }
 
     .anim-grid {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .anim-grid:not(.expanded) .led-tile:nth-child(n + 13) {
+      display: none;
     }
 
     .led-tile {
@@ -1001,13 +897,13 @@
       place-items: center;
       will-change: transform;
       transform: translate3d(0, 0, 0);
-      transition: transform 0.12s var(--ease), box-shadow 0.15s, border-color 0.15s;
+      transition: transform 0.12s var(--ease), box-shadow 0.14s, border-color 0.14s;
     }
 
     .led-tile:active { transform: translate3d(0, 0, 0) scale(0.91); }
     .led-tile.active {
       border-color: #D71921;
-      box-shadow: 0 0 0 2px #D71921, 0 5px 14px rgba(215, 25, 33, 0.35);
+      box-shadow: 0 0 0 2px #D71921, 0 5px 14px rgba(215, 25, 33, 0.36);
     }
 
     .led-tile canvas {
@@ -1018,46 +914,22 @@
     }
 
     /* ==========================================================================
-       WORKING LIVE COMPASS SCREEN (4K DIAL + GIANT NORTH / EAST / SOUTH / WEST)
+       LIVE COMPASS & INTERACTIVE MANUAL GYRO CALIBRATION OVERLAY
        ========================================================================== */
-    .compass-panel {
-      background: var(--surface);
-      border: var(--border-w) solid var(--border-strong);
-      border-radius: var(--r-lg);
-      padding: 13px;
-      margin-bottom: 10px;
-      display: flex;
-      flex-direction: column;
-      gap: 11px;
-    }
-
-    .compass-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .compass-title {
-      font-size: 0.7rem;
-      font-weight: 900;
-      letter-spacing: 0.09em;
-      text-transform: uppercase;
-      color: var(--text);
-      display: flex;
-      align-items: center;
-      gap: 7px;
+    .compass-card {
+      position: relative;
+      overflow: hidden;
     }
 
     .compass-body {
       display: grid;
-      grid-template-columns: 136px minmax(0, 1fr);
+      grid-template-columns: 142px minmax(0, 1fr);
       gap: 14px;
       align-items: center;
+      margin-bottom: 12px;
     }
 
-    @media (max-width: 360px) {
+    @media (max-width: 365px) {
       .compass-body {
         grid-template-columns: 1fr;
         justify-items: center;
@@ -1066,20 +938,20 @@
     }
 
     .compass-dial-wrap {
-      width: 136px;
-      height: 136px;
+      width: 142px;
+      height: 142px;
       border-radius: 50%;
       background: var(--compass-bg);
       border: 2px solid var(--compass-ring);
       display: grid;
       place-items: center;
-      box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.06);
+      box-shadow: inset 0 0 16px rgba(0, 0, 0, 0.06);
       flex-shrink: 0;
     }
 
     #compassCanvas {
-      width: 132px;
-      height: 132px;
+      width: 136px;
+      height: 136px;
       display: block;
     }
 
@@ -1091,14 +963,19 @@
     }
 
     .compass-cardinal {
-      font-size: 2.05rem;
+      font-size: 1.9rem;
       font-weight: 900;
       letter-spacing: 0.03em;
-      line-height: 1.02;
+      line-height: 1.05;
       color: var(--text);
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
+    }
+
+    .compass-cardinal.uncal {
+      font-size: 1.2rem;
+      color: var(--warn);
     }
 
     .compass-deg-row {
@@ -1108,27 +985,94 @@
       flex-wrap: wrap;
     }
 
-    @media (max-width: 360px) {
+    @media (max-width: 365px) {
       .compass-deg-row { justify-content: center; }
     }
 
     .compass-deg {
       font-family: var(--mono);
       font-variant-numeric: tabular-nums;
-      font-size: 1.25rem;
+      font-size: 1.24rem;
       font-weight: 900;
       color: var(--text);
     }
 
     .compass-sub {
-      font-size: 0.67rem;
+      font-size: 0.68rem;
       font-weight: 700;
       color: var(--text-muted);
-      line-height: 1.3;
+      line-height: 1.35;
+    }
+
+    /* Interactive Gyro Calibration Screen Overlay */
+    .gyro-overlay {
+      display: none;
+      position: absolute;
+      inset: 0;
+      z-index: 20;
+      background: var(--card);
+      padding: 16px;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 10px;
+      animation: fadeSlideIn 0.2s var(--ease);
+    }
+
+    .gyro-overlay.active {
+      display: flex;
+    }
+
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translate3d(0, 6px, 0); }
+      to   { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+
+    .gyro-head {
+      font-size: 0.82rem;
+      font-weight: 900;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    #gyroCanvas {
+      width: 118px;
+      height: 118px;
+      display: block;
+    }
+
+    .gyro-instruction {
+      font-size: 0.76rem;
+      font-weight: 800;
+      color: var(--text-dim);
+      max-width: 280px;
+      line-height: 1.35;
+    }
+
+    .gyro-progress-wrap {
+      width: 100%;
+      max-width: 260px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .gyro-progress-meta {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      font-weight: 850;
+      color: var(--text-muted);
     }
 
     /* ==========================================================================
-       BUTTONS, PILLS, SWITCHES & SEGMENTED CONTROLS
+       PILLS, GRIDS, SWITCHES & SEGMENTED CONTROLS
        ========================================================================== */
     .pill-grid {
       display: grid;
@@ -1144,12 +1088,12 @@
 
     .pill-btn {
       min-height: 44px;
-      padding: 7px 8px;
+      padding: 7px 6px;
       border-radius: var(--r-md);
       border: 1.5px solid var(--border);
       background: var(--surface);
       color: var(--text);
-      font-size: 0.72rem;
+      font-size: 0.71rem;
       font-weight: 850;
       cursor: pointer;
       display: inline-flex;
@@ -1187,7 +1131,7 @@
       color: var(--ok);
     }
 
-    /* Smooth GPU Sliding Switches */
+    /* Smooth Sliding Switches */
     .switch {
       position: relative;
       display: inline-flex;
@@ -1211,7 +1155,7 @@
       border-radius: 999px;
       background: var(--switch-off);
       border: 1.5px solid var(--border);
-      transition: background-color 0.18s var(--ease), border-color 0.18s var(--ease);
+      transition: background-color 0.16s var(--ease), border-color 0.16s var(--ease);
     }
 
     .switch-track::after {
@@ -1226,7 +1170,7 @@
       box-shadow: 0 2px 5px rgba(0, 0, 0, 0.24);
       will-change: transform;
       transform: translate3d(0, 0, 0);
-      transition: transform 0.18s var(--ease);
+      transition: transform 0.16s var(--ease);
     }
 
     .switch input:checked + .switch-track {
@@ -1376,7 +1320,7 @@
     .metric-val {
       font-family: var(--mono);
       font-variant-numeric: tabular-nums;
-      font-size: 1.34rem;
+      font-size: 1.32rem;
       font-weight: 900;
       letter-spacing: -0.02em;
       color: var(--text);
@@ -1429,7 +1373,7 @@
     .sig-sub {
       font-family: var(--mono);
       font-size: 0.76rem;
-      font-weight: 800;
+      font-weight: 850;
       color: var(--text-dim);
     }
 
@@ -1437,7 +1381,7 @@
       display: flex;
       align-items: flex-end;
       gap: 4px;
-      height: 25px;
+      height: 24px;
     }
 
     .sig-bar {
@@ -1497,6 +1441,7 @@
       background: var(--track);
       outline: none;
       cursor: pointer;
+      touch-action: pan-y;
     }
 
     input[type="range"].studio-range::-webkit-slider-thumb {
@@ -1662,7 +1607,6 @@
       white-space: nowrap;
     }
 
-    /* 8-Mode Mobile Alarm Grid */
     .alarm-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1674,7 +1618,6 @@
       .alarm-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     }
 
-    /* Toast Notification Host */
     .toast-host {
       position: fixed;
       bottom: calc(18px + env(safe-area-inset-bottom, 0px));
@@ -1722,20 +1665,20 @@
 <body>
   <main class="app">
 
-    <!-- ACTIVE SECURITY ALERT BANNER -->
+    <!-- STICKY SECURITY ALERT BANNER -->
     <section id="alertBanner" class="alert-banner" role="alert" aria-live="assertive">
       <div class="alert-top">
-        <div class="alert-title ndot">Mobile Alarm Active</div>
+        <div class="alert-title ndot">Mobile Siren Active</div>
         <div id="alertReason" class="alert-pill">Security Alert</div>
       </div>
       <div class="alert-actions">
-        <button id="btnSilenceBanner" class="btn-alert light" type="button">Stop Alarm</button>
+        <button id="btnSilenceBanner" class="btn-alert light" type="button">Stop Phone Siren</button>
         <button id="btnDisarmBanner" class="btn-alert dark" type="button">Disarm All</button>
       </div>
     </section>
 
-    <!-- TOP BAR: 5 LUXURY THEMES + NORMAL / NOTHING LETTER TOGGLE -->
-    <nav class="top-control-bar" aria-label="Appearance Controls">
+    <!-- 1. TOP BAR: 5 SAVED THEMES + NORMAL / NOTHING LETTER TOGGLE -->
+    <nav class="top-bar" aria-label="Theme and Typography Controls">
       <div class="top-row">
         <div class="theme-meta">
           <span class="dot"></span>
@@ -1743,7 +1686,7 @@
         </div>
         <div class="theme-dots" role="group" aria-label="5 Color Themes">
           <button class="theme-dot active" data-set-theme="white-yellow" title="White & Yellow" aria-label="White and Yellow theme" type="button"></button>
-          <button class="theme-dot"        data-set-theme="acid-lime"    title="Acid Lime"      aria-label="Acid Lime theme"        type="button"></button>
+          <button class="theme-dot"        data-set-theme="lime-black"   title="Lime & Black"   aria-label="Lime and Black theme"   type="button"></button>
           <button class="theme-dot"        data-set-theme="nothing-os"   title="Nothing OS"     aria-label="Nothing OS theme"       type="button"></button>
           <button class="theme-dot"        data-set-theme="cyan-black"   title="Cyan & Black"   aria-label="Cyan and Black theme"   type="button"></button>
           <button class="theme-dot"        data-set-theme="ivory-coral"  title="Ivory & Coral"  aria-label="Ivory and Coral theme"  type="button"></button>
@@ -1752,16 +1695,16 @@
 
       <div class="font-row">
         <span class="font-caption">Letter Style</span>
-        <div class="font-toggle" role="group" aria-label="Letter Style Toggle">
-          <button class="font-btn active" data-set-font="normal"  type="button">Normal</button>
-          <button class="font-btn"        data-set-font="nothing" type="button">Nothing</button>
+        <div class="pill-toggle" role="group" aria-label="Normal or Nothing Letter Style">
+          <button class="pill-toggle-btn active" data-set-font="normal"  type="button">Normal</button>
+          <button class="pill-toggle-btn"        data-set-font="nothing" type="button">Nothing</button>
         </div>
       </div>
     </nav>
 
-    <!-- 1. HERO HEADER & 4K HiDPI 5x5 MICRO:BIT KEYCHAIN PREVIEW -->
+    <!-- 2. HERO CARD & 4K HiDPI 120FPS 5x5 MICRO:BIT PREVIEW -->
     <header class="card hero-card">
-      <div class="hero-top-row">
+      <div class="hero-top">
         <div class="hero-brand">
           <h1 class="hero-title ndot">micro:bit Keychain</h1>
           <div class="hero-byline">BY OM PRAKASH</div>
@@ -1788,17 +1731,9 @@
         </button>
       </div>
 
-      <div class="keychain-shell">
+      <div class="keychain-stage">
         <div class="keychain-ring" aria-hidden="true"></div>
-        <div class="microbit-board">
-          <div class="board-logo" aria-hidden="true"></div>
-          <div class="board-mid">
-            <div class="hw-btn" aria-hidden="true">A</div>
-            <canvas id="heroCanvas" aria-label="Live 5x5 LED Keychain Preview"></canvas>
-            <div class="hw-btn" aria-hidden="true">B</div>
-          </div>
-          <div class="board-pins" aria-hidden="true"></div>
-        </div>
+        <canvas id="heroCanvas" aria-label="4K Live micro:bit V2 5x5 LED Preview"></canvas>
       </div>
 
       <div id="nowPlayingPill" class="now-playing-pill">
@@ -1806,59 +1741,109 @@
         <span id="nowPlayingName">Auto Loop</span>
       </div>
 
-      <!-- 3 QUICK HERO ACTION BUTTONS -->
       <div class="quick-hero-row">
         <button id="btnHeroNormal" class="hero-act-btn primary" type="button">Normal</button>
-        <button id="btnHeroTemp" class="hero-act-btn" type="button">Show Temp</button>
-        <button id="btnHeroStop" class="hero-act-btn stop" type="button">STOP ALL</button>
+        <button id="btnHeroTemp"   class="hero-act-btn"         type="button">Show Temp</button>
+        <button id="btnHeroStop"   class="hero-act-btn stop"    type="button">STOP ALL</button>
       </div>
     </header>
 
-    <!-- 2. 64-ICON 4K HiDPI 5x5 ANIMATION MATRIX (CYAN + FULL BLACK BY DEFAULT) -->
+    <!-- 3. 64-ICON LED ANIMATIONS GRID + ANIMATION TEMPO SLIDER -->
     <section class="card" aria-label="LED Animations">
       <div class="card-head">
         <h2 class="card-title ndot"><span class="dot"></span>LED Animations</h2>
         <div class="anim-toolbar">
-          <div class="matrix-pill-toggle" role="group" aria-label="Matrix Style">
-            <button class="matrix-pill-btn active" data-set-matrix="cyan"       type="button">Cyan</button>
-            <button class="matrix-pill-btn"        data-set-matrix="nothing-bw" type="button">Nothing B&amp;W</button>
+          <div class="pill-toggle" role="group" aria-label="Matrix Style">
+            <button class="pill-toggle-btn active" data-set-matrix="cyan"       type="button">Cyan</button>
+            <button class="pill-toggle-btn"        data-set-matrix="nothing-bw" type="button">Nothing B&amp;W</button>
           </div>
           <button id="btnGridExpand" class="btn-mini" type="button">Expand</button>
-          <label class="btn-mini" style="cursor:pointer;">
-            <span>Play</span>
-            <input id="chkAnimateGrid" type="checkbox" checked style="accent-color:var(--accent);margin:0;" />
-          </label>
+          <button id="btnGridPlay"   class="btn-mini accent" type="button">Pause</button>
         </div>
       </div>
-      <div id="animGridWrap" class="anim-grid-wrap">
-        <div id="animGrid" class="anim-grid"></div>
+
+      <div id="animGrid" class="anim-grid"></div>
+
+      <div class="slider-box">
+        <div class="slider-head">
+          <span>Animation Tempo</span>
+          <span id="badgeTempo" class="badge accent">5 · Normal</span>
+        </div>
+        <input id="rngTempo" class="studio-range" type="range" min="1" max="10" step="1" value="5" aria-label="Animation Tempo" />
+        <div class="slider-scale">
+          <span>1 · Slow</span>
+          <span>5 · Normal</span>
+          <span>10 · Turbo</span>
+        </div>
       </div>
     </section>
 
-    <!-- 3. DISPLAY MODES CARD (12 MODES INCLUDING COMPASS) -->
+    <!-- 4. DISPLAY MODES (12 EXACT 1-TO-1 BUTTONS: M:0 .. M:11) -->
     <section class="card" aria-label="Display Modes">
       <div class="card-head">
         <h2 class="card-title ndot"><span class="dot"></span>Display Modes</h2>
         <span id="modeBadge" class="badge accent">Auto Loop</span>
       </div>
       <div class="pill-grid">
-        <button class="pill-btn active" data-mode="Auto Loop"    data-cmd="/m 0"  type="button">Auto Loop</button>
-        <button class="pill-btn"        data-mode="Preset 1"     data-cmd="/m 1"  type="button">Preset 1</button>
-        <button class="pill-btn"        data-mode="Smooth Fade"  data-cmd="/m 3"  type="button">Smooth Fade</button>
-        <button class="pill-btn"        data-mode="Pulse Eyes"   data-cmd="/m 4"  type="button">Pulse Eyes</button>
-        <button class="pill-btn"        data-mode="Mic Bars"     data-cmd="/m 5"  type="button">Mic Bars</button>
-        <button class="pill-btn"        data-mode="Mic Fill"     data-cmd="/m 6"  type="button">Mic Fill</button>
-        <button class="pill-btn"        data-mode="Waterfall"    data-cmd="/m 7"  type="button">Waterfall</button>
-        <button class="pill-btn"        data-mode="Clap Finder"  data-cmd="/m 9"  type="button">Clap Finder</button>
-        <button class="pill-btn"        data-mode="Step Counter" data-cmd="/m 10" type="button">Step Counter</button>
-        <button class="pill-btn"        data-mode="Theft Guard"  data-cmd="/m 11" type="button">Theft Guard</button>
-        <button class="pill-btn"        data-mode="Compass"      data-cmd="/m 12" type="button">Compass</button>
-        <button class="pill-btn"        data-mode="BT Beacon"    data-cmd="/m 22" type="button">BT Beacon</button>
+        <button class="pill-btn active" data-mode-id="0"  data-mode-name="Auto Loop"     type="button">Auto Loop</button>
+        <button class="pill-btn"        data-mode-id="1"  data-mode-name="Preset 1"      type="button">Preset 1</button>
+        <button class="pill-btn"        data-mode-id="2"  data-mode-name="Smooth Fade"   type="button">Smooth Fade</button>
+        <button class="pill-btn"        data-mode-id="3"  data-mode-name="Pulse Eyes"    type="button">Pulse Eyes</button>
+        <button class="pill-btn"        data-mode-id="4"  data-mode-name="Mic Bars"      type="button">Mic Bars</button>
+        <button class="pill-btn"        data-mode-id="5"  data-mode-name="Mic Fill"      type="button">Mic Fill</button>
+        <button class="pill-btn"        data-mode-id="6"  data-mode-name="Waterfall"     type="button">Waterfall</button>
+        <button class="pill-btn"        data-mode-id="7"  data-mode-name="Clap Finder"   type="button">Clap Finder</button>
+        <button class="pill-btn"        data-mode-id="8"  data-mode-name="Step Counter"  type="button">Step Counter</button>
+        <button class="pill-btn"        data-mode-id="9"  data-mode-name="Theft Guard"   type="button">Theft Guard</button>
+        <button class="pill-btn"        data-mode-id="10" data-mode-name="BT Beacon"     type="button">BT Beacon</button>
+        <button class="pill-btn"        data-mode-id="11" data-mode-name="Board Compass" type="button">Board Compass</button>
       </div>
     </section>
 
-    <!-- 4. LIVE SENSORS & WORKING LIVE COMPASS SCREEN -->
-    <section class="card" aria-label="Live Sensors and Compass">
+    <!-- 5. LIVE COMPASS SCREEN + MANUAL GYRO CALIBRATION OVERLAY -->
+    <section class="card compass-card" aria-label="Live Compass">
+      <div class="card-head">
+        <h2 class="card-title ndot"><span class="dot danger"></span>Live Compass</h2>
+        <span id="compassStatusBadge" class="badge warn">Tap Calibrate</span>
+      </div>
+
+      <div class="compass-body">
+        <div class="compass-dial-wrap">
+          <canvas id="compassCanvas" aria-label="4K Live Compass Dial"></canvas>
+        </div>
+        <div class="compass-info">
+          <div id="compassCardinal" class="compass-cardinal uncal ndot">UNCALIBRATED</div>
+          <div class="compass-deg-row">
+            <span id="compassDeg" class="compass-deg ndot">---°</span>
+            <span id="compassInter" class="badge">--</span>
+          </div>
+          <div id="compassMeta" class="compass-sub">Tap Calibrate Compass to run gyro calibration, then refresh heading.</div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <button id="btnCalibrate"    class="pill-btn active" type="button">Calibrate Compass</button>
+        <button id="btnBoardCompass" class="pill-btn"        type="button">Board Compass</button>
+      </div>
+
+      <!-- INTERACTIVE GYRO CALIBRATION SCREEN OVERLAY -->
+      <div id="gyroOverlay" class="gyro-overlay" role="dialog" aria-modal="false" aria-label="Gyro Calibration">
+        <div class="gyro-head ndot"><span class="dot danger"></span>Gyro Calibration</div>
+        <canvas id="gyroCanvas" aria-label="360-degree gyro calibration ring"></canvas>
+        <div class="gyro-instruction">Rotate micro:bit smoothly in a circle — no LED text</div>
+        <div class="gyro-progress-wrap">
+          <div class="gyro-progress-meta">
+            <span id="gyroStepText">Calibrating Magnetometer...</span>
+            <span id="gyroCountdown">4.0s</span>
+          </div>
+          <div class="bar-track"><div id="gyroProgressFill" class="bar-fill"></div></div>
+        </div>
+        <button id="btnCancelGyro" class="btn-mini" type="button">Close</button>
+      </div>
+    </section>
+
+    <!-- 6. LIVE SENSORS SECTION -->
+    <section class="card" aria-label="Live Sensors">
       <div class="card-head">
         <h2 class="card-title ndot"><span class="dot ok"></span>Live Sensors</h2>
         <span id="lastUpdated" class="badge">Ready</span>
@@ -1869,6 +1854,7 @@
           <button id="btnRefresh" class="btn-mini accent" type="button">Refresh Now</button>
           <span id="guardBadge" class="badge">Standby</span>
         </div>
+
         <div class="switches-grid">
           <label class="sw-tile">
             <div>
@@ -1884,7 +1870,7 @@
           <label class="sw-tile">
             <div>
               <div class="sw-name">Keep Alive</div>
-              <div class="sw-note">Auto-reconnect &amp; wake</div>
+              <div class="sw-note">Wake + 12s ping</div>
             </div>
             <span class="switch ok">
               <input id="swKeepAlive" type="checkbox" checked />
@@ -1895,7 +1881,7 @@
           <label class="sw-tile full">
             <div>
               <div class="sw-name">Demo Mode</div>
-              <div class="sw-note">Simulate compass, sensors, voltages &amp; range</div>
+              <div class="sw-note">Simulate live sensors, voltages &amp; compass offline</div>
             </div>
             <span class="switch">
               <input id="swDemo" type="checkbox" />
@@ -1905,29 +1891,6 @@
         </div>
       </div>
 
-      <!-- WORKING LIVE COMPASS SCREEN (NORTH / EAST / SOUTH / WEST) -->
-      <div class="compass-panel" aria-label="Live Compass Screen">
-        <div class="compass-head">
-          <div class="compass-title"><span class="dot danger"></span>Live Compass</div>
-          <button id="btnBoardCompass" class="btn-mini accent" type="button">Board Compass</button>
-        </div>
-
-        <div class="compass-body">
-          <div class="compass-dial-wrap">
-            <canvas id="compassCanvas" aria-label="4K Live Compass Dial"></canvas>
-          </div>
-          <div class="compass-info">
-            <div id="compassCardinal" class="compass-cardinal ndot">---</div>
-            <div class="compass-deg-row">
-              <span id="compassDeg" class="compass-deg ndot">---°</span>
-              <span id="compassInter" class="badge accent">--</span>
-            </div>
-            <div id="compassMeta" class="compass-sub">Tap Refresh Now or Live 2s Updates to sync heading</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- 7 TELEMETRY CARDS -->
       <div class="bento-grid">
         <div class="metric-card">
           <div class="metric-head"><span>Temperature</span><span>0–50°C</span></div>
@@ -1974,7 +1937,7 @@
             <div class="sig-stats">
               <div id="valRssi" class="metric-val ndot">--<span class="metric-unit">dBm</span></div>
               <span id="valSigPct" class="sig-sub">0%</span>
-              <span id="valRange" class="sig-sub">~-- m</span>
+              <span id="valRange"  class="sig-sub">~-- m</span>
             </div>
             <div id="sigBars" class="sig-bars" aria-label="Signal Strength">
               <span class="sig-bar b1"></span>
@@ -1989,7 +1952,7 @@
       </div>
     </section>
 
-    <!-- 5. CONTROLS & SWITCHES CARD -->
+    <!-- 7. CONTROLS & SWITCHES SECTION -->
     <section class="card" aria-label="Controls and Switches">
       <div class="card-head">
         <h2 class="card-title ndot"><span class="dot"></span>Controls &amp; Switches</h2>
@@ -2032,7 +1995,7 @@
         <label class="sw-tile">
           <div>
             <div class="sw-name">Phone Theft Alert</div>
-            <div class="sw-note">Auto mobile alarm</div>
+            <div class="sw-note">Auto mobile siren</div>
           </div>
           <span class="switch danger">
             <input id="swPhoneAuto" type="checkbox" checked />
@@ -2043,26 +2006,13 @@
         <label class="sw-tile full">
           <div>
             <div class="sw-name">Phone Vibration</div>
-            <div class="sw-note">Tactile haptics &amp; alarm buzz</div>
+            <div class="sw-note">Tactile haptics on taps &amp; alarms</div>
           </div>
           <span class="switch ok">
             <input id="swVibe" type="checkbox" checked />
             <span class="switch-track"></span>
           </span>
         </label>
-      </div>
-
-      <div class="slider-box">
-        <div class="slider-head">
-          <span>Animation Tempo</span>
-          <span id="badgeTempo" class="badge accent">5 · Normal</span>
-        </div>
-        <input id="rngTempo" class="studio-range" type="range" min="1" max="10" step="1" value="5" aria-label="Animation Tempo" />
-        <div class="slider-scale">
-          <span>1 · Chill</span>
-          <span>5 · Normal</span>
-          <span>10 · Turbo</span>
-        </div>
       </div>
 
       <div class="slider-box">
@@ -2082,7 +2032,7 @@
       </div>
     </section>
 
-    <!-- 6. MESSENGER & VOICE CARD -->
+    <!-- 8. MESSENGER & VOICE SECTION -->
     <section class="card" aria-label="Messenger and Voice">
       <div class="card-head">
         <h2 class="card-title ndot"><span class="dot"></span>Messenger &amp; Voice</h2>
@@ -2101,24 +2051,24 @@
         </button>
         <button class="btn-send" type="submit">Send</button>
       </form>
-      <p class="voice-caption">Always sent in CAPITAL LETTERS • Tap mic to dictate and send instantly.</p>
+      <p class="voice-caption">Always sent in CAPITAL LETTERS • Supports &lt;3 heart icon • Tap mic to dictate &amp; send.</p>
 
       <div class="sub-label">Text Style</div>
       <div class="segmented" role="group" aria-label="Text Style">
-        <button class="seg-btn active" data-txt-style="slide" type="button">Slide Scroll</button>
-        <button class="seg-btn" data-txt-style="direct" type="button">Flash Direct</button>
+        <button class="seg-btn active" data-txt-style="slide"  type="button">Slide Scroll</button>
+        <button class="seg-btn"        data-txt-style="direct" type="button">Flash Direct</button>
       </div>
 
       <div class="sub-label">Letter Slide Speed</div>
       <div class="slider-box">
         <div class="slider-head">
           <span>Slide Speed</span>
-          <span id="badgeSpeed" class="badge accent">5 · Normal</span>
+          <span id="badgeSpeed" class="badge accent">6 · Normal</span>
         </div>
-        <input id="rngSpeed" class="studio-range" type="range" min="1" max="10" step="1" value="5" aria-label="Letter Slide Speed" />
+        <input id="rngSpeed" class="studio-range" type="range" min="1" max="10" step="1" value="6" aria-label="Letter Slide Speed" />
         <div class="slider-scale">
           <span>1 · Slow</span>
-          <span>5 · Normal</span>
+          <span>6 · Normal</span>
           <span>10 · Turbo</span>
         </div>
       </div>
@@ -2151,50 +2101,50 @@
       </div>
     </section>
 
-    <!-- 7. SECURITY & 8-MODE HIGH-POWER MOBILE ALARM ENGINE -->
+    <!-- 9. SECURITY & MOBILE ALARM SECTION -->
     <section class="card" aria-label="Security and Mobile Alarm">
       <div class="card-head">
-        <h2 class="card-title ndot"><span class="dot danger"></span>Security &amp; Alarm</h2>
-        <span id="alarmModeBadge" class="badge accent">Air Raid</span>
+        <h2 class="card-title ndot"><span class="dot danger"></span>Security &amp; Mobile Alarm</h2>
+        <span id="alarmModeBadge" class="badge accent">Piezo Blast</span>
       </div>
 
       <div class="grid-2" style="margin-bottom:10px;">
-        <button id="btnArm" class="pill-btn danger" data-sec-cmd="/arm" type="button">Arm Guard</button>
-        <button class="pill-btn danger" data-sec-cmd="/siren" type="button">Board Siren</button>
-        <button class="pill-btn" data-sec-cmd="/clap" type="button">Clap Find</button>
+        <button id="btnArm"       class="pill-btn danger" type="button">Arm Guard</button>
+        <button id="btnBoardSiren" class="pill-btn danger" type="button">Board Siren</button>
+        <button id="btnClapFind"  class="pill-btn"        type="button">Clap Find</button>
         <button id="btnDisarmAll" class="pill-btn ok-btn" type="button">Disarm All</button>
       </div>
 
       <div class="sub-label">Board Siren Tone</div>
       <div class="segmented" role="group" aria-label="Board Siren Tone">
-        <button class="seg-btn active" data-tone="0" type="button">Classic</button>
-        <button class="seg-btn" data-tone="1" type="button">Pulse</button>
-        <button class="seg-btn" data-tone="2" type="button">Max Blast</button>
+        <button class="seg-btn"        data-tone="0" type="button">Classic</button>
+        <button class="seg-btn"        data-tone="1" type="button">Pulse</button>
+        <button class="seg-btn active" data-tone="2" type="button">Max Blast</button>
       </div>
 
-      <div class="sub-label">Mobile Alarm Engine</div>
-      <div class="alarm-grid" role="group" aria-label="8 Mobile Alarm Modes">
-        <button class="pill-btn active" data-alarm-mode="air-raid"    type="button">Air Raid</button>
-        <button class="pill-btn"        data-alarm-mode="piezo-blast" type="button">Piezo Blast</button>
-        <button class="pill-btn"        data-alarm-mode="police"      type="button">Police</button>
-        <button class="pill-btn"        data-alarm-mode="nuclear"     type="button">Nuclear</button>
-        <button class="pill-btn"        data-alarm-mode="klaxon"      type="button">Klaxon</button>
-        <button class="pill-btn"        data-alarm-mode="tactical"    type="button">Tactical</button>
-        <button class="pill-btn"        data-alarm-mode="sonar"       type="button">Sonar</button>
-        <button class="pill-btn"        data-alarm-mode="hyper-sweep" type="button">Hyper Sweep</button>
+      <div class="sub-label">Mobile Alarm Engine (8 Built-In Sirens)</div>
+      <div class="alarm-grid" role="group" aria-label="Mobile Alarm Modes">
+        <button class="pill-btn active" data-alarm-mode="piezo-blast"    type="button">Piezo Blast</button>
+        <button class="pill-btn"        data-alarm-mode="air-raid"       type="button">Air Raid</button>
+        <button class="pill-btn"        data-alarm-mode="police-hilo"    type="button">Police Hi-Lo</button>
+        <button class="pill-btn"        data-alarm-mode="tactical-pulse" type="button">Tactical Pulse</button>
+        <button class="pill-btn"        data-alarm-mode="laser-sweep"    type="button">Laser Sweep</button>
+        <button class="pill-btn"        data-alarm-mode="foghorn"        type="button">Foghorn</button>
+        <button class="pill-btn"        data-alarm-mode="sonar-ping"     type="button">Sonar Ping</button>
+        <button class="pill-btn"        data-alarm-mode="hyper-strobe"   type="button">Hyper Strobe</button>
       </div>
 
       <div class="slider-box" style="margin-bottom:10px;">
         <div class="slider-head">
-          <span>Mobile Alarm Volume</span>
+          <span>Mobile Siren Volume</span>
           <span id="badgeAlarmVol" class="badge accent">90%</span>
         </div>
-        <input id="rngAlarmVol" class="studio-range" type="range" min="10" max="100" value="90" aria-label="Mobile Alarm Volume" />
+        <input id="rngAlarmVol" class="studio-range" type="range" min="10" max="100" value="90" aria-label="Mobile Siren Volume" />
       </div>
 
       <div class="grid-2">
-        <button id="btnTestAlarm" class="pill-btn danger" type="button">Test Alarm</button>
-        <button id="btnSilence" class="pill-btn ok-btn" type="button">Stop Alarm</button>
+        <button id="btnTestAlarm" class="pill-btn danger" type="button">Test Phone Siren</button>
+        <button id="btnSilence"   class="pill-btn ok-btn" type="button">Stop Phone Siren</button>
       </div>
     </section>
 
@@ -2208,47 +2158,50 @@
       'use strict';
 
       /* ========================================================================
-         CONSTANTS, NORDIC UART UUIDS, 5 THEMES & 8 ALARM MODES
+         CONSTANTS, NORDIC UART UUIDS, THEMES & EXACT 64-ICON FIRMWARE BITMASKS
          ======================================================================== */
       const UART_SERVICE_UUID = '6e400001-b5a3-f393-e0a9-e50e24dcca9e';
       const UART_TX_NOTIFY    = '6e400002-b5a3-f393-e0a9-e50e24dcca9e';
       const UART_RX_WRITE     = '6e400003-b5a3-f393-e0a9-e50e24dcca9e';
-      const BLE_CHUNK_BYTES   = 20;
-      const BLE_CHUNK_DELAY   = 18;
+      const BLE_CHUNK_BYTES   = 18;
+      const BLE_INTER_MS      = 12;
 
       const THEMES = {
-        'white-yellow': { label: 'White & Yellow', bg: '#FFFFFF' },
-        'acid-lime':    { label: 'Acid Lime',      bg: '#8BFF1F' },
+        'white-yellow': { label: 'White & Yellow', bg: '#FAFAFA' },
+        'lime-black':   { label: 'Lime & Black',   bg: '#8CFF00' },
         'nothing-os':   { label: 'Nothing OS',     bg: '#000000' },
         'cyan-black':   { label: 'Cyan & Black',   bg: '#00E5FF' },
-        'ivory-coral':  { label: 'Ivory & Coral',  bg: '#FFF8EE' }
+        'ivory-coral':  { label: 'Ivory & Coral',  bg: '#FFF6EE' }
       };
 
+      const MODE_NAMES = [
+        'Auto Loop', 'Preset 1', 'Smooth Fade', 'Pulse Eyes',
+        'Mic Bars', 'Mic Fill', 'Waterfall', 'Clap Finder',
+        'Step Counter', 'Theft Guard', 'BT Beacon', 'Board Compass'
+      ];
+
       const ALARM_MODES = {
-        'air-raid':    'Air Raid',
-        'piezo-blast': 'Piezo Blast',
-        'police':      'Police',
-        'nuclear':     'Nuclear',
-        'klaxon':      'Klaxon',
-        'tactical':    'Tactical',
-        'sonar':       'Sonar',
-        'hyper-sweep': 'Hyper Sweep'
+        'piezo-blast':    'Piezo Blast',
+        'air-raid':       'Air Raid',
+        'police-hilo':    'Police Hi-Lo',
+        'tactical-pulse': 'Tactical Pulse',
+        'laser-sweep':    'Laser Sweep',
+        'foghorn':        'Foghorn',
+        'sonar-ping':     'Sonar Ping',
+        'hyper-strobe':   'Hyper Strobe'
       };
 
       const TEMPO_LABELS = {
-        1: 'Chill', 2: 'Calm', 3: 'Easy', 4: 'Steady', 5: 'Normal',
+        1: 'Slow', 2: 'Calm', 3: 'Easy', 4: 'Steady', 5: 'Normal',
         6: 'Lively', 7: 'Brisk', 8: 'Fast', 9: 'Rapid', 10: 'Turbo'
       };
 
       const SPEED_LABELS = {
-        1: 'Slow', 2: 'Calm', 3: 'Easy', 4: 'Steady', 5: 'Normal',
-        6: 'Smooth', 7: 'Brisk', 8: 'Fast', 9: 'Rapid', 10: 'Turbo'
+        1: 'Slow', 2: 'Calm', 3: 'Easy', 4: 'Steady', 5: 'Smooth',
+        6: 'Normal', 7: 'Brisk', 8: 'Fast', 9: 'Rapid', 10: 'Turbo'
       };
 
-      /* ========================================================================
-         EXACT 64-ENTRY 25-BIT FIRMWARE ARRAYS (PIXEL-IDENTICAL TO MICRO:BIT)
-         Bit decoding: ((mask >> ((4 - y) * 5 + (4 - x))) & 1) === 1
-         ======================================================================== */
+      /* EXACT 64-ELEMENT 25-BIT FIRMWARE ARRAYS — PIXEL-IDENTICAL TO MICRO:BIT */
       const F0 = [
         11533764,359903,412889,4539716,33080895,5214545,29332475,15557518,
         15400949,15400394,328238,33391150,17857602,18154485,885184,27071321,
@@ -2297,14 +2250,13 @@
       const state = {
         // Appearance
         theme: 'white-yellow',
-        fontMode: 'normal',       // 'normal' | 'nothing'
-        matrixMode: 'cyan',       // 'cyan' | 'nothing-bw'
-        dpr: Math.min(Math.max(window.devicePixelRatio || 1, 2), 4),
+        fontMode: 'normal',
+        matrixMode: 'cyan',
 
         // BLE UART
         device: null,
-        notifyChar: null,
-        writeChar: null,
+        txNotifyChar: null,
+        rxWriteChar: null,
         connected: false,
         connecting: false,
         reconnecting: false,
@@ -2314,53 +2266,59 @@
         rxBuffer: '',
         bleQueue: [],
         bleWriting: false,
-        lastTxAt: 0,
         lastPingTxAt: 0,
-        lastPacketAt: 0,
-        lastRssiAt: 0,
+        lastTxAt: 0,
 
-        // Mode / Demo / Halt
+        // Operational flags
         demo: false,
         halted: false,
+        calibrating: false,
+        gyroStartAt: 0,
+        gyroTimer: null,
 
-        // Telemetry & Live Compass
-        latestTemp: 26,
-        latestMic: 40,
-        latestSteps: 0,
-        demoSteps: 142,
-        demoHeading: 0,
-        compassHasData: false,
-        compassTargetDeg: 0,
-        compassRenderDeg: 0,
-        live2s: false,
-        liveTimer: null,
-        pingTimer: null,
-        demoTimer: null,
-
-        // Controls & Switches
-        ledPower: true,
-        brightness: 255,
-        volume: 255,
-        tempo: 5,
-        slideSpeed: 5,
-        textStyle: 'slide',
-        haptics: true,
-        phoneAuto: true,
-        armed: false,
-        alarmMode: 'air-raid',
-        alarmVol: 0.9,
-
-        // Animation & Hero state
-        activeMode: 'Auto Loop',
+        // Mode & Animation
+        activeModeId: 0,
+        activeModeName: 'Auto Loop',
         lockedAnim: -1,
         autoAnimIdx: 0,
         lastAutoCycleAt: 0,
         animateGrid: true,
+        gridExpanded: false,
         morphPhase: 0,
         lastFrameNow: performance.now(),
         lastTilePaintAt: 0,
 
-        // Text / Quick Message state
+        // Telemetry & Compass
+        latestTemp: 26,
+        latestMic: 32,
+        latestSteps: 0,
+        demoSteps: 120,
+        demoHeading: 0,
+        compassCalibrated: false,
+        compassHeading: -1,
+        compassTargetDeg: 0,
+        compassRenderDeg: 0,
+        live2s: false,
+        demoTimer: null,
+        pingTimer: null,
+
+        // Switches & Sliders
+        ledPower: true,
+        autoFlip: true,
+        boardSound: false,
+        phoneAuto: true,
+        haptics: true,
+        brightness: 255,
+        volume: 255,
+        tempo: 5,
+        slideSpeed: 6,
+        textStyle: 'slide',
+        boardTone: 2,
+        alarmMode: 'piezo-blast',
+        alarmVol: 0.9,
+        armed: false,
+
+        // Messenger & Looping Quick Messages
         activeQuickId: 0,
         activeQuickText: '',
         textLoop: false,
@@ -2376,19 +2334,21 @@
         keepAliveCtx: null,
         keepAliveOsc: null,
 
-        // Slider coalescing
+        // Slider coalescing timers
         sliderTimers: {},
         sliderPending: {},
 
-        // Cached canvas palette
+        // Cached HiDPI palettes
         ledOnRgb: [0, 0, 0],
         ledOffStyle: 'rgba(0,0,0,0.13)',
+        matrixBgHex: '#00E5FF',
+        matrixAccentHex: '#000000',
         compassPalette: {
-          ring: 'rgba(13,13,13,0.18)',
-          tick: 'rgba(13,13,13,0.35)',
-          major: '#0D0D0D',
-          label: '#0D0D0D',
-          tail: '#3F3F46',
+          ring: 'rgba(17,17,17,0.18)',
+          tick: 'rgba(17,17,17,0.34)',
+          major: '#111111',
+          label: '#111111',
+          tail: '#4B5563',
           north: '#D71921'
         }
       };
@@ -2424,22 +2384,31 @@
         btnHeroTemp: $('btnHeroTemp'),
         btnHeroStop: $('btnHeroStop'),
         btnGridExpand: $('btnGridExpand'),
-        chkAnimateGrid: $('chkAnimateGrid'),
-        animGridWrap: $('animGridWrap'),
+        btnGridPlay: $('btnGridPlay'),
         animGrid: $('animGrid'),
+        rngTempo: $('rngTempo'),
+        badgeTempo: $('badgeTempo'),
         modeBadge: $('modeBadge'),
+        compassStatusBadge: $('compassStatusBadge'),
+        compassCanvas: $('compassCanvas'),
+        compassCardinal: $('compassCardinal'),
+        compassDeg: $('compassDeg'),
+        compassInter: $('compassInter'),
+        compassMeta: $('compassMeta'),
+        btnCalibrate: $('btnCalibrate'),
+        btnBoardCompass: $('btnBoardCompass'),
+        gyroOverlay: $('gyroOverlay'),
+        gyroCanvas: $('gyroCanvas'),
+        gyroStepText: $('gyroStepText'),
+        gyroCountdown: $('gyroCountdown'),
+        gyroProgressFill: $('gyroProgressFill'),
+        btnCancelGyro: $('btnCancelGyro'),
         lastUpdated: $('lastUpdated'),
         btnRefresh: $('btnRefresh'),
         guardBadge: $('guardBadge'),
         swLive2s: $('swLive2s'),
         swKeepAlive: $('swKeepAlive'),
         swDemo: $('swDemo'),
-        btnBoardCompass: $('btnBoardCompass'),
-        compassCanvas: $('compassCanvas'),
-        compassCardinal: $('compassCardinal'),
-        compassDeg: $('compassDeg'),
-        compassInter: $('compassInter'),
-        compassMeta: $('compassMeta'),
         valTemp: $('valTemp'),
         barTemp: $('barTemp'),
         valLight: $('valLight'),
@@ -2468,8 +2437,6 @@
         swSound: $('swSound'),
         swPhoneAuto: $('swPhoneAuto'),
         swVibe: $('swVibe'),
-        rngTempo: $('rngTempo'),
-        badgeTempo: $('badgeTempo'),
         rngBrt: $('rngBrt'),
         badgeBrt: $('badgeBrt'),
         rngVol: $('rngVol'),
@@ -2481,6 +2448,8 @@
         rngSpeed: $('rngSpeed'),
         badgeSpeed: $('badgeSpeed'),
         btnArm: $('btnArm'),
+        btnBoardSiren: $('btnBoardSiren'),
+        btnClapFind: $('btnClapFind'),
         btnDisarmAll: $('btnDisarmAll'),
         alarmModeBadge: $('alarmModeBadge'),
         rngAlarmVol: $('rngAlarmVol'),
@@ -2492,37 +2461,34 @@
 
       const heroCtx = el.heroCanvas.getContext('2d');
       const compassCtx = el.compassCanvas.getContext('2d');
+      const gyroCtx = el.gyroCanvas.getContext('2d');
       const tileContexts = [];
-      const visibleTiles = new Set();
 
       /* ========================================================================
-         SUPERSAMPLED 2K / 4K HiDPI CANVAS SETUP
+         SUPERSAMPLED 4K HiDPI CANVAS HELPER
          ======================================================================== */
-      function setupHiDpiCanvas(canvas, ctx, cssSize, maxDpr) {
-        const dpr = Math.min(Math.max(window.devicePixelRatio || 1, 2), maxDpr || 4);
-        canvas.width = Math.round(cssSize * dpr);
-        canvas.height = Math.round(cssSize * dpr);
+      function setupHiDpi(canvas, ctx, cssW, cssH, maxDpr) {
+        const dpr = Math.min(window.devicePixelRatio || 2, maxDpr || 4);
+        canvas.width = Math.round(cssW * dpr);
+        canvas.height = Math.round(cssH * dpr);
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        return dpr;
       }
 
-      function initHiDpiCanvases() {
-        setupHiDpiCanvas(el.heroCanvas, heroCtx, 144, 4);
-        setupHiDpiCanvas(el.compassCanvas, compassCtx, 132, 4);
+      function initCanvases() {
+        setupHiDpi(el.heroCanvas, heroCtx, 280, 224, 4);
+        setupHiDpi(el.compassCanvas, compassCtx, 136, 136, 4);
+        setupHiDpi(el.gyroCanvas, gyroCtx, 118, 118, 4);
       }
 
-      /* ========================================================================
-         SYNCHRONOUS HAPTICS & TOASTS
-         ======================================================================== */
+      function sleep(ms) {
+        return new Promise((r) => setTimeout(r, ms));
+      }
+
       function vibrateNow(pattern) {
         if (!state.haptics) return;
         if (typeof navigator !== 'undefined' && typeof navigator.vibrate === 'function') {
           try { navigator.vibrate(pattern); } catch (e) {}
         }
-      }
-
-      function sleep(ms) {
-        return new Promise((r) => setTimeout(r, ms));
       }
 
       function showToast(msg) {
@@ -2532,37 +2498,38 @@
         el.toastHost.appendChild(node);
         setTimeout(() => {
           node.style.opacity = '0';
-          node.style.transition = 'opacity 0.16s ease';
-          setTimeout(() => node.remove(), 180);
-        }, 1750);
+          node.style.transition = 'opacity 0.15s ease';
+          setTimeout(() => node.remove(), 170);
+        }, 1650);
       }
 
       /* ========================================================================
-         APPEARANCE ENGINE: 5 THEMES + NORMAL/NOTHING FONT + CYAN/B&W MATRIX
+         APPEARANCE ENGINE: 5 THEMES + NORMAL/NOTHING FONT + CYAN/NOTHING MATRIX
          ======================================================================== */
       function parseHexRgb(hex) {
-        const clean = hex.replace('#', '').trim();
-        if (clean.length === 6) {
+        const c = String(hex || '').replace('#', '').trim();
+        if (c.length === 6) {
           return [
-            parseInt(clean.slice(0, 2), 16),
-            parseInt(clean.slice(2, 4), 16),
-            parseInt(clean.slice(4, 6), 16)
+            parseInt(c.slice(0, 2), 16),
+            parseInt(c.slice(2, 4), 16),
+            parseInt(c.slice(4, 6), 16)
           ];
         }
         return [0, 0, 0];
       }
 
-      function refreshCanvasPalettes() {
+      function refreshPalettes() {
         const cs = getComputedStyle(document.documentElement);
-        const ledHex = cs.getPropertyValue('--matrix-led-on').trim() || '#000000';
-        state.ledOnRgb = parseHexRgb(ledHex);
+        state.matrixBgHex = cs.getPropertyValue('--matrix-bg').trim() || '#00E5FF';
+        state.ledOnRgb = parseHexRgb(cs.getPropertyValue('--matrix-led-on').trim() || '#000000');
         state.ledOffStyle = cs.getPropertyValue('--matrix-led-off').trim() || 'rgba(0,0,0,0.13)';
+        state.matrixAccentHex = cs.getPropertyValue('--matrix-accent').trim() || '#000000';
         state.compassPalette = {
-          ring:  cs.getPropertyValue('--compass-ring').trim() || 'rgba(13,13,13,0.18)',
-          tick:  cs.getPropertyValue('--compass-tick').trim() || 'rgba(13,13,13,0.35)',
-          major: cs.getPropertyValue('--compass-tick-major').trim() || '#0D0D0D',
-          label: cs.getPropertyValue('--compass-label').trim() || '#0D0D0D',
-          tail:  cs.getPropertyValue('--compass-tail').trim() || '#3F3F46',
+          ring:  cs.getPropertyValue('--compass-ring').trim() || 'rgba(17,17,17,0.18)',
+          tick:  cs.getPropertyValue('--compass-tick').trim() || 'rgba(17,17,17,0.34)',
+          major: cs.getPropertyValue('--compass-major').trim() || '#111111',
+          label: cs.getPropertyValue('--compass-label').trim() || '#111111',
+          tail:  cs.getPropertyValue('--compass-tail').trim() || '#4B5563',
           north: cs.getPropertyValue('--compass-north').trim() || '#D71921'
         };
       }
@@ -2575,8 +2542,9 @@
           b.classList.toggle('active', b.dataset.setFont === f);
         });
         drawCompassDial();
+        drawHeroBoard(performance.now());
         if (persist) {
-          try { localStorage.setItem('mb_keychain_font_v5', f); } catch (e) {}
+          try { localStorage.setItem('mb_kc_font_v6', f); } catch (e) {}
         }
       }
 
@@ -2587,11 +2555,11 @@
         document.querySelectorAll('[data-set-matrix]').forEach((b) => {
           b.classList.toggle('active', b.dataset.setMatrix === m);
         });
-        refreshCanvasPalettes();
-        drawHeroMatrix(performance.now());
-        paintTiles(true);
+        refreshPalettes();
+        drawHeroBoard(performance.now());
+        paintVisibleTiles(true);
         if (persist) {
-          try { localStorage.setItem('mb_keychain_matrix_v5', m); } catch (e) {}
+          try { localStorage.setItem('mb_kc_matrix_v6', m); } catch (e) {}
         }
       }
 
@@ -2604,9 +2572,6 @@
         document.querySelectorAll('[data-set-theme]').forEach((b) => {
           b.classList.toggle('active', b.dataset.setTheme === t);
         });
-
-        // When user switches to Nothing OS, default to Nothing letters + Nothing B&W matrix
-        // When switching to any other theme, default matrix back to vivid Cyan + Full Black
         if (isUserClick) {
           if (t === 'nothing-os') {
             applyFont('nothing', true);
@@ -2614,59 +2579,65 @@
           } else {
             applyMatrixStyle('cyan', true);
           }
-          try { localStorage.setItem('mb_keychain_theme_v5', t); } catch (e) {}
+          try { localStorage.setItem('mb_kc_theme_v6', t); } catch (e) {}
         }
-
-        refreshCanvasPalettes();
-        drawHeroMatrix(performance.now());
-        paintTiles(true);
+        refreshPalettes();
+        drawHeroBoard(performance.now());
+        paintVisibleTiles(true);
         drawCompassDial();
       }
 
       /* ========================================================================
-         PIXEL-IDENTICAL 5x5 BITMASK ENGINE (4K HiDPI + CYAN/FULL BLACK)
+         PIXEL-IDENTICAL 5x5 BITMASK DECODER & 4K MICRO:BIT BOARD RENDERER
          ======================================================================== */
       function bitAt(mask, x, y) {
         return ((mask >> ((4 - y) * 5 + (4 - x))) & 1) === 1;
       }
 
-      function glyphRowsToFwMask(rows) {
-        let mask = 0;
+      function glyphRowsToMask(rows) {
+        let m = 0;
         for (let y = 0; y < 5; y++) {
           const r = rows[y] || 0;
           for (let x = 0; x < 5; x++) {
-            if (r & (1 << (4 - x))) {
-              mask |= (1 << ((4 - y) * 5 + (4 - x)));
-            }
+            if (r & (1 << (4 - x))) m |= (1 << ((4 - y) * 5 + (4 - x)));
           }
         }
-        return mask;
+        return m;
       }
 
-      function drawMorphMatrix(ctx, size, maskA, maskB, blend, brightnessScale, isHero) {
-        ctx.clearRect(0, 0, size, size);
-        const pad = isHero ? 9 : 4;
-        const cell = (size - pad * 2) / 5;
-        const rad = isHero ? cell * 0.35 : cell * 0.34;
+      function roundRectPath(ctx, x, y, w, h, r) {
+        const rr = Math.min(r, w / 2, h / 2);
+        ctx.beginPath();
+        ctx.moveTo(x + rr, y);
+        ctx.arcTo(x + w, y, x + w, y + h, rr);
+        ctx.arcTo(x + w, y + h, x, y + h, rr);
+        ctx.arcTo(x, y + h, x, y, rr);
+        ctx.arcTo(x, y, x + w, y, rr);
+        ctx.closePath();
+      }
+
+      function drawDotsInRect(ctx, ox, oy, size, maskA, maskB, blend, bScale, isHero) {
+        const cell = size / 5;
+        const rad = cell * 0.34;
         const [r, g, b] = state.ledOnRgb;
-        const bScale = Math.max(0, Math.min(1, brightnessScale));
         const isDarkLed = (r + g + b) < 120;
+        const scale = Math.max(0, Math.min(1, bScale));
 
         for (let y = 0; y < 5; y++) {
           for (let x = 0; x < 5; x++) {
             const onA = bitAt(maskA, x, y);
             const onB = bitAt(maskB, x, y);
-            const intensity = ((onA ? (1 - blend) : 0) + (onB ? blend : 0)) * bScale;
-            const cx = pad + x * cell + cell * 0.5;
-            const cy = pad + y * cell + cell * 0.5;
+            const inten = ((onA ? (1 - blend) : 0) + (onB ? blend : 0)) * scale;
+            const cx = ox + x * cell + cell * 0.5;
+            const cy = oy + y * cell + cell * 0.5;
 
             ctx.beginPath();
             ctx.arc(cx, cy, rad, 0, Math.PI * 2);
-            if (intensity > 0.04) {
-              ctx.fillStyle = `rgba(${r},${g},${b},${intensity.toFixed(3)})`;
-              if (isHero && !isDarkLed && intensity > 0.35) {
-                ctx.shadowColor = `rgba(${r},${g},${b},${(intensity * 0.65).toFixed(2)})`;
-                ctx.shadowBlur = 8;
+            if (inten > 0.04) {
+              ctx.fillStyle = `rgba(${r},${g},${b},${inten.toFixed(3)})`;
+              if (isHero && !isDarkLed && inten > 0.35) {
+                ctx.shadowColor = `rgba(${r},${g},${b},${(inten * 0.65).toFixed(2)})`;
+                ctx.shadowBlur = 7;
               }
               ctx.fill();
               if (isHero && !isDarkLed) ctx.shadowBlur = 0;
@@ -2690,7 +2661,7 @@
       }
 
       function slideStepMs() {
-        return Math.max(40, Math.round(252 - state.slideSpeed * 21));
+        return Math.max(38, Math.round(252 - state.slideSpeed * 21));
       }
 
       function headingToCardinal(deg) {
@@ -2701,14 +2672,14 @@
         return 'WEST';
       }
 
-      function headingToIntercardinal(deg) {
+      function headingToInter(deg) {
         const d = ((Math.round(deg) % 360) + 360) % 360;
-        const dirs = ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'];
-        return dirs[Math.round(d / 45) % 8];
+        return ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'][Math.round(d / 45) % 8];
       }
 
-      function computeModeMask(mode, now) {
-        if (mode === 'Mic Bars' || mode === 'Mic Fill') {
+      function getModePreviewMask(modeId, now) {
+        if (modeId === 4 || modeId === 5) {
+          // Mic Bars / Mic Fill
           const lvl = state.demo
             ? (45 + Math.round(Math.sin(now * 0.008) * 35 + Math.cos(now * 0.017) * 25 + 60))
             : state.latestMic;
@@ -2720,41 +2691,137 @@
           }
           return m;
         }
-        if (mode === 'Waterfall') {
+        if (modeId === 6) {
+          // Waterfall
           const shift = Math.floor(now / Math.max(70, tempoCycleMs() * 0.25)) % 5;
           let m = 0;
-          const offsets = [0, 2, 4, 1, 3];
+          const off = [0, 2, 4, 1, 3];
           for (let x = 0; x < 5; x++) {
-            const y = (offsets[x] + shift) % 5;
+            const y = (off[x] + shift) % 5;
             m |= (1 << ((4 - y) * 5 + (4 - x)));
             m |= (1 << ((4 - ((y + 4) % 5)) * 5 + (4 - x)));
           }
           return m;
         }
-        if (mode === 'Clap Finder') {
-          return (Math.floor(now / 300) % 2 === 0) ? 328238 : 10503616;
-        }
-        if (mode === 'Theft Guard') {
-          return (Math.floor(now / 260) % 2 === 0) ? 4674698 : 22483281;
-        }
-        if (mode === 'Compass') {
-          const letter = state.compassHasData ? headingToCardinal(state.compassTargetDeg).charAt(0) : 'N';
-          return glyphRowsToFwMask(FONT_5X5[letter] || FONT_5X5['N']);
-        }
-        if (mode === 'BT Beacon') {
-          return 6992550;
-        }
-        if (mode === 'Step Counter') {
+        if (modeId === 7) return (Math.floor(now / 300) % 2 === 0) ? 328238 : 10503616;
+        if (modeId === 8) {
           const d = String(state.latestSteps % 10);
-          return glyphRowsToFwMask(FONT_5X5[d] || FONT_5X5['0']);
+          return glyphRowsToMask(FONT_5X5[d] || FONT_5X5['0']);
+        }
+        if (modeId === 9) return (Math.floor(now / 260) % 2 === 0) ? 4674698 : 22483281;
+        if (modeId === 10) return 6992550;
+        if (modeId === 11) {
+          const ch = state.compassHeading >= 0 ? headingToCardinal(state.compassHeading).charAt(0) : 'N';
+          return glyphRowsToMask(FONT_5X5[ch] || FONT_5X5['N']);
         }
         return -1;
       }
 
-      function drawHeroMatrix(now) {
+      /* Draws the complete 4K HiDPI micro:bit V2 face: bezel, touch logo, A/B buttons, pins & 5x5 matrix */
+      function drawHeroBoard(now) {
+        const W = 280, H = 224;
+        const isNothingMatrix = state.matrixMode === 'nothing-bw';
+        const bg = isNothingMatrix ? '#000000' : '#00E5FF';
+        const borderCol = isNothingMatrix ? '#333333' : '#000000';
+        const ink = isNothingMatrix ? '#FFFFFF' : '#000000';
+        const logoCol = isNothingMatrix ? '#D71921' : '#000000';
+        const btnBg = isNothingMatrix ? 'rgba(255,255,255,0.09)' : 'rgba(0,0,0,0.09)';
+
+        heroCtx.clearRect(0, 0, W, H);
+
+        // Board body
+        roundRectPath(heroCtx, 2, 2, W - 4, H - 4, 20);
+        heroCtx.fillStyle = bg;
+        heroCtx.fill();
+        heroCtx.lineWidth = 2.5;
+        heroCtx.strokeStyle = borderCol;
+        heroCtx.stroke();
+
+        // Top touch logo pill
+        roundRectPath(heroCtx, W / 2 - 22, 14, 44, 13, 6.5);
+        heroCtx.fillStyle = logoCol;
+        heroCtx.fill();
+        heroCtx.fillStyle = isNothingMatrix ? '#000000' : '#00E5FF';
+        heroCtx.beginPath();
+        heroCtx.arc(W / 2 - 8, 20.5, 2.3, 0, Math.PI * 2);
+        heroCtx.arc(W / 2 + 8, 20.5, 2.3, 0, Math.PI * 2);
+        heroCtx.fill();
+
+        // Tactile A & B buttons
+        const btnFont = state.fontMode === 'nothing'
+          ? '900 11px ui-monospace, Menlo, Consolas, monospace'
+          : '900 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+        heroCtx.font = btnFont;
+        heroCtx.textAlign = 'center';
+        heroCtx.textBaseline = 'middle';
+
+        const drawHwBtn = (cx, cy, label) => {
+          roundRectPath(heroCtx, cx - 17, cy - 17, 34, 34, 9);
+          heroCtx.fillStyle = btnBg;
+          heroCtx.fill();
+          heroCtx.lineWidth = 1.6;
+          heroCtx.strokeStyle = ink;
+          heroCtx.stroke();
+
+          heroCtx.beginPath();
+          heroCtx.arc(cx, cy, 9.5, 0, Math.PI * 2);
+          heroCtx.fillStyle = ink;
+          heroCtx.fill();
+
+          heroCtx.fillStyle = bg;
+          heroCtx.fillText(label, cx, cy + 0.5);
+        };
+
+        drawHwBtn(32, 112, 'A');
+        drawHwBtn(W - 32, 112, 'B');
+
+        // Bottom edge connector pins (0, 1, 2, 3V, GND + notch grooves)
+        const pinLabels = ['0', '1', '2', '3V', 'GND'];
+        const pinXs = [44, 92, 140, 188, 236];
+        for (let i = 0; i < 5; i++) {
+          const px = pinXs[i];
+          roundRectPath(heroCtx, px - 14, H - 24, 28, 22, 6);
+          heroCtx.fillStyle = isNothingMatrix ? 'rgba(255,255,255,0.12)' : 'rgba(0,0,0,0.12)';
+          heroCtx.fill();
+          heroCtx.lineWidth = 1.3;
+          heroCtx.strokeStyle = ink;
+          heroCtx.stroke();
+
+          heroCtx.beginPath();
+          heroCtx.arc(px, H - 10, 4.5, 0, Math.PI * 2);
+          heroCtx.fillStyle = bg;
+          heroCtx.fill();
+          heroCtx.stroke();
+
+          heroCtx.font = '900 7.5px ui-monospace, Menlo, monospace';
+          heroCtx.fillStyle = ink;
+          heroCtx.fillText(pinLabels[i], px, H - 29);
+        }
+
+        // 5x5 LED matrix area
+        const mSize = 136;
+        const mx = (W - mSize) / 2;
+        const my = 42;
         const bScale = (!state.ledPower || state.halted) ? 0 : (state.brightness / 255);
+
         if (bScale <= 0.01) {
-          drawMorphMatrix(heroCtx, 144, 0, 0, 0, 0, true);
+          drawDotsInRect(heroCtx, mx, my, mSize, 0, 0, 0, 0, true);
+          return;
+        }
+
+        if (state.calibrating) {
+          // Animated single spinning dot around outer ring during manual calibration
+          const ring = [
+            [0,0],[1,0],[2,0],[3,0],[4,0],[4,1],[4,2],[4,3],[4,4],
+            [3,4],[2,4],[1,4],[0,4],[0,3],[0,2],[0,1]
+          ];
+          const step = Math.floor(now / 70) % ring.length;
+          let cm = 1 << ((4 - 2) * 5 + (4 - 2)); // center dot
+          for (let k = 0; k < 3; k++) {
+            const [rx, ry] = ring[(step - k + ring.length) % ring.length];
+            cm |= (1 << ((4 - ry) * 5 + (4 - rx)));
+          }
+          drawDotsInRect(heroCtx, mx, my, mSize, cm, cm, 0, bScale, true);
           return;
         }
 
@@ -2763,50 +2830,45 @@
           for (let x = 0; x < 5; x++) {
             const colBits = state.scrollCols[state.scrollPos + x] || 0;
             for (let y = 0; y < 5; y++) {
-              if (colBits & (1 << y)) {
-                mask |= (1 << ((4 - y) * 5 + (4 - x)));
-              }
+              if (colBits & (1 << y)) mask |= (1 << ((4 - y) * 5 + (4 - x)));
             }
           }
-          drawMorphMatrix(heroCtx, 144, mask, mask, 0, bScale, true);
+          drawDotsInRect(heroCtx, mx, my, mSize, mask, mask, 0, bScale, true);
           return;
         }
 
         if (state.flashMasks) {
-          const m = state.flashMasks[state.flashIdx] || 0;
-          drawMorphMatrix(heroCtx, 144, m, m, 0, bScale, true);
+          const fm = state.flashMasks[state.flashIdx] || 0;
+          drawDotsInRect(heroCtx, mx, my, mSize, fm, fm, 0, bScale, true);
           return;
         }
 
-        const modeMask = computeModeMask(state.activeMode, now);
+        const modeMask = getModePreviewMask(state.activeModeId, now);
         if (modeMask >= 0 && state.lockedAnim < 0) {
           let fadeMul = 1;
-          if (state.activeMode === 'BT Beacon') {
-            fadeMul = 0.25 + 0.75 * (0.5 + 0.5 * Math.sin(now * 0.0045));
+          if (state.activeModeId === 10) {
+            fadeMul = 0.24 + 0.76 * (0.5 + 0.5 * Math.sin(now * 0.0045));
           }
-          drawMorphMatrix(heroCtx, 144, modeMask, modeMask, 0, bScale * fadeMul, true);
+          drawDotsInRect(heroCtx, mx, my, mSize, modeMask, modeMask, 0, bScale * fadeMul, true);
           return;
         }
 
         const idx = state.lockedAnim >= 0 ? state.lockedAnim : state.autoAnimIdx;
         const w = morphWeight(state.morphPhase);
         let fadeMul = 1;
-        if (state.activeMode === 'Smooth Fade' && state.lockedAnim < 0) {
-          fadeMul = 0.15 + 0.85 * (0.5 + 0.5 * Math.sin(state.morphPhase * Math.PI * 2));
-        } else if (state.activeMode === 'Pulse Eyes' && state.lockedAnim < 0) {
-          fadeMul = (Math.floor(state.morphPhase * 4) % 2 === 0) ? 1 : 0.38;
+        if (state.activeModeId === 2 && state.lockedAnim < 0) {
+          fadeMul = 0.14 + 0.86 * (0.5 + 0.5 * Math.sin(state.morphPhase * Math.PI * 2));
+        } else if (state.activeModeId === 3 && state.lockedAnim < 0) {
+          fadeMul = (Math.floor(state.morphPhase * 4) % 2 === 0) ? 1 : 0.36;
         }
-        drawMorphMatrix(heroCtx, 144, F0[idx], F1[idx], w, bScale * fadeMul, true);
+        drawDotsInRect(heroCtx, mx, my, mSize, F0[idx], F1[idx], w, bScale * fadeMul, true);
       }
 
       /* ========================================================================
-         4K HiDPI 120FPS WORKING LIVE COMPASS DIAL
+         4K LIVE COMPASS DIAL + GYRO CALIBRATION 360° RING
          ======================================================================== */
       function drawCompassDial() {
-        const size = 132;
-        const cx = size / 2;
-        const cy = size / 2;
-        const R = 59;
+        const size = 136, cx = size / 2, cy = size / 2, R = 60;
         const p = state.compassPalette;
 
         compassCtx.clearRect(0, 0, size, size);
@@ -2815,10 +2877,10 @@
         compassCtx.beginPath();
         compassCtx.arc(cx, cy, R, 0, Math.PI * 2);
         compassCtx.strokeStyle = p.ring;
-        compassCtx.lineWidth = 1.25;
+        compassCtx.lineWidth = 1.3;
         compassCtx.stroke();
 
-        // 72 precision degree ticks (every 5°)
+        // 72 precision ticks (every 5°)
         for (let i = 0; i < 72; i++) {
           const deg = i * 5;
           const rad = ((deg - 90) * Math.PI) / 180;
@@ -2833,39 +2895,38 @@
           compassCtx.stroke();
         }
 
-        // Crisp N / E / S / W cardinal labels
+        // Cardinal labels N / E / S / W
         compassCtx.font = state.fontMode === 'nothing'
           ? '900 10.5px ui-monospace, Menlo, Consolas, monospace'
           : '900 10.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
         compassCtx.textAlign = 'center';
         compassCtx.textBaseline = 'middle';
 
-        const cardinals = [
-          { txt: 'N', x: cx, y: cy - (R - 18), color: p.north },
-          { txt: 'E', x: cx + (R - 18), y: cy, color: p.label },
-          { txt: 'S', x: cx, y: cy + (R - 18), color: p.label },
-          { txt: 'W', x: cx - (R - 18), y: cy, color: p.label }
+        const cards = [
+          { t: 'N', x: cx, y: cy - (R - 18), c: p.north },
+          { t: 'E', x: cx + (R - 18), y: cy, c: p.label },
+          { t: 'S', x: cx, y: cy + (R - 18), c: p.label },
+          { t: 'W', x: cx - (R - 18), y: cy, c: p.label }
         ];
-        for (const c of cardinals) {
-          compassCtx.fillStyle = c.color;
-          compassCtx.fillText(c.txt, c.x, c.y);
+        for (const c of cards) {
+          compassCtx.fillStyle = c.c;
+          compassCtx.fillText(c.t, c.x, c.y);
         }
 
-        // Rotating high-contrast needle (shortest-angle spring interpolated)
+        // Needle
         compassCtx.save();
         compassCtx.translate(cx, cy);
+        compassCtx.globalAlpha = state.compassHeading >= 0 ? 1 : 0.32;
         compassCtx.rotate((state.compassRenderDeg * Math.PI) / 180);
 
-        // North pointer triangle (Red)
         compassCtx.beginPath();
-        compassCtx.moveTo(0, -34);
+        compassCtx.moveTo(0, -35);
         compassCtx.lineTo(6, 0);
         compassCtx.lineTo(-6, 0);
         compassCtx.closePath();
         compassCtx.fillStyle = p.north;
         compassCtx.fill();
 
-        // South tail triangle
         compassCtx.beginPath();
         compassCtx.moveTo(0, 26);
         compassCtx.lineTo(5, 0);
@@ -2874,7 +2935,6 @@
         compassCtx.fillStyle = p.tail;
         compassCtx.fill();
 
-        // Center precision hub
         compassCtx.beginPath();
         compassCtx.arc(0, 0, 5.2, 0, Math.PI * 2);
         compassCtx.fillStyle = p.major;
@@ -2887,52 +2947,144 @@
         compassCtx.restore();
       }
 
-      function updateCompass(val) {
-        if (val === null || val === undefined || val === '') return;
-        const n = Number(val);
-        if (Number.isNaN(n)) return;
-        const deg = ((Math.round(n) % 360) + 360) % 360;
-        state.compassHasData = true;
-        state.compassTargetDeg = deg;
+      function drawGyroRing(now, progress) {
+        const size = 118, cx = 59, cy = 59;
+        const p = state.compassPalette;
+        gyroCtx.clearRect(0, 0, size, size);
 
-        const cardinal = headingToCardinal(deg);
-        const inter = headingToIntercardinal(deg);
-        el.compassCardinal.textContent = cardinal;
-        el.compassDeg.textContent = String(deg).padStart(3, '0') + '°';
-        el.compassInter.textContent = inter;
-        el.compassMeta.textContent = state.demo
-          ? `Simulated heading • ${cardinal} (${inter})`
-          : `Live micro:bit magnetometer • ${cardinal}`;
+        // Outer static track
+        gyroCtx.beginPath();
+        gyroCtx.arc(cx, cy, 48, 0, Math.PI * 2);
+        gyroCtx.strokeStyle = p.ring;
+        gyroCtx.lineWidth = 5;
+        gyroCtx.stroke();
+
+        // Active 360-degree sweep progress arc
+        const startA = -Math.PI / 2;
+        const endA = startA + Math.max(0.04, progress) * Math.PI * 2;
+        gyroCtx.beginPath();
+        gyroCtx.arc(cx, cy, 48, startA, endA);
+        gyroCtx.strokeStyle = p.north;
+        gyroCtx.lineWidth = 5.5;
+        gyroCtx.lineCap = 'round';
+        gyroCtx.stroke();
+
+        // Inner spinning gimbal ellipse
+        const spin = (now * 0.0038) % (Math.PI * 2);
+        gyroCtx.save();
+        gyroCtx.translate(cx, cy);
+        gyroCtx.rotate(spin);
+        gyroCtx.beginPath();
+        gyroCtx.ellipse(0, 0, 31, 14, 0, 0, Math.PI * 2);
+        gyroCtx.strokeStyle = p.major;
+        gyroCtx.lineWidth = 1.8;
+        gyroCtx.stroke();
+
+        gyroCtx.rotate(Math.PI / 2);
+        gyroCtx.beginPath();
+        gyroCtx.ellipse(0, 0, 31, 14, 0, 0, Math.PI * 2);
+        gyroCtx.strokeStyle = p.tick;
+        gyroCtx.lineWidth = 1.4;
+        gyroCtx.stroke();
+
+        // Orbiting dot
+        gyroCtx.beginPath();
+        gyroCtx.arc(31, 0, 4.2, 0, Math.PI * 2);
+        gyroCtx.fillStyle = p.north;
+        gyroCtx.fill();
+        gyroCtx.restore();
+
+        // Center degree percentage
+        gyroCtx.font = '900 13px ui-monospace, Menlo, Consolas, monospace';
+        gyroCtx.fillStyle = p.major;
+        gyroCtx.textAlign = 'center';
+        gyroCtx.textBaseline = 'middle';
+        gyroCtx.fillText(Math.round(progress * 100) + '%', cx, cy);
       }
 
-      /* ========================================================================
-         64-ICON GRID BUILDER & VISIBILITY-GATED PAINTER
-         ======================================================================== */
-      function paintTiles(forceAll) {
-        const w = (state.animateGrid && !state.halted) ? morphWeight(state.morphPhase) : 0;
-        for (let i = 0; i < 64; i++) {
-          if (!forceAll && !visibleTiles.has(i)) continue;
-          drawMorphMatrix(tileContexts[i], 60, F0[i], F1[i], w, 1, false);
+      function updateCompassReading(rawHeading) {
+        const n = Number(rawHeading);
+        if (!Number.isFinite(n)) return;
+
+        if (n < 0) {
+          state.compassHeading = -1;
+          state.compassCalibrated = false;
+          el.compassCardinal.textContent = 'UNCALIBRATED';
+          el.compassCardinal.classList.add('uncal');
+          el.compassDeg.textContent = '---°';
+          el.compassInter.textContent = '--';
+          el.compassStatusBadge.textContent = 'Tap Calibrate';
+          el.compassStatusBadge.className = 'badge warn';
+          el.compassMeta.textContent = 'Compass needs calibration. Tap Calibrate Compass below.';
+          drawCompassDial();
+          return;
+        }
+
+        const deg = ((Math.round(n) % 360) + 360) % 360;
+        state.compassHeading = deg;
+        state.compassCalibrated = true;
+        state.compassTargetDeg = deg;
+
+        const card = headingToCardinal(deg);
+        const inter = headingToInter(deg);
+        el.compassCardinal.textContent = card;
+        el.compassCardinal.classList.remove('uncal');
+        el.compassDeg.textContent = String(deg).padStart(3, '0') + '°';
+        el.compassInter.textContent = inter;
+        el.compassStatusBadge.textContent = 'Calibrated';
+        el.compassStatusBadge.className = 'badge ok';
+        el.compassMeta.textContent = state.demo
+          ? `Simulated compass • ${card} (${inter})`
+          : `Live magnetometer • ${card} (${inter})`;
+      }
+
+      function startGyroCalibration(sendCommand) {
+        if (state.gyroTimer) { clearTimeout(state.gyroTimer); state.gyroTimer = null; }
+        state.calibrating = true;
+        state.gyroStartAt = performance.now();
+        el.gyroOverlay.classList.add('active');
+        el.gyroStepText.textContent = 'Calibrating Magnetometer...';
+        el.gyroCountdown.textContent = '4.0s';
+        el.gyroProgressFill.style.transform = 'scaleX(0)';
+        syncConnectionUI();
+
+        if (sendCommand) {
+          enqueueBle('K:1', null);
+        }
+
+        state.gyroTimer = setTimeout(() => {
+          finishGyroCalibration(true);
+        }, 4200);
+      }
+
+      function finishGyroCalibration(requestStat) {
+        if (!state.calibrating) return;
+        if (state.gyroTimer) { clearTimeout(state.gyroTimer); state.gyroTimer = null; }
+        state.calibrating = false;
+        state.compassCalibrated = true;
+        el.gyroOverlay.classList.remove('active');
+        el.compassStatusBadge.textContent = 'Calibrated';
+        el.compassStatusBadge.className = 'badge ok';
+        syncConnectionUI();
+        vibrateNow([22, 35, 22]);
+        showToast('Compass Calibrated');
+        if (requestStat) {
+          enqueueBle('S:1', 'S');
         }
       }
 
+      function cancelGyroCalibration() {
+        if (state.gyroTimer) { clearTimeout(state.gyroTimer); state.gyroTimer = null; }
+        state.calibrating = false;
+        el.gyroOverlay.classList.remove('active');
+        syncConnectionUI();
+      }
+
+      /* ========================================================================
+         64-ICON GRID BUILDER & SMART RENDERER
+         ======================================================================== */
       function buildAnimGrid() {
         const frag = document.createDocumentFragment();
-        const io = ('IntersectionObserver' in window)
-          ? new IntersectionObserver((entries) => {
-              for (const entry of entries) {
-                const idx = Number(entry.target.dataset.animIdx);
-                if (entry.isIntersecting) {
-                  visibleTiles.add(idx);
-                  const w = (state.animateGrid && !state.halted) ? morphWeight(state.morphPhase) : 0;
-                  drawMorphMatrix(tileContexts[idx], 60, F0[idx], F1[idx], w, 1, false);
-                } else {
-                  visibleTiles.delete(idx);
-                }
-              }
-            }, { root: el.animGridWrap, rootMargin: '80px' })
-          : null;
-
         for (let i = 0; i < 64; i++) {
           const btn = document.createElement('button');
           btn.type = 'button';
@@ -2942,12 +3094,9 @@
 
           const cvs = document.createElement('canvas');
           const ctx = cvs.getContext('2d');
-          setupHiDpiCanvas(cvs, ctx, 60, 3);
+          setupHiDpi(cvs, ctx, 60, 60, 3);
           btn.appendChild(cvs);
           tileContexts.push(ctx);
-
-          if (io) io.observe(btn);
-          else visibleTiles.add(i);
 
           btn.addEventListener('click', () => {
             vibrateNow(18);
@@ -2956,6 +3105,16 @@
           frag.appendChild(btn);
         }
         el.animGrid.appendChild(frag);
+      }
+
+      function paintVisibleTiles(forceAll) {
+        const count = (state.gridExpanded || forceAll) ? 64 : 12;
+        const w = (state.animateGrid && !state.halted) ? morphWeight(state.morphPhase) : 0;
+        for (let i = 0; i < count; i++) {
+          const ctx = tileContexts[i];
+          ctx.clearRect(0, 0, 60, 60);
+          drawDotsInRect(ctx, 4, 4, 52, F0[i], F1[i], w, 1, false);
+        }
       }
 
       function highlightLockedTile() {
@@ -2970,20 +3129,20 @@
       function onTileTap(idx) {
         unlockKeepAliveAudio();
         if (state.lockedAnim === idx) {
-          // Clicking already locked tile sends /a 0 to return to Auto Loop
+          // Unlock back to Auto Loop -> A:0
           clearQuickMsgState(false);
           clearTextPreview();
           state.halted = false;
           state.lockedAnim = -1;
-          state.activeMode = 'Auto Loop';
+          state.activeModeId = 0;
+          state.activeModeName = 'Auto Loop';
           highlightLockedTile();
-          document.querySelectorAll('[data-mode]').forEach((b) => {
-            b.classList.toggle('active', b.dataset.mode === 'Auto Loop');
-          });
+          highlightModeButton(0);
           el.modeBadge.textContent = 'Auto Loop';
           el.modeBadge.className = 'badge accent';
           setHeroStatus('Auto Loop', false);
-          enqueueBle('/a 0', null);
+          syncConnectionUI();
+          enqueueBle('A:0', null);
           showToast('Auto Loop Resumed');
           return;
         }
@@ -2991,14 +3150,38 @@
         clearTextPreview();
         state.halted = false;
         state.lockedAnim = idx;
-        state.activeMode = 'Locked Pattern';
+        state.activeModeId = 0;
+        state.activeModeName = `Icon #${idx + 1} Locked`;
         highlightLockedTile();
-        clearActiveModeButtons();
-        el.modeBadge.textContent = 'Locked Pattern';
+        highlightModeButton(-1);
+        el.modeBadge.textContent = `Icon #${idx + 1}`;
         el.modeBadge.className = 'badge accent';
-        setHeroStatus('Locked Pattern', false);
-        drawHeroMatrix(performance.now());
-        enqueueBle('/a ' + (idx + 1), null);
+        setHeroStatus(`Icon #${idx + 1} Locked`, false);
+        syncConnectionUI();
+        drawHeroBoard(performance.now());
+        enqueueBle('A:' + (idx + 1), null);
+      }
+
+      /* ========================================================================
+         HERO STATUS, MODES, TEXT PREVIEW & QUICK MESSAGES
+         ======================================================================== */
+      function setHeroStatus(label, isStopped) {
+        el.nowPlayingName.textContent = label;
+        el.nowPlayingPill.classList.toggle('stopped', !!isStopped);
+        el.nowPlayingDot.className = isStopped ? 'dot danger' : 'dot';
+      }
+
+      function highlightModeButton(modeId) {
+        document.querySelectorAll('[data-mode-id]').forEach((b) => {
+          b.classList.toggle('active', Number(b.dataset.modeId) === modeId);
+        });
+      }
+
+      function setArmedUI(armed) {
+        state.armed = !!armed;
+        el.guardBadge.textContent = armed ? 'Armed' : 'Standby';
+        el.guardBadge.className = armed ? 'badge danger' : 'badge';
+        el.btnArm.classList.toggle('active', armed);
       }
 
       function clearTextPreview() {
@@ -3007,23 +3190,31 @@
         state.textLoop = false;
       }
 
+      function clearQuickMsgState(sendOffCmd) {
+        const had = state.activeQuickId > 0;
+        state.activeQuickId = 0;
+        state.activeQuickText = '';
+        document.querySelectorAll('.quick-msg-btn').forEach((btn) => {
+          btn.classList.remove('active');
+          const tag = btn.querySelector('.qm-tag');
+          if (tag) tag.textContent = 'Loop';
+        });
+        if (sendOffCmd && had) enqueueBle('Q:0', null);
+      }
+
       function startHeroTextPreview(rawText, loop, statusLabel) {
         state.halted = false;
         const upper = String(rawText || '').trim().toUpperCase();
         if (!upper) return;
-        const normalized = upper.replace(/<3/g, '\u2665');
+        const norm = upper.replace(/<3/g, '\u2665');
         state.textLoop = !!loop;
 
         if (state.textStyle === 'direct') {
           const masks = [];
-          for (let i = 0; i < normalized.length; i++) {
-            const ch = normalized[i];
-            if (ch === '\u2665') {
-              masks.push(F0[0], F1[0], F0[0], 0);
-            } else {
-              const g = FONT_5X5[ch] || FONT_5X5[' '];
-              masks.push(glyphRowsToFwMask(g), 0);
-            }
+          for (let i = 0; i < norm.length; i++) {
+            const ch = norm[i];
+            if (ch === '\u2665') masks.push(F0[0], F1[0], F0[0], 0);
+            else masks.push(glyphRowsToMask(FONT_5X5[ch] || FONT_5X5[' ']), 0);
           }
           masks.push(0);
           state.scrollCols = null;
@@ -3031,8 +3222,8 @@
           state.flashIdx = 0;
         } else {
           const cols = [0, 0, 0, 0, 0];
-          for (let i = 0; i < normalized.length; i++) {
-            const glyph = FONT_5X5[normalized[i]] || FONT_5X5[' '];
+          for (let i = 0; i < norm.length; i++) {
+            const glyph = FONT_5X5[norm[i]] || FONT_5X5[' '];
             for (let x = 0; x < 5; x++) {
               let colBits = 0;
               for (let y = 0; y < 5; y++) {
@@ -3050,111 +3241,74 @@
 
         state.lastTextTick = performance.now();
         setHeroStatus(statusLabel || upper, false);
-        drawHeroMatrix(performance.now());
+        drawHeroBoard(performance.now());
       }
 
-      function setHeroStatus(label, isStopped) {
-        el.nowPlayingName.textContent = label;
-        el.nowPlayingPill.classList.toggle('stopped', !!isStopped);
-        el.nowPlayingDot.className = isStopped ? 'dot danger' : 'dot';
-      }
-
-      function clearActiveModeButtons() {
-        document.querySelectorAll('[data-mode]').forEach((b) => b.classList.remove('active'));
-      }
-
-      function clearQuickMsgState(sendOffCmd) {
-        const prevId = state.activeQuickId;
-        state.activeQuickId = 0;
-        state.activeQuickText = '';
-        document.querySelectorAll('.quick-msg-btn').forEach((btn) => {
-          btn.classList.remove('active');
-          const tag = btn.querySelector('.qm-tag');
-          if (tag) tag.textContent = 'Loop';
-        });
-        if (sendOffCmd && prevId > 0) {
-          enqueueBle(`/msg${prevId}off`, null);
-        }
-      }
-
-      /* ========================================================================
-         HERO ACTIONS: NORMAL · SHOW TEMP · STOP ALL
-         ======================================================================== */
-      function returnToNormal(sendCmdFlag) {
-        MobileAlarm.stop(true);
+      function activateDisplayMode(modeId, sendCmdFlag) {
         clearQuickMsgState(false);
         clearTextPreview();
+        cancelGyroCalibration();
         state.halted = false;
         state.lockedAnim = -1;
-        state.activeMode = 'Auto Loop';
+        state.activeModeId = modeId;
+        state.activeModeName = MODE_NAMES[modeId] || 'Auto Loop';
         highlightLockedTile();
-        setArmedUI(false);
-        document.querySelectorAll('[data-mode]').forEach((b) => {
-          b.classList.toggle('active', b.dataset.mode === 'Auto Loop');
-        });
-        el.modeBadge.textContent = 'Auto Loop';
+        highlightModeButton(modeId);
+        setArmedUI(modeId === 9);
+        el.modeBadge.textContent = state.activeModeName;
         el.modeBadge.className = 'badge accent';
-        setHeroStatus('Auto Loop', false);
-        drawHeroMatrix(performance.now());
-        paintTiles(false);
-        if (sendCmdFlag) {
-          enqueueBle('/normal', null);
-          showToast('Normal Auto Loop');
-        }
+        setHeroStatus(state.activeModeName === 'Board Compass' ? 'Compass' : state.activeModeName, false);
+        syncConnectionUI();
+        drawHeroBoard(performance.now());
+        if (sendCmdFlag) enqueueBle('M:' + modeId, null);
+      }
+
+      function triggerNormal() {
+        MobileAlarm.stop(true);
+        activateDisplayMode(0, true);
+        showToast('Normal Auto Loop');
       }
 
       function triggerShowTemp() {
         clearQuickMsgState(false);
+        cancelGyroCalibration();
         state.halted = false;
         state.lockedAnim = -1;
-        state.activeMode = 'Show Temp';
         highlightLockedTile();
-        clearActiveModeButtons();
+        highlightModeButton(-1);
+        const txt = `${Math.round(state.latestTemp)}°C`;
         el.modeBadge.textContent = 'Show Temp';
         el.modeBadge.className = 'badge accent';
-        const tempTxt = `${Math.round(state.latestTemp)}°C`;
-        startHeroTextPreview(tempTxt, false, `Temp ${tempTxt}`);
-        enqueueBle('/temp', null);
-        showToast(`Showing Temp (${tempTxt})`);
+        startHeroTextPreview(txt, false, `Temp ${txt}`);
+        syncConnectionUI();
+        enqueueBle('T:0', null);
+        showToast(`Show Temp (${txt})`);
       }
 
       function triggerStopAll() {
+        // Clear ALL pending queued BLE commands & slider timers so X:0 fires instantaneously!
+        clearAllPendingBle();
         MobileAlarm.stop(true);
+        cancelGyroCalibration();
         clearQuickMsgState(false);
         clearTextPreview();
         state.halted = true;
         state.lockedAnim = -1;
         highlightLockedTile();
-        clearActiveModeButtons();
+        highlightModeButton(-1);
         setArmedUI(false);
         el.modeBadge.textContent = 'STOPPED';
         el.modeBadge.className = 'badge danger';
-        setHeroStatus('STOPPED', true);
-        drawHeroMatrix(performance.now());
-        paintTiles(true);
-        enqueueBle('/halt', null);
-        showToast('All Stopped');
-      }
-
-      function activateDisplayMode(modeName, cmd) {
-        clearQuickMsgState(false);
-        clearTextPreview();
-        state.halted = false;
-        state.lockedAnim = -1;
-        state.activeMode = modeName;
-        highlightLockedTile();
-        document.querySelectorAll('[data-mode]').forEach((x) => {
-          x.classList.toggle('active', x.dataset.mode === modeName);
-        });
-        el.modeBadge.textContent = modeName;
-        el.modeBadge.className = 'badge accent';
-        setHeroStatus(modeName, false);
-        drawHeroMatrix(performance.now());
-        enqueueBle(cmd, null);
+        setHeroStatus('Halted', true);
+        syncConnectionUI();
+        drawHeroBoard(performance.now());
+        paintVisibleTiles(false);
+        enqueueBle('X:0', null, true);
+        showToast('STOP ALL Sent');
       }
 
       /* ========================================================================
-         120FPS UNIFIED DELTA-TIMED RENDER LOOP (BARS + COMPASS + MATRIX)
+         120FPS UNIFIED RENDER LOOP (BARS + COMPASS + GYRO + MATRIX)
          ======================================================================== */
       const bars = {
         temp:  { el: el.barTemp,  cur: 0, target: 0 },
@@ -3176,7 +3330,7 @@
         state.lastFrameNow = now;
         const dtFactor = Math.min(1, dt / 16.6667);
 
-        // 1. 120fps GPU scaleX interpolation for all 7 telemetry bars
+        // 1. 120fps GPU scaleX bars
         for (const k in bars) {
           const b = bars[k];
           const diff = b.target - b.cur;
@@ -3189,21 +3343,31 @@
           }
         }
 
-        // 2. Smooth shortest-angle spring interpolation for the 4K Live Compass needle
+        // 2. 120fps shortest-angle spring compass needle
         const angleDiff = ((state.compassTargetDeg - state.compassRenderDeg + 540) % 360) - 180;
         if (Math.abs(angleDiff) > 0.08) {
           state.compassRenderDeg = (state.compassRenderDeg + angleDiff * (0.15 * dtFactor) + 360) % 360;
           drawCompassDial();
         }
 
-        // 3. Matrix morphing, auto-looping & text stepping
+        // 3. Manual Gyro Calibration animation & 4.0s countdown
+        if (state.calibrating) {
+          const elapsed = now - state.gyroStartAt;
+          const frac = Math.min(1, elapsed / 4000);
+          const rem = Math.max(0, (4000 - elapsed) / 1000);
+          el.gyroCountdown.textContent = rem.toFixed(1) + 's';
+          el.gyroProgressFill.style.transform = `scaleX(${frac.toFixed(4)})`;
+          drawGyroRing(now, frac);
+        }
+
+        // 4. Matrix morphing, auto-cycling & text playback
         if (!state.halted) {
           const cycle = tempoCycleMs();
           state.morphPhase = (state.morphPhase + dt / cycle) % 1;
 
           if (state.lockedAnim < 0 && !state.scrollCols && !state.flashMasks) {
-            const holdAutoMs = Math.max(1400, cycle * 4);
-            if (now - state.lastAutoCycleAt >= holdAutoMs) {
+            const holdMs = Math.max(1400, cycle * 4);
+            if (now - state.lastAutoCycleAt >= holdMs) {
               state.lastAutoCycleAt = now;
               state.autoAnimIdx = (state.autoAnimIdx + 1) % 64;
             }
@@ -3213,31 +3377,29 @@
             state.lastTextTick = now;
             state.scrollPos++;
             if (state.scrollPos > state.scrollCols.length - 5) {
-              if (state.textLoop) {
-                state.scrollPos = 0;
-              } else {
+              if (state.textLoop) state.scrollPos = 0;
+              else {
                 state.scrollCols = null;
-                setHeroStatus(state.lockedAnim >= 0 ? 'Locked Pattern' : state.activeMode, false);
+                setHeroStatus(state.lockedAnim >= 0 ? `Icon #${state.lockedAnim + 1} Locked` : state.activeModeName, false);
               }
             }
-          } else if (state.flashMasks && now - state.lastTextTick >= Math.max(95, slideStepMs() * 2.1)) {
+          } else if (state.flashMasks && now - state.lastTextTick >= Math.max(90, slideStepMs() * 2.1)) {
             state.lastTextTick = now;
             state.flashIdx++;
             if (state.flashIdx >= state.flashMasks.length) {
-              if (state.textLoop) {
-                state.flashIdx = 0;
-              } else {
+              if (state.textLoop) state.flashIdx = 0;
+              else {
                 state.flashMasks = null;
-                setHeroStatus(state.lockedAnim >= 0 ? 'Locked Pattern' : state.activeMode, false);
+                setHeroStatus(state.lockedAnim >= 0 ? `Icon #${state.lockedAnim + 1} Locked` : state.activeModeName, false);
               }
             }
           }
 
-          drawHeroMatrix(now);
+          drawHeroBoard(now);
 
           if (state.animateGrid && now - state.lastTilePaintAt >= 32) {
             state.lastTilePaintAt = now;
-            paintTiles(false);
+            paintVisibleTiles(false);
           }
         }
 
@@ -3245,8 +3407,9 @@
       }
 
       /* ========================================================================
-         8-MODE HIGH-POWER WEB AUDIO MOBILE ALARM ENGINE
-         Modes: Air Raid, Piezo Blast, Police, Nuclear, Klaxon, Tactical, Sonar, Hyper Sweep
+         8-MODE WEB AUDIO MOBILE ALARM ENGINE (100% OFFLINE SYNTHESIS)
+         Piezo Blast, Air Raid, Police Hi-Lo, Tactical Pulse,
+         Laser Sweep, Foghorn, Sonar Ping, Hyper Strobe
          ======================================================================== */
       const MobileAlarm = {
         ctx: null,
@@ -3302,11 +3465,11 @@
           const ctx = this.ensureCtx();
           this.active = true;
 
-          const alarmPat = [300, 110, 300, 110, 500, 140];
-          vibrateNow(alarmPat);
+          const pat = [300, 110, 300, 110, 480, 140];
+          vibrateNow(pat);
           this.vibeTimer = setInterval(() => {
-            if (this.active) vibrateNow(alarmPat);
-          }, 1520);
+            if (this.active) vibrateNow(pat);
+          }, 1500);
 
           if (!ctx) return;
           const mode = state.alarmMode;
@@ -3317,68 +3480,71 @@
             this.clearNodes();
             const t = ctx.currentTime;
 
-            if (mode === 'air-raid') {
+            if (mode === 'piezo-blast') {
+              const o = ctx.createOscillator(), g = ctx.createGain();
+              o.type = 'square'; o.frequency.setValueAtTime(3400, t);
+              g.gain.setValueAtTime(0.001, t);
+              for (let i = 0; i < 4; i++) {
+                g.gain.setValueAtTime(0.76, t + i * 0.22);
+                g.gain.setValueAtTime(0.001, t + i * 0.22 + 0.13);
+              }
+              o.connect(g); g.connect(dest); o.start(t);
+              this.nodes.push(o, g);
+            } else if (mode === 'air-raid') {
               const o1 = ctx.createOscillator(), o2 = ctx.createOscillator(), g = ctx.createGain();
               o1.type = 'sawtooth'; o2.type = 'triangle';
               g.gain.setValueAtTime(0.68, t);
               o1.frequency.setValueAtTime(420, t);
               o1.frequency.exponentialRampToValueAtTime(1180, t + 1.1);
               o1.frequency.exponentialRampToValueAtTime(420, t + 2.2);
-              o2.frequency.setValueAtTime(425, t);
-              o2.frequency.exponentialRampToValueAtTime(1186, t + 1.1);
-              o2.frequency.exponentialRampToValueAtTime(425, t + 2.2);
+              o2.frequency.setValueAtTime(426, t);
+              o2.frequency.exponentialRampToValueAtTime(1188, t + 1.1);
+              o2.frequency.exponentialRampToValueAtTime(426, t + 2.2);
               o1.connect(g); o2.connect(g); g.connect(dest);
               o1.start(t); o2.start(t);
               this.nodes.push(o1, o2, g);
-            } else if (mode === 'piezo-blast') {
+            } else if (mode === 'police-hilo') {
               const o = ctx.createOscillator(), g = ctx.createGain();
-              o.type = 'square'; o.frequency.setValueAtTime(3400, t);
-              g.gain.setValueAtTime(0.001, t);
-              for (let i = 0; i < 4; i++) {
-                g.gain.setValueAtTime(0.75, t + i * 0.22);
-                g.gain.setValueAtTime(0.001, t + i * 0.22 + 0.13);
+              o.type = 'sawtooth'; g.gain.setValueAtTime(0.75, t);
+              for (let i = 0; i < 2; i++) {
+                const s = t + i * 0.5;
+                o.frequency.setValueAtTime(760, s);
+                o.frequency.setValueAtTime(1040, s + 0.25);
               }
               o.connect(g); g.connect(dest); o.start(t);
               this.nodes.push(o, g);
-            } else if (mode === 'police') {
-              const o = ctx.createOscillator(), g = ctx.createGain();
-              o.type = 'sawtooth'; g.gain.setValueAtTime(0.74, t);
-              for (let i = 0; i < 3; i++) {
-                const s = t + i * 0.34;
-                o.frequency.setValueAtTime(680, s);
-                o.frequency.linearRampToValueAtTime(1580, s + 0.17);
-                o.frequency.linearRampToValueAtTime(680, s + 0.34);
-              }
-              o.connect(g); g.connect(dest); o.start(t);
-              this.nodes.push(o, g);
-            } else if (mode === 'nuclear') {
-              const o1 = ctx.createOscillator(), o2 = ctx.createOscillator(), g = ctx.createGain();
-              o1.type = 'sawtooth'; o2.type = 'square';
-              o1.frequency.setValueAtTime(215, t); o2.frequency.setValueAtTime(272, t);
-              g.gain.setValueAtTime(0.78, t);
-              g.gain.setValueAtTime(0.001, t + 0.66);
-              o1.connect(g); o2.connect(g); g.connect(dest);
-              o1.start(t); o2.start(t);
-              this.nodes.push(o1, o2, g);
-            } else if (mode === 'klaxon') {
-              const o = ctx.createOscillator(), g = ctx.createGain();
-              o.type = 'sawtooth';
-              o.frequency.setValueAtTime(460, t);
-              o.frequency.linearRampToValueAtTime(990, t + 0.55);
-              g.gain.setValueAtTime(0.82, t);
-              g.gain.setValueAtTime(0.001, t + 0.58);
-              o.connect(g); g.connect(dest); o.start(t);
-              this.nodes.push(o, g);
-            } else if (mode === 'tactical') {
+            } else if (mode === 'tactical-pulse') {
               const o = ctx.createOscillator(), g = ctx.createGain();
               o.type = 'triangle'; o.frequency.setValueAtTime(2280, t);
               for (let i = 0; i < 5; i++) {
-                g.gain.setValueAtTime(0.85, t + i * 0.19);
+                g.gain.setValueAtTime(0.86, t + i * 0.19);
                 g.gain.setValueAtTime(0.001, t + i * 0.19 + 0.085);
               }
               o.connect(g); g.connect(dest); o.start(t);
               this.nodes.push(o, g);
-            } else if (mode === 'sonar') {
+            } else if (mode === 'laser-sweep') {
+              const o = ctx.createOscillator(), g = ctx.createGain();
+              o.type = 'sawtooth';
+              for (let i = 0; i < 3; i++) {
+                const s = t + i * 0.30;
+                o.frequency.setValueAtTime(2800, s);
+                o.frequency.exponentialRampToValueAtTime(340, s + 0.26);
+                g.gain.setValueAtTime(0.74, s);
+                g.gain.exponentialRampToValueAtTime(0.01, s + 0.27);
+              }
+              o.connect(g); g.connect(dest); o.start(t);
+              this.nodes.push(o, g);
+            } else if (mode === 'foghorn') {
+              const o1 = ctx.createOscillator(), o2 = ctx.createOscillator(), g = ctx.createGain();
+              o1.type = 'sawtooth'; o2.type = 'square';
+              o1.frequency.setValueAtTime(130, t);
+              o2.frequency.setValueAtTime(196, t);
+              g.gain.setValueAtTime(0.82, t);
+              g.gain.setValueAtTime(0.001, t + 0.72);
+              o1.connect(g); o2.connect(g); g.connect(dest);
+              o1.start(t); o2.start(t);
+              this.nodes.push(o1, o2, g);
+            } else if (mode === 'sonar-ping') {
               const o = ctx.createOscillator(), g = ctx.createGain();
               o.type = 'sine'; o.frequency.setValueAtTime(1680, t);
               g.gain.setValueAtTime(0.95, t);
@@ -3386,19 +3552,22 @@
               o.connect(g); g.connect(dest); o.start(t);
               this.nodes.push(o, g);
             } else {
-              // hyper-sweep
+              // hyper-strobe
               const o1 = ctx.createOscillator(), o2 = ctx.createOscillator(), g = ctx.createGain();
-              o1.type = 'sine'; o2.type = 'sine';
-              o1.frequency.setValueAtTime(1320, t); o1.frequency.exponentialRampToValueAtTime(2640, t + 0.45);
-              o2.frequency.setValueAtTime(1980, t); o2.frequency.exponentialRampToValueAtTime(3960, t + 0.45);
-              g.gain.setValueAtTime(0.68, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.72);
+              o1.type = 'square'; o2.type = 'sawtooth';
+              o1.frequency.setValueAtTime(1950, t); o2.frequency.setValueAtTime(2920, t);
+              g.gain.setValueAtTime(0.001, t);
+              for (let i = 0; i < 8; i++) {
+                g.gain.setValueAtTime(0.75, t + i * 0.11);
+                g.gain.setValueAtTime(0.001, t + i * 0.11 + 0.055);
+              }
               o1.connect(g); o2.connect(g); g.connect(dest);
               o1.start(t); o2.start(t);
               this.nodes.push(o1, o2, g);
             }
           };
 
-          const cycleMs = mode === 'air-raid' ? 2250 : (mode === 'nuclear' ? 950 : (mode === 'klaxon' ? 760 : 1000));
+          const cycleMs = mode === 'air-raid' ? 2240 : (mode === 'foghorn' ? 1050 : 960);
           runCycle();
           this.loopTimer = setInterval(runCycle, cycleMs);
         },
@@ -3416,7 +3585,7 @@
       };
 
       /* ========================================================================
-         KEEP ALIVE (WAKE LOCK + SILENT 1Hz AUDIO + 10s /ping + AUTO-RECONNECT)
+         KEEP ALIVE (WAKE LOCK + SILENT AUDIO HEARTBEAT + 12s I:0 PING + RECONNECT)
          ======================================================================== */
       async function acquireWakeLock() {
         if (!state.keepAlive || !('wakeLock' in navigator)) return;
@@ -3465,9 +3634,9 @@
           state.pingTimer = setInterval(() => {
             if (state.keepAlive && state.connected) {
               state.lastPingTxAt = Date.now();
-              enqueueBle('/ping', '/ping');
+              enqueueBle('I:0', 'I');
             }
-          }, 10000);
+          }, 12000);
           if (notify) showToast('Keep Alive ON');
         } else {
           if (state.wakeLock) {
@@ -3497,73 +3666,70 @@
       });
 
       /* ========================================================================
-         ZERO-SAFE TELEMETRY UPDATERS & UART PARSER (INCLUDING COMPASS H/HDG/CMP)
+         ZERO-SAFE TELEMETRY UPDATERS & STRICT INCOMING PROTOCOL PARSER
+         S:<temp>,<light>,<mic>,<steps>
+         P:<vcc_mv>,<cpu_mv>,<heading>
+         CAL:START | CAL:OK | ALERT:... | OK
          ======================================================================== */
       function updateTemp(val) {
-        if (val === null || val === undefined || val === '') return;
         const n = Number(val);
-        if (Number.isNaN(n)) return;
+        if (!Number.isFinite(n)) return;
         state.latestTemp = n;
         el.valTemp.innerHTML = `${Math.round(n)}<span class="metric-unit">°C</span>`;
         setBarTarget('temp', Math.max(0, Math.min(50, n)) / 50);
       }
 
       function updateLight(val) {
-        if (val === null || val === undefined || val === '') return;
         const n = Number(val);
-        if (Number.isNaN(n)) return;
-        const clamped = Math.max(0, Math.min(255, Math.round(n)));
-        el.valLight.innerHTML = `${clamped}<span class="metric-unit">/255</span>`;
-        el.pctLight.textContent = Math.round((clamped / 255) * 100) + '%';
-        setBarTarget('light', clamped / 255);
+        if (!Number.isFinite(n)) return;
+        const c = Math.max(0, Math.min(255, Math.round(n)));
+        el.valLight.innerHTML = `${c}<span class="metric-unit">/255</span>`;
+        el.pctLight.textContent = Math.round((c / 255) * 100) + '%';
+        setBarTarget('light', c / 255);
       }
 
       function updateMic(val) {
-        if (val === null || val === undefined || val === '') return;
         const n = Number(val);
-        if (Number.isNaN(n)) return;
-        const clamped = Math.max(0, Math.min(255, Math.round(n)));
-        state.latestMic = clamped;
-        el.valMic.innerHTML = `${clamped}<span class="metric-unit">/255</span>`;
-        el.pctMic.textContent = Math.round((clamped / 255) * 100) + '%';
-        setBarTarget('mic', clamped / 255);
+        if (!Number.isFinite(n)) return;
+        const c = Math.max(0, Math.min(255, Math.round(n)));
+        state.latestMic = c;
+        el.valMic.innerHTML = `${c}<span class="metric-unit">/255</span>`;
+        el.pctMic.textContent = Math.round((c / 255) * 100) + '%';
+        setBarTarget('mic', c / 255);
       }
 
       function updateSteps(val) {
-        if (val === null || val === undefined || val === '') return;
         const n = Number(val);
-        if (Number.isNaN(n)) return;
-        const clamped = Math.max(0, Math.round(n));
-        state.latestSteps = clamped;
-        el.valSteps.innerHTML = `${clamped}<span class="metric-unit">steps</span>`;
-        setBarTarget('steps', clamped === 0 ? 0 : Math.min(1, ((clamped % 1000) || 1000) / 1000));
+        if (!Number.isFinite(n)) return;
+        const c = Math.max(0, Math.round(n));
+        state.latestSteps = c;
+        el.valSteps.innerHTML = `${c}<span class="metric-unit">steps</span>`;
+        setBarTarget('steps', c === 0 ? 0 : Math.min(1, ((c % 1000) || 1000) / 1000));
       }
 
       function updateVcc(val) {
-        if (val === null || val === undefined || val === '') return;
-        let v = Number(val);
-        if (Number.isNaN(v)) return;
-        if (v > 20) v /= 1000;
+        const n = Number(val);
+        if (!Number.isFinite(n)) return;
+        const v = n > 20 ? n / 1000 : n;
         el.valVcc.innerHTML = `${v.toFixed(4)}<span class="metric-unit">V</span>`;
         const pct = Math.max(0, Math.min(100, Math.round(((v - 2.4) / 0.9) * 100)));
-        setBarTarget('vcc', pct / 100);
         el.tagVcc.textContent = pct + '%';
+        setBarTarget('vcc', pct / 100);
       }
 
       function updateCpuV(val) {
-        if (val === null || val === undefined || val === '') return;
-        let v = Number(val);
-        if (Number.isNaN(v)) return;
-        if (v > 20) v /= 1000;
+        const n = Number(val);
+        if (!Number.isFinite(n)) return;
+        const v = n > 20 ? n / 1000 : n;
         el.valCpu.innerHTML = `${v.toFixed(4)}<span class="metric-unit">V</span>`;
-        setBarTarget('cpu', Math.max(0, Math.min(1, (v - 1.5) / 1.8)));
         el.tagCpu.textContent = v >= 1.72 ? 'STABLE' : 'LOW';
+        setBarTarget('cpu', Math.max(0, Math.min(1, (v - 1.5) / 1.8)));
       }
 
       function updateSignal(rssiDbm, srcLabel) {
-        if (rssiDbm === null || rssiDbm === undefined || rssiDbm === '') return;
-        const rssi = Math.max(-100, Math.min(-30, Math.round(Number(rssiDbm))));
-        if (Number.isNaN(rssi)) return;
+        const n = Number(rssiDbm);
+        if (!Number.isFinite(n)) return;
+        const rssi = Math.max(-100, Math.min(-30, Math.round(n)));
         const pct = Math.max(0, Math.min(100, Math.round(((rssi + 100) / 60) * 100)));
         const dist = Math.pow(10, (-54 - rssi) / 22);
         el.valRssi.innerHTML = `${rssi}<span class="metric-unit">dBm</span>`;
@@ -3576,151 +3742,150 @@
       }
 
       function updateSignalFromRtt(rttMs) {
-        if (Date.now() - state.lastRssiAt < 4000) return;
-        const c = Math.max(12, Math.min(420, rttMs));
-        updateSignal(Math.round(-43 - ((c - 12) / 408) * 46), 'Active Link');
+        const clamped = Math.max(10, Math.min(420, rttMs));
+        const estRssi = Math.round(-42 - ((clamped - 10) / 410) * 48);
+        updateSignal(estRssi, `${Math.round(clamped)} ms RTT`);
       }
 
       function parseIncomingLine(raw) {
         const line = String(raw || '').trim();
         if (!line) return;
         const now = Date.now();
-        if (state.lastPingTxAt && line.toUpperCase().includes('PONG')) {
-          updateSignalFromRtt(now - state.lastPingTxAt);
-          state.lastPingTxAt = 0;
-        } else if (state.lastTxAt && now - state.lastTxAt < 1800 && !state.demo) {
-          updateSignalFromRtt(now - state.lastTxAt);
-        }
-
-        state.lastPacketAt = now;
         el.lastUpdated.textContent = 'Live';
+
         const upper = line.toUpperCase();
 
-        // Security / Clap alerts
-        if (upper.includes('ALERT:') || upper === 'ALARM' || upper.includes('THEFT!') || upper === 'CLAP') {
-          const nice = upper.includes('THEFT') ? 'Theft Motion Detected'
-                     : upper.includes('TOUCH') ? 'Touch Tamper Detected'
-                     : (upper.includes('KEYS') || upper === 'CLAP') ? 'Keys Found!'
-                     : 'Security Alert';
-          MobileAlarm.trigger(nice, false);
+        // 1. Calibration events
+        if (upper === 'CAL:START') {
+          if (!state.calibrating) startGyroCalibration(false);
+          return;
+        }
+        if (upper === 'CAL:OK') {
+          finishGyroCalibration(true);
           return;
         }
 
-        // State acknowledgements
-        if (upper === 'LED:ON' || upper === 'POWER:ON') { el.swPower.checked = true; state.ledPower = true; }
-        else if (upper === 'LED:OFF' || upper === 'POWER:OFF') { el.swPower.checked = false; state.ledPower = false; }
-        else if (upper === 'FLIP:ON' || upper === 'GYRO:ON') el.swGyro.checked = true;
-        else if (upper === 'FLIP:OFF' || upper === 'GYRO:OFF') el.swGyro.checked = false;
-        else if (upper === 'SOUND:ON') el.swSound.checked = true;
-        else if (upper === 'SOUND:OFF') el.swSound.checked = false;
-        else if (upper === 'THEFT:ARMED') setArmedUI(true);
-        else if (upper === 'STOPPED' || upper === 'HALTED' || upper.startsWith('DISARMED') || upper === 'NORMAL') {
-          setArmedUI(false);
+        // 2. Security alerts -> fire Mobile Alarm Engine + vibration
+        if (upper.startsWith('ALERT:')) {
+          const detail = line.slice(6).trim() || 'Security Alert';
+          MobileAlarm.trigger(detail, false);
+          return;
         }
 
-        // Zero-safe multi-pair telemetry regex parser (supports T, L, M, S, V, CPU, H/HDG/CMP, RSSI)
-        const cleaned = upper.replace(/^STAT[:=]\s*/, '');
-        const pairRegex = /\b([A-Z]+)\s*[:=]\s*(-?\d+(?:\.\d+)?)\b/g;
-        let match;
-        while ((match = pairRegex.exec(cleaned)) !== null) {
-          const k = match[1];
-          const numVal = Number(match[2]);
-          if (Number.isNaN(numVal)) continue;
-
-          if (k === 'T' || k === 'TEMP') updateTemp(numVal);
-          else if (k === 'L' || k === 'LIGHT' || k === 'LUX') updateLight(numVal);
-          else if (k === 'M' || k === 'MIC' || k === 'SND') updateMic(numVal);
-          else if (k === 'S' || k === 'STEP' || k === 'STEPS') updateSteps(numVal);
-          else if (k === 'V' || k === 'VCC' || k === 'VBAT' || k === 'BAT') updateVcc(numVal);
-          else if (k === 'C' || k === 'CPU' || k === 'VCORE' || k === 'VCPU') updateCpuV(numVal);
-          else if (k === 'H' || k === 'HDG' || k === 'CMP' || k === 'HEADING' || k === 'COMPASS') updateCompass(numVal);
-          else if (k === 'R' || k === 'RSSI') {
-            state.lastRssiAt = Date.now();
-            updateSignal(numVal, state.demo ? 'Simulated' : 'Live');
+        // 3. Keep-Alive RTT acknowledgement
+        if (upper === 'OK' || upper === 'PONG') {
+          if (state.lastPingTxAt > 0) {
+            updateSignalFromRtt(now - state.lastPingTxAt);
+            state.lastPingTxAt = 0;
+          } else if (state.lastTxAt > 0 && now - state.lastTxAt < 1500) {
+            updateSignalFromRtt(now - state.lastTxAt);
           }
+          return;
+        }
+
+        // 4. S:<temp>,<light>,<mic>,<steps>
+        if (upper.startsWith('S:')) {
+          const parts = line.slice(2).split(',');
+          if (parts.length >= 4) {
+            updateTemp(Number(parts[0]));
+            updateLight(Number(parts[1]));
+            updateMic(Number(parts[2]));
+            updateSteps(Number(parts[3]));
+            if (state.lastTxAt > 0 && now - state.lastTxAt < 1500 && !state.demo) {
+              updateSignalFromRtt(now - state.lastTxAt);
+            }
+          }
+          return;
+        }
+
+        // 5. P:<vcc_mv>,<cpu_mv>,<heading>
+        if (upper.startsWith('P:')) {
+          const parts = line.slice(2).split(',');
+          if (parts.length >= 3) {
+            updateVcc(Number(parts[0]));
+            updateCpuV(Number(parts[1]));
+            updateCompassReading(Number(parts[2]));
+          }
+          return;
         }
       }
 
       /* ========================================================================
-         WEB BLUETOOTH NORDIC UART + SEQUENTIAL COALESCED WRITE QUEUE
+         ULTRA-FAST ZERO-LAG WEB BLUETOOTH UART ENGINE
          ======================================================================== */
       function syncConnectionUI() {
         el.statusDot.className = 'status-dot';
         el.btnConnect.classList.remove('connected');
         el.demoPill.style.display = state.demo ? 'inline-flex' : 'none';
 
-        if (state.demo) {
-          el.statusDot.classList.add('connected');
-          el.btnConnectLabel.textContent = 'Connect';
-          el.connPill.className = 'badge ok';
-          el.connPillDot.className = 'dot ok';
-          el.connPillText.textContent = 'Demo Active';
-          return;
-        }
-        if (state.reconnecting) {
-          el.statusDot.classList.add('connecting');
-          el.btnConnectLabel.textContent = 'Stop Retry';
+        if (state.calibrating) {
           el.connPill.className = 'badge warn';
           el.connPillDot.className = 'dot warn';
-          el.connPillText.textContent = 'Reconnecting...';
-          return;
-        }
-        if (state.connecting) {
-          el.statusDot.classList.add('connecting');
-          el.btnConnectLabel.textContent = 'Connecting...';
-          el.connPill.className = 'badge warn';
-          el.connPillDot.className = 'dot warn';
-          el.connPillText.textContent = 'Connecting...';
-          return;
-        }
-        if (state.connected && state.device) {
-          el.statusDot.classList.add('connected');
-          el.btnConnect.classList.add('connected');
-          el.btnConnectLabel.textContent = 'Disconnect';
+          el.connPillText.textContent = 'Calibrating';
+        } else if (state.halted) {
+          el.connPill.className = 'badge danger';
+          el.connPillDot.className = 'dot danger';
+          el.connPillText.textContent = 'Halted';
+        } else if (state.demo) {
           el.connPill.className = 'badge ok';
           el.connPillDot.className = 'dot ok';
           el.connPillText.textContent = 'Connected';
-          return;
+        } else if (state.reconnecting) {
+          el.connPill.className = 'badge warn';
+          el.connPillDot.className = 'dot warn';
+          el.connPillText.textContent = 'Reconnecting';
+        } else if (state.connecting) {
+          el.connPill.className = 'badge warn';
+          el.connPillDot.className = 'dot warn';
+          el.connPillText.textContent = 'Connecting';
+        } else if (state.connected) {
+          el.connPill.className = 'badge ok';
+          el.connPillDot.className = 'dot ok';
+          el.connPillText.textContent = 'Connected';
+        } else {
+          el.connPill.className = 'badge';
+          el.connPillDot.className = 'dot';
+          el.connPillText.textContent = 'Standby';
         }
-        el.btnConnectLabel.textContent = 'Connect';
-        el.connPill.className = 'badge';
-        el.connPillDot.className = 'dot';
-        el.connPillText.textContent = 'Standby';
+
+        if (state.reconnecting) {
+          el.statusDot.classList.add('connecting');
+          el.btnConnectLabel.textContent = 'Stop Retry';
+        } else if (state.connecting) {
+          el.statusDot.classList.add('connecting');
+          el.btnConnectLabel.textContent = 'Connecting...';
+        } else if (state.connected) {
+          el.statusDot.classList.add('connected');
+          el.btnConnect.classList.add('connected');
+          el.btnConnectLabel.textContent = 'Disconnect';
+        } else {
+          el.btnConnectLabel.textContent = 'Connect';
+        }
       }
 
-      function setArmedUI(armed) {
-        state.armed = !!armed;
-        el.guardBadge.textContent = armed ? 'Armed' : 'Standby';
-        el.guardBadge.className = armed ? 'badge danger' : 'badge';
-        el.btnArm.classList.toggle('active', armed);
-      }
-
-      async function bindUartCharacteristics(device) {
+      async function bindUart(device) {
         const server = await device.gatt.connect();
         const service = await server.getPrimaryService(UART_SERVICE_UUID);
         const chars = await service.getCharacteristics();
 
-        // Support micro:bit standard TX notify (0002) & RX write (0003) plus property-based fallback
-        const notifyChar =
+        const txNotify =
           chars.find((c) => c.uuid === UART_TX_NOTIFY && (c.properties.notify || c.properties.indicate)) ||
-          chars.find((c) => c.uuid === UART_RX_WRITE && (c.properties.notify || c.properties.indicate)) ||
           chars.find((c) => c.properties.notify || c.properties.indicate);
 
-        const writeChar =
-          chars.find((c) => c.uuid === UART_RX_WRITE && (c.properties.write || c.properties.writeWithoutResponse)) ||
-          chars.find((c) => c.uuid === UART_TX_NOTIFY && (c.properties.write || c.properties.writeWithoutResponse)) ||
-          chars.find((c) => c.properties.write || c.properties.writeWithoutResponse);
+        const rxWrite =
+          chars.find((c) => c.uuid === UART_RX_WRITE && (c.properties.writeWithoutResponse || c.properties.write)) ||
+          chars.find((c) => c.properties.writeWithoutResponse || c.properties.write);
 
-        if (!notifyChar || !writeChar) throw new Error('UART characteristics missing');
+        if (!txNotify || !rxWrite) throw new Error('UART characteristics unavailable');
 
-        if (state.notifyChar) {
-          try { state.notifyChar.removeEventListener('characteristicvaluechanged', onUartNotify); } catch (e) {}
+        if (state.txNotifyChar) {
+          try { state.txNotifyChar.removeEventListener('characteristicvaluechanged', onUartNotify); } catch (e) {}
         }
 
-        state.notifyChar = notifyChar;
-        state.writeChar = writeChar;
-        await state.notifyChar.startNotifications();
-        state.notifyChar.addEventListener('characteristicvaluechanged', onUartNotify);
+        state.txNotifyChar = txNotify;
+        state.rxWriteChar = rxWrite;
+        await state.txNotifyChar.startNotifications();
+        state.txNotifyChar.addEventListener('characteristicvaluechanged', onUartNotify);
       }
 
       async function connectBLE(scanAll) {
@@ -3729,7 +3894,7 @@
         if (state.keepAlive) acquireWakeLock();
 
         if (!navigator.bluetooth) {
-          showToast('Use Android Chrome for Bluetooth');
+          showToast('Use Android Chrome for Web Bluetooth');
           return;
         }
         if (state.demo) stopDemoMode();
@@ -3738,7 +3903,7 @@
           cancelAutoReconnect();
           state.manualDisconnect = true;
           syncConnectionUI();
-          showToast('Auto-reconnect cancelled');
+          showToast('Reconnect cancelled');
           return;
         }
 
@@ -3764,38 +3929,34 @@
           state.device = device;
           device.addEventListener('gattserverdisconnected', onGattDisconnected);
 
-          if (typeof device.watchAdvertisements === 'function') {
-            device.addEventListener('advertisementreceived', (ev) => {
-              if (typeof ev.rssi === 'number') {
-                state.lastRssiAt = Date.now();
-                updateSignal(ev.rssi, 'Live');
-              }
-            });
-            device.watchAdvertisements().catch(() => {});
-          }
-
-          await bindUartCharacteristics(device);
+          await bindUart(device);
 
           state.connected = true;
           state.connecting = false;
           state.reconnecting = false;
           state.reconnectAttempts = 0;
           state.rxBuffer = '';
+
+          // Ensure Live 2s Updates starts strictly OFF on connect
+          state.live2s = false;
+          el.swLive2s.checked = false;
+
           syncConnectionUI();
           showToast('Connected');
 
+          // Sync live stream OFF and fetch single initial sensor snapshot (never auto-calibrates compass)
           setTimeout(() => {
             if (state.connected) {
-              enqueueBle('/stat', '/stat');
-              if (state.live2s) enqueueBle('/liveon', null);
+              enqueueBle('L:0', 'L');
+              enqueueBle('S:1', 'S');
             }
-          }, 320);
+          }, 220);
         } catch (err) {
           state.connecting = false;
           state.connected = false;
           syncConnectionUI();
           if (err && err.name !== 'NotFoundError') {
-            showToast('Connection failed');
+            showToast('Bluetooth connection failed');
           }
         }
       }
@@ -3814,7 +3975,7 @@
         if (state.reconnectAttempts >= 20) {
           state.reconnecting = false;
           syncConnectionUI();
-          showToast('Reconnect timed out');
+          showToast('Auto-reconnect timed out');
           return;
         }
         state.reconnecting = true;
@@ -3829,7 +3990,7 @@
             return;
           }
           try {
-            await bindUartCharacteristics(state.device);
+            await bindUart(state.device);
             state.connected = true;
             state.reconnecting = false;
             state.reconnectAttempts = 0;
@@ -3838,29 +3999,29 @@
             showToast('Reconnected');
             setTimeout(() => {
               if (state.connected) {
-                enqueueBle('/stat', '/stat');
-                if (state.live2s) enqueueBle('/liveon', null);
+                enqueueBle(state.live2s ? 'L:1' : 'L:0', 'L');
+                enqueueBle('S:1', 'S');
               }
-            }, 300);
+            }, 220);
           } catch (e) {
             scheduleAutoReconnect();
           }
-        }, 2500);
+        }, 2400);
       }
 
       function disconnectBLE() {
         state.manualDisconnect = true;
         cancelAutoReconnect();
+        clearAllPendingBle();
+        cancelGyroCalibration();
         setArmedUI(false);
         try {
-          if (state.notifyChar) state.notifyChar.removeEventListener('characteristicvaluechanged', onUartNotify);
+          if (state.txNotifyChar) state.txNotifyChar.removeEventListener('characteristicvaluechanged', onUartNotify);
           if (state.device && state.device.gatt && state.device.gatt.connected) state.device.gatt.disconnect();
         } catch (e) {}
         state.connected = false;
-        state.notifyChar = null;
-        state.writeChar = null;
-        state.bleQueue = [];
-        state.bleWriting = false;
+        state.txNotifyChar = null;
+        state.rxWriteChar = null;
         syncConnectionUI();
         showToast('Disconnected');
       }
@@ -3868,10 +4029,9 @@
       function onGattDisconnected() {
         const wasArmed = state.armed;
         state.connected = false;
-        state.notifyChar = null;
-        state.writeChar = null;
-        state.bleQueue = [];
-        state.bleWriting = false;
+        state.txNotifyChar = null;
+        state.rxWriteChar = null;
+        clearAllPendingBle();
 
         if (wasArmed && state.phoneAuto && !state.manualDisconnect) {
           MobileAlarm.trigger('Link Lost While Armed', false);
@@ -3891,10 +4051,23 @@
         state.rxBuffer += decoder.decode(dv, { stream: true });
         const parts = state.rxBuffer.split(/\r\n|\r|\n/);
         state.rxBuffer = parts.pop();
-        for (const l of parts) if (l.trim()) parseIncomingLine(l);
+        for (const l of parts) {
+          if (l.trim()) parseIncomingLine(l);
+        }
       }
 
-      function enqueueBle(rawCmd, coalesceKey) {
+      function clearAllPendingBle() {
+        state.bleQueue = [];
+        for (const k in state.sliderTimers) {
+          if (state.sliderTimers[k]) {
+            clearTimeout(state.sliderTimers[k]);
+            state.sliderTimers[k] = null;
+          }
+        }
+        state.sliderPending = {};
+      }
+
+      function enqueueBle(rawCmd, coalesceKey, priorityFront) {
         const cmd = String(rawCmd || '').trim();
         if (!cmd) return;
 
@@ -3902,7 +4075,7 @@
           handleDemoCmd(cmd);
           return;
         }
-        if (!state.connected || !state.writeChar) return;
+        if (!state.connected || !state.rxWriteChar) return;
 
         if (coalesceKey) {
           for (let i = state.bleQueue.length - 1; i >= 0; i--) {
@@ -3914,20 +4087,22 @@
           }
         }
 
-        state.bleQueue.push({ key: coalesceKey || null, cmd });
+        const item = { key: coalesceKey || null, cmd };
+        if (priorityFront) state.bleQueue.unshift(item);
+        else state.bleQueue.push(item);
         drainBleQueue();
       }
 
-      async function writeBleChunkWithRetry(chunk) {
-        const canNoResp = !!(state.writeChar.properties.writeWithoutResponse &&
-          typeof state.writeChar.writeValueWithoutResponse === 'function');
+      async function writeChunk(chunk) {
+        const canNoResp = !!(state.rxWriteChar.properties.writeWithoutResponse &&
+          typeof state.rxWriteChar.writeValueWithoutResponse === 'function');
         for (let attempt = 0; attempt < 2; attempt++) {
           try {
-            if (canNoResp) await state.writeChar.writeValueWithoutResponse(chunk);
-            else await state.writeChar.writeValue(chunk);
+            if (canNoResp) await state.rxWriteChar.writeValueWithoutResponse(chunk);
+            else await state.rxWriteChar.writeValue(chunk);
             return true;
-          } catch (err) {
-            if (attempt === 0) await sleep(45);
+          } catch (e) {
+            if (attempt === 0) await sleep(28);
             else return false;
           }
         }
@@ -3938,79 +4113,66 @@
         if (state.bleWriting || !state.bleQueue.length) return;
         state.bleWriting = true;
 
-        while (state.bleQueue.length && state.connected && state.writeChar) {
+        while (state.bleQueue.length && state.connected && state.rxWriteChar) {
           const item = state.bleQueue.shift();
           const payload = encoder.encode(item.cmd + '\n');
           state.lastTxAt = Date.now();
           let ok = true;
           for (let i = 0; i < payload.length; i += BLE_CHUNK_BYTES) {
-            const chunk = payload.slice(i, i + BLE_CHUNK_BYTES);
-            ok = await writeBleChunkWithRetry(chunk);
+            const slice = payload.slice(i, i + BLE_CHUNK_BYTES);
+            ok = await writeChunk(slice);
             if (!ok) break;
-            if (i + BLE_CHUNK_BYTES < payload.length) await sleep(BLE_CHUNK_DELAY);
+            if (i + BLE_CHUNK_BYTES < payload.length) await sleep(BLE_INTER_MS);
           }
           if (!ok) break;
-          await sleep(BLE_CHUNK_DELAY);
+          await sleep(BLE_INTER_MS);
         }
 
         state.bleWriting = false;
-        if (state.bleQueue.length && state.connected && state.writeChar) {
-          setTimeout(drainBleQueue, 30);
+        if (state.bleQueue.length && state.connected && state.rxWriteChar) {
+          setTimeout(drainBleQueue, 16);
         }
       }
 
-      function enqueueThrottledSlider(prefix, val, flushNow) {
-        state.sliderPending[prefix] = val;
+      /* Coalesced zero-lag slider sender (B, V, P, W) */
+      function sendSlider(key, val, flushNow) {
+        state.sliderPending[key] = val;
         if (flushNow) {
-          if (state.sliderTimers[prefix]) {
-            clearTimeout(state.sliderTimers[prefix]);
-            state.sliderTimers[prefix] = null;
+          if (state.sliderTimers[key]) {
+            clearTimeout(state.sliderTimers[key]);
+            state.sliderTimers[key] = null;
           }
-          const finalVal = state.sliderPending[prefix];
-          delete state.sliderPending[prefix];
-          enqueueBle(`${prefix} ${finalVal}`, prefix);
+          const finalVal = state.sliderPending[key];
+          delete state.sliderPending[key];
+          enqueueBle(`${key}:${finalVal}`, key);
           return;
         }
-        if (!state.sliderTimers[prefix]) {
-          state.sliderTimers[prefix] = setTimeout(() => {
-            state.sliderTimers[prefix] = null;
-            if (state.sliderPending[prefix] !== undefined) {
-              const v = state.sliderPending[prefix];
-              delete state.sliderPending[prefix];
-              enqueueBle(`${prefix} ${v}`, prefix);
+        if (!state.sliderTimers[key]) {
+          state.sliderTimers[key] = setTimeout(() => {
+            state.sliderTimers[key] = null;
+            if (state.sliderPending[key] !== undefined) {
+              const v = state.sliderPending[key];
+              delete state.sliderPending[key];
+              enqueueBle(`${key}:${v}`, key);
             }
-          }, 65);
+          }, 42);
         }
       }
 
       /* ========================================================================
-         LIVE 2S STREAM & DEMO MODE (INCLUDING LIVE ANIMATED COMPASS)
+         DEMO MODE SIMULATION
          ======================================================================== */
-      function setLive2s(enabled) {
-        state.live2s = !!enabled;
-        el.swLive2s.checked = state.live2s;
-        if (state.liveTimer) { clearInterval(state.liveTimer); state.liveTimer = null; }
-        if (state.live2s) {
-          if (state.connected || state.demo) enqueueBle('/liveon', null);
-          state.liveTimer = setInterval(() => {
-            if (!state.live2s || (!state.connected && !state.demo)) return;
-            if (Date.now() - state.lastPacketAt >= 2500) enqueueBle('/stat', '/stat');
-          }, 2600);
-        } else {
-          if (state.connected || state.demo) enqueueBle('/liveoff', null);
-        }
-      }
-
-      function emitDemoTelemetry() {
-        const temp = 25 + Math.floor(Math.random() * 6);
-        const light = Math.random() < 0.14 ? 0 : (55 + Math.floor(Math.random() * 195));
-        const mic = Math.random() < 0.14 ? 0 : (14 + Math.floor(Math.random() * 190));
+      function emitDemoSnapshot() {
+        const temp = 24 + Math.floor(Math.random() * 7);
+        const light = Math.random() < 0.16 ? 0 : (40 + Math.floor(Math.random() * 215));
+        const mic = Math.random() < 0.16 ? 0 : (10 + Math.floor(Math.random() * 190));
         state.demoSteps += Math.floor(Math.random() * 3) + 1;
-        state.demoHeading = (state.demoHeading + 35 + Math.floor(Math.random() * 40)) % 360;
-        const vcc = (3.2810 + Math.random() * 0.0190).toFixed(4);
-        const cpu = (1.7985 + Math.random() * 0.0045).toFixed(4);
-        const rssi = -45 - Math.floor(Math.random() * 19);
-        parseIncomingLine(`T:${temp},L:${light},M:${mic},S:${state.demoSteps},H:${state.demoHeading},V:${vcc},CPU:${cpu},RSSI:${rssi}`);
+        state.demoHeading = (state.demoHeading + 32 + Math.floor(Math.random() * 44)) % 360;
+        const vccMv = 3278 + Math.floor(Math.random() * 22);
+        const cpuMv = 1797 + Math.floor(Math.random() * 6);
+        parseIncomingLine(`S:${temp},${light},${mic},${state.demoSteps}`);
+        parseIncomingLine(`P:${vccMv},${cpuMv},${state.compassCalibrated ? state.demoHeading : -1}`);
+        updateSignal(-45 - Math.floor(Math.random() * 18), 'Demo Link');
       }
 
       function startDemoMode() {
@@ -4020,11 +4182,10 @@
         el.swDemo.checked = true;
         syncConnectionUI();
         showToast('Demo Mode ON');
-        emitDemoTelemetry();
-        if (!state.live2s) setLive2s(true);
+        emitDemoSnapshot();
         if (state.demoTimer) clearInterval(state.demoTimer);
         state.demoTimer = setInterval(() => {
-          if (state.demo && state.live2s) emitDemoTelemetry();
+          if (state.demo && state.live2s) emitDemoSnapshot();
         }, 2000);
       }
 
@@ -4039,16 +4200,22 @@
 
       function handleDemoCmd(cmd) {
         setTimeout(() => {
-          if (cmd === '/stat' || cmd === '/liveon') emitDemoTelemetry();
-          else if (cmd === '/resetsteps') { state.demoSteps = 0; parseIncomingLine('S:0'); }
-          else if (cmd === '/arm') parseIncomingLine('THEFT:ARMED');
-          else if (cmd === '/siren') parseIncomingLine('ALERT:THEFT!');
-          else if (cmd === '/disarm' || cmd === '/halt' || cmd === '/normal') parseIncomingLine('STOPPED');
-        }, 25);
+          if (cmd === 'S:1') emitDemoSnapshot();
+          else if (cmd === 'Z:0') { state.demoSteps = 0; parseIncomingLine(`S:${state.latestTemp},0,${state.latestMic},0`); }
+          else if (cmd === 'I:0') parseIncomingLine('OK');
+          else if (cmd === 'R:1') parseIncomingLine('ALERT:Board Siren Triggered');
+          else if (cmd === 'K:1') {
+            parseIncomingLine('CAL:START');
+            setTimeout(() => {
+              state.compassCalibrated = true;
+              parseIncomingLine('CAL:OK');
+            }, 3900);
+          }
+        }, 20);
       }
 
       /* ========================================================================
-         VOICE-TO-BIT DICTATION (AUTO-UPPERCASE + INSTANT SEND)
+         VOICE DICTATION (AUTO-UPPERCASE + INSTANT G:<TEXT> SEND)
          ======================================================================== */
       let recognition = null;
       let listening = false;
@@ -4075,18 +4242,18 @@
             showToast('Listening...');
           };
           recognition.onresult = (ev) => {
-            const rawSpoken = ev.results && ev.results[0] && ev.results[0][0] ? ev.results[0][0].transcript : '';
-            const upperSpoken = rawSpoken.trim().toUpperCase();
-            if (upperSpoken) {
-              el.textInput.value = upperSpoken;
+            const raw = ev.results && ev.results[0] && ev.results[0][0] ? ev.results[0][0].transcript : '';
+            const upper = raw.trim().toUpperCase();
+            if (upper) {
+              el.textInput.value = upper;
               clearQuickMsgState(false);
-              startHeroTextPreview(upperSpoken, false, upperSpoken);
-              enqueueBle('/msg ' + upperSpoken, null);
-              showToast('Sent: ' + upperSpoken);
+              startHeroTextPreview(upper, false, upper);
+              enqueueBle('G:' + upper, null);
+              showToast('Sent: ' + upper);
             }
           };
           recognition.onerror = () => {
-            showToast('Voice requires online speech service');
+            showToast('Voice requires speech service');
           };
           recognition.onend = () => {
             listening = false;
@@ -4096,12 +4263,12 @@
         } catch (e) {
           listening = false;
           el.btnVoice.classList.remove('listening');
-          showToast('Could not start voice dictation');
+          showToast('Voice dictation error');
         }
       }
 
       /* ========================================================================
-         FULLSCREEN & SERVICE WORKER REGISTRATION
+         FULLSCREEN & SERVICE WORKER
          ======================================================================== */
       function toggleFullscreen() {
         const isFs = !!(document.fullscreenElement || document.webkitFullscreenElement);
@@ -4127,137 +4294,169 @@
       }
 
       /* ========================================================================
-         EVENT BINDINGS
+         EVENT BINDINGS (100% EXACT 1-TO-1 PROTOCOL MAPPING)
          ======================================================================== */
       function bindEvents() {
         document.addEventListener('click', () => {
           if (state.keepAlive) unlockKeepAliveAudio();
         }, { once: true, passive: true });
 
-        // 5 Color Themes
+        // 5 Themes
         document.querySelectorAll('[data-set-theme]').forEach((b) => {
           b.addEventListener('click', () => {
-            vibrateNow(18);
+            vibrateNow(16);
             applyTheme(b.dataset.setTheme, true);
           });
         });
 
-        // Normal vs Nothing Letters Toggle
+        // Letter Style Toggle (Normal vs Nothing)
         document.querySelectorAll('[data-set-font]').forEach((b) => {
           b.addEventListener('click', () => {
-            vibrateNow(18);
+            vibrateNow(16);
             applyFont(b.dataset.setFont, true);
           });
         });
 
-        // Matrix Style Toggle (Cyan + Full Black vs Nothing B&W)
+        // Matrix Style Toggle (Cyan vs Nothing B&W)
         document.querySelectorAll('[data-set-matrix]').forEach((b) => {
           b.addEventListener('click', () => {
-            vibrateNow(18);
+            vibrateNow(16);
             applyMatrixStyle(b.dataset.setMatrix, true);
           });
         });
 
-        // Connection Bar
+        // Hero Connection Bar
         el.btnConnect.addEventListener('click', () => { vibrateNow(18); connectBLE(false); });
         el.btnScanAll.addEventListener('click', () => { vibrateNow(18); connectBLE(true); });
-        el.btnFullscreen.addEventListener('click', () => { vibrateNow(18); toggleFullscreen(); });
+        el.btnFullscreen.addEventListener('click', () => { vibrateNow(16); toggleFullscreen(); });
 
-        // Alert Banner
-        el.btnSilenceBanner.addEventListener('click', () => { vibrateNow(18); MobileAlarm.stop(true); });
+        // Hero Quick Action Buttons
+        el.btnHeroNormal.addEventListener('click', () => { vibrateNow([18, 28, 18]); triggerNormal(); });
+        el.btnHeroTemp.addEventListener('click', () => { vibrateNow([18, 28, 18]); triggerShowTemp(); });
+        el.btnHeroStop.addEventListener('click', () => { vibrateNow([30, 35, 30]); triggerStopAll(); });
+
+        // Alert Banner Buttons
+        el.btnSilenceBanner.addEventListener('click', () => { vibrateNow(16); MobileAlarm.stop(true); });
         el.btnDisarmBanner.addEventListener('click', () => {
           vibrateNow([20, 30, 20]);
           MobileAlarm.stop(true);
           setArmedUI(false);
-          enqueueBle('/disarm', null);
+          enqueueBle('R:0', null);
         });
 
-        // 3 Hero Quick Action Buttons
-        el.btnHeroNormal.addEventListener('click', () => { vibrateNow([20, 30, 20]); returnToNormal(true); });
-        el.btnHeroTemp.addEventListener('click', () => { vibrateNow([20, 30, 20]); triggerShowTemp(); });
-        el.btnHeroStop.addEventListener('click', () => { vibrateNow([30, 35, 30]); triggerStopAll(); });
-
-        // 64-Icon Grid Controls
+        // 64-Icon Grid Expand & Play/Pause
         el.btnGridExpand.addEventListener('click', () => {
-          vibrateNow(18);
-          const expanded = el.animGridWrap.classList.toggle('expanded');
-          el.btnGridExpand.textContent = expanded ? 'Compact' : 'Expand';
-          if (expanded) paintTiles(true);
+          vibrateNow(16);
+          state.gridExpanded = !state.gridExpanded;
+          el.animGrid.classList.toggle('expanded', state.gridExpanded);
+          el.btnGridExpand.textContent = state.gridExpanded ? 'Collapse' : 'Expand';
+          if (state.gridExpanded) paintVisibleTiles(true);
         });
 
-        el.chkAnimateGrid.addEventListener('change', () => {
-          vibrateNow(18);
-          state.animateGrid = el.chkAnimateGrid.checked;
-          paintTiles(true);
+        el.btnGridPlay.addEventListener('click', () => {
+          vibrateNow(16);
+          state.animateGrid = !state.animateGrid;
+          el.btnGridPlay.textContent = state.animateGrid ? 'Pause' : 'Play';
+          el.btnGridPlay.classList.toggle('accent', state.animateGrid);
+          paintVisibleTiles(false);
         });
 
-        // Display Modes (12 modes including Compass /m 12)
-        document.querySelectorAll('[data-mode]').forEach((b) => {
+        // Animation Tempo Slider (1..10 -> P:<val>)
+        let lastTempoNotch = state.tempo;
+        el.rngTempo.addEventListener('input', () => {
+          const v = parseInt(el.rngTempo.value, 10);
+          if (v !== lastTempoNotch) { lastTempoNotch = v; vibrateNow(10); }
+          state.tempo = v;
+          el.badgeTempo.textContent = `${v} · ${TEMPO_LABELS[v] || 'Normal'}`;
+          sendSlider('P', v, false);
+        });
+        el.rngTempo.addEventListener('change', () => {
+          const v = parseInt(el.rngTempo.value, 10);
+          state.tempo = v;
+          sendSlider('P', v, true);
+        });
+
+        // 12 Exact Display Modes (M:0 .. M:11)
+        document.querySelectorAll('[data-mode-id]').forEach((b) => {
           b.addEventListener('click', () => {
-            vibrateNow([20, 30, 20]);
-            activateDisplayMode(b.dataset.mode, b.dataset.cmd);
+            vibrateNow([18, 25, 18]);
+            activateDisplayMode(Number(b.dataset.modeId), true);
           });
         });
 
-        // Board Compass shortcut inside Live Compass screen
+        // Compass Card: Manual Calibrate (K:1) + Board Compass (M:11) + Cancel Gyro
+        el.btnCalibrate.addEventListener('click', () => {
+          vibrateNow([22, 32, 22]);
+          startGyroCalibration(true);
+        });
+
         el.btnBoardCompass.addEventListener('click', () => {
-          vibrateNow([20, 30, 20]);
-          activateDisplayMode('Compass', '/m 12');
-          enqueueBle('/stat', '/stat');
+          vibrateNow([18, 25, 18]);
+          activateDisplayMode(11, true);
+          enqueueBle('S:1', 'S');
           showToast('Board Compass Active');
         });
 
-        // Live Sensors Controls
+        el.btnCancelGyro.addEventListener('click', () => {
+          vibrateNow(16);
+          cancelGyroCalibration();
+        });
+
+        // Live Sensors Section
         el.btnRefresh.addEventListener('click', () => {
-          vibrateNow(18);
-          enqueueBle('/stat', '/stat');
-          showToast('Refreshing sensors & compass...');
+          vibrateNow(16);
+          enqueueBle('S:1', 'S');
+          showToast('Refreshing sensors...');
         });
 
         el.swLive2s.addEventListener('change', () => {
-          vibrateNow(18);
-          setLive2s(el.swLive2s.checked);
+          vibrateNow(16);
+          state.live2s = el.swLive2s.checked;
+          enqueueBle(state.live2s ? 'L:1' : 'L:0', 'L');
+          showToast(state.live2s ? 'Live 2s Updates ON' : 'Live 2s Updates OFF');
         });
 
         el.swKeepAlive.addEventListener('change', () => {
-          vibrateNow(18);
+          vibrateNow(16);
           setKeepAlive(el.swKeepAlive.checked, true);
         });
 
         el.swDemo.addEventListener('change', () => {
-          vibrateNow([20, 30, 20]);
+          vibrateNow([18, 25, 18]);
           if (el.swDemo.checked) startDemoMode();
           else stopDemoMode();
         });
 
         el.btnStepReset.addEventListener('click', () => {
-          vibrateNow(18);
+          vibrateNow(16);
           state.demoSteps = 0;
           updateSteps(0);
-          enqueueBle('/resetsteps', null);
+          enqueueBle('Z:0', null);
           showToast('Steps Reset');
         });
 
-        // 5 Controls & Switches (exact protocol: /led 1|0, /flip 1|0, /sound 1|0)
+        // Controls & Switches Section
         el.swPower.addEventListener('change', () => {
-          vibrateNow(18);
+          vibrateNow(16);
           state.ledPower = el.swPower.checked;
-          drawHeroMatrix(performance.now());
-          enqueueBle(state.ledPower ? '/led 1' : '/led 0', null);
+          drawHeroBoard(performance.now());
+          enqueueBle(state.ledPower ? 'D:1' : 'D:0', 'D');
         });
 
         el.swGyro.addEventListener('change', () => {
-          vibrateNow(18);
-          enqueueBle(el.swGyro.checked ? '/flip 1' : '/flip 0', null);
+          vibrateNow(16);
+          state.autoFlip = el.swGyro.checked;
+          enqueueBle(state.autoFlip ? 'F:1' : 'F:0', 'F');
         });
 
         el.swSound.addEventListener('change', () => {
-          vibrateNow(18);
-          enqueueBle(el.swSound.checked ? '/sound 1' : '/sound 0', null);
+          vibrateNow(16);
+          state.boardSound = el.swSound.checked;
+          enqueueBle(state.boardSound ? 'O:1' : 'O:0', 'O');
         });
 
         el.swPhoneAuto.addEventListener('change', () => {
-          vibrateNow(18);
+          vibrateNow(16);
           state.phoneAuto = el.swPhoneAuto.checked;
           if (!state.phoneAuto) MobileAlarm.stop(true);
         });
@@ -4265,28 +4464,14 @@
         el.swVibe.addEventListener('change', () => {
           state.haptics = el.swVibe.checked;
           if (state.haptics) {
-            vibrateNow([25, 40, 25]);
-            showToast('Vibration ON');
+            vibrateNow([22, 35, 22]);
+            showToast('Phone Vibration ON');
           } else {
-            showToast('Vibration OFF');
+            showToast('Phone Vibration OFF');
           }
         });
 
-        // 3 Coalesced Sliders: Animation Tempo, LED Brightness, Speaker Volume
-        let lastTempoNotch = state.tempo;
-        el.rngTempo.addEventListener('input', () => {
-          const v = parseInt(el.rngTempo.value, 10);
-          if (v !== lastTempoNotch) { lastTempoNotch = v; vibrateNow(10); }
-          state.tempo = v;
-          el.badgeTempo.textContent = `${v} · ${TEMPO_LABELS[v] || 'Normal'}`;
-          enqueueThrottledSlider('/tempo', v, false);
-        });
-        el.rngTempo.addEventListener('change', () => {
-          const v = parseInt(el.rngTempo.value, 10);
-          state.tempo = v;
-          enqueueThrottledSlider('/tempo', v, true);
-        });
-
+        // LED Brightness Slider (0..255 -> B:<val>)
         let lastBrtNotch = Math.floor(state.brightness / 16);
         el.rngBrt.addEventListener('input', () => {
           const v = parseInt(el.rngBrt.value, 10);
@@ -4294,15 +4479,16 @@
           if (notch !== lastBrtNotch) { lastBrtNotch = notch; vibrateNow(10); }
           state.brightness = v;
           el.badgeBrt.textContent = v;
-          drawHeroMatrix(performance.now());
-          enqueueThrottledSlider('/bri', v, false);
+          drawHeroBoard(performance.now());
+          sendSlider('B', v, false);
         });
         el.rngBrt.addEventListener('change', () => {
           const v = parseInt(el.rngBrt.value, 10);
           state.brightness = v;
-          enqueueThrottledSlider('/bri', v, true);
+          sendSlider('B', v, true);
         });
 
+        // Speaker Volume Slider (0..255 -> V:<val>)
         let lastVolNotch = Math.floor(state.volume / 16);
         el.rngVol.addEventListener('input', () => {
           const v = parseInt(el.rngVol.value, 10);
@@ -4310,12 +4496,12 @@
           if (notch !== lastVolNotch) { lastVolNotch = notch; vibrateNow(10); }
           state.volume = v;
           el.badgeVol.textContent = v;
-          enqueueThrottledSlider('/vol', v, false);
+          sendSlider('V', v, false);
         });
         el.rngVol.addEventListener('change', () => {
           const v = parseInt(el.rngVol.value, 10);
           state.volume = v;
-          enqueueThrottledSlider('/vol', v, true);
+          sendSlider('V', v, true);
         });
 
         // Messenger: Force UPPERCASE live while typing
@@ -4328,54 +4514,54 @@
           }
         });
 
-        el.btnVoice.addEventListener('click', () => { vibrateNow(18); startVoiceDictation(); });
+        el.btnVoice.addEventListener('click', () => { vibrateNow(16); startVoiceDictation(); });
 
         el.textForm.addEventListener('submit', (e) => {
           e.preventDefault();
-          const upperMsg = el.textInput.value.trim().toUpperCase();
-          if (!upperMsg) return;
-          vibrateNow([20, 30, 20]);
+          const upper = el.textInput.value.trim().toUpperCase();
+          if (!upper) return;
+          vibrateNow([18, 28, 18]);
           clearQuickMsgState(false);
-          startHeroTextPreview(upperMsg, false, upperMsg);
-          enqueueBle('/msg ' + upperMsg, null);
+          startHeroTextPreview(upper, false, upper);
+          enqueueBle('G:' + upper, null);
           el.textInput.value = '';
           showToast('Message Sent');
         });
 
-        // Text Style Toggle (Slide Scroll vs Flash Direct)
+        // Text Style Toggle (Slide Scroll C:1 vs Flash Direct C:0)
         document.querySelectorAll('[data-txt-style]').forEach((b) => {
           b.addEventListener('click', () => {
-            vibrateNow([20, 30, 20]);
+            vibrateNow([16, 24, 16]);
             const s = b.dataset.txtStyle;
             state.textStyle = s;
             document.querySelectorAll('[data-txt-style]').forEach((x) => x.classList.toggle('active', x === b));
             el.txtStyleBadge.textContent = s === 'slide' ? 'Slide Scroll' : 'Flash Direct';
-            enqueueBle(s === 'slide' ? '/scrollon' : '/scrolloff', null);
+            enqueueBle(s === 'slide' ? 'C:1' : 'C:0', 'C');
             if (state.activeQuickId > 0) {
-              startHeroTextPreview(state.activeQuickText, true, state.activeQuickText);
+              startHeroTextPreview(state.activeQuickText, true, `Msg ${state.activeQuickId} Loop`);
             }
           });
         });
 
-        // Letter Slide Speed Slider (1..10)
+        // Letter Slide Speed Slider (1..10 -> W:<val>)
         let lastSpdNotch = state.slideSpeed;
         el.rngSpeed.addEventListener('input', () => {
           const v = parseInt(el.rngSpeed.value, 10);
           if (v !== lastSpdNotch) { lastSpdNotch = v; vibrateNow(10); }
           state.slideSpeed = v;
           el.badgeSpeed.textContent = `${v} · ${SPEED_LABELS[v] || 'Normal'}`;
-          enqueueThrottledSlider('/spd', v, false);
+          sendSlider('W', v, false);
         });
         el.rngSpeed.addEventListener('change', () => {
           const v = parseInt(el.rngSpeed.value, 10);
           state.slideSpeed = v;
-          enqueueThrottledSlider('/spd', v, true);
+          sendSlider('W', v, true);
         });
 
-        // 3 Looping Quick Message Toggle Buttons
+        // 3 Looping Quick Message Toggle Buttons (Q:1 / Q:2 / Q:3 / Q:0)
         document.querySelectorAll('.quick-msg-btn').forEach((btn) => {
           btn.addEventListener('click', () => {
-            vibrateNow([20, 30, 20]);
+            vibrateNow([18, 28, 18]);
             const id = parseInt(btn.dataset.quickId, 10);
             const txt = btn.dataset.quickText;
 
@@ -4384,116 +4570,124 @@
               clearTextPreview();
               state.halted = false;
               state.lockedAnim = -1;
-              state.activeMode = 'Auto Loop';
+              state.activeModeId = 0;
+              state.activeModeName = 'Auto Loop';
               highlightLockedTile();
-              document.querySelectorAll('[data-mode]').forEach((m) => {
-                m.classList.toggle('active', m.dataset.mode === 'Auto Loop');
-              });
+              highlightModeButton(0);
               el.modeBadge.textContent = 'Auto Loop';
               el.modeBadge.className = 'badge accent';
               setHeroStatus('Auto Loop', false);
-              enqueueBle(`/msg${id}off`, null);
+              syncConnectionUI();
+              enqueueBle('Q:0', null);
               showToast('Message Loop Stopped');
               return;
             }
 
             clearQuickMsgState(false);
+            cancelGyroCalibration();
             state.halted = false;
             state.lockedAnim = -1;
             highlightLockedTile();
-            clearActiveModeButtons();
+            highlightModeButton(-1);
             state.activeQuickId = id;
             state.activeQuickText = txt;
             btn.classList.add('active');
             const tag = btn.querySelector('.qm-tag');
             if (tag) tag.textContent = 'Looping • Stop';
-            el.modeBadge.textContent = `Message ${id}`;
+            el.modeBadge.textContent = `Msg ${id} Loop`;
             el.modeBadge.className = 'badge accent';
-            startHeroTextPreview(txt, true, txt);
-            enqueueBle(`/msg${id}on`, null);
+            startHeroTextPreview(txt, true, `Msg ${id} Loop`);
+            syncConnectionUI();
+            enqueueBle('Q:' + id, null);
             showToast(`Looping Message ${id}`);
           });
         });
 
-        // Security Action Buttons
-        document.querySelectorAll('[data-sec-cmd]').forEach((b) => {
-          b.addEventListener('click', () => {
-            vibrateNow([20, 30, 20]);
-            const cmd = b.dataset.secCmd;
-            clearQuickMsgState(false);
-            clearTextPreview();
-            state.halted = false;
-            if (cmd === '/arm') {
-              setArmedUI(true);
-              state.activeMode = 'Theft Guard';
-              setHeroStatus('Theft Guard Armed', false);
-            } else if (cmd === '/clap') {
-              state.activeMode = 'Clap Finder';
-              setHeroStatus('Clap Finder Active', false);
-            } else if (cmd === '/siren') {
-              setHeroStatus('Board Siren Active', true);
-            }
-            enqueueBle(cmd, null);
-          });
+        // Security Action Buttons (Arm M:9, Board Siren R:1, Clap Find M:7, Disarm All R:0)
+        el.btnArm.addEventListener('click', () => {
+          vibrateNow([20, 30, 20]);
+          activateDisplayMode(9, true);
+          showToast('Theft Guard Armed');
+        });
+
+        el.btnBoardSiren.addEventListener('click', () => {
+          vibrateNow([25, 30, 25]);
+          clearQuickMsgState(false);
+          clearTextPreview();
+          state.halted = false;
+          setHeroStatus('Board Siren', true);
+          enqueueBle('R:1', null);
+          showToast('Board Siren ON');
+        });
+
+        el.btnClapFind.addEventListener('click', () => {
+          vibrateNow([18, 25, 18]);
+          activateDisplayMode(7, true);
+          showToast('Clap Finder Active');
         });
 
         el.btnDisarmAll.addEventListener('click', () => {
-          vibrateNow([20, 30, 20]);
+          vibrateNow([18, 28, 18]);
           MobileAlarm.stop(true);
           setArmedUI(false);
           clearQuickMsgState(false);
           clearTextPreview();
           state.halted = false;
-          state.activeMode = 'Auto Loop';
+          state.activeModeId = 0;
+          state.activeModeName = 'Auto Loop';
+          highlightModeButton(0);
+          el.modeBadge.textContent = 'Auto Loop';
+          el.modeBadge.className = 'badge accent';
           setHeroStatus('Auto Loop', false);
-          enqueueBle('/disarm', null);
+          syncConnectionUI();
+          enqueueBle('R:0', null);
           showToast('All Disarmed');
         });
 
-        // Board Siren Tone Selector
+        // Board Siren Tone (N:0 Classic, N:1 Pulse, N:2 Max Blast)
         document.querySelectorAll('[data-tone]').forEach((b) => {
           b.addEventListener('click', () => {
-            vibrateNow(18);
+            vibrateNow(16);
+            state.boardTone = Number(b.dataset.tone);
             document.querySelectorAll('[data-tone]').forEach((x) => x.classList.toggle('active', x === b));
-            enqueueBle('/tone ' + b.dataset.tone, null);
-            showToast('Tone: ' + b.textContent.trim());
+            enqueueBle('N:' + state.boardTone, 'N');
+            showToast('Siren Tone: ' + b.textContent.trim());
           });
         });
 
         // 8-Mode Mobile Alarm Engine
         document.querySelectorAll('[data-alarm-mode]').forEach((b) => {
           b.addEventListener('click', () => {
-            vibrateNow(18);
+            vibrateNow(16);
             state.alarmMode = b.dataset.alarmMode;
             document.querySelectorAll('[data-alarm-mode]').forEach((x) => x.classList.toggle('active', x === b));
-            el.alarmModeBadge.textContent = ALARM_MODES[state.alarmMode] || 'Alarm';
+            el.alarmModeBadge.textContent = ALARM_MODES[state.alarmMode] || 'Siren';
             if (MobileAlarm.active) MobileAlarm.trigger(el.alertReason.textContent, true);
           });
         });
 
-        let lastAlarmVolNotch = 9;
+        let lastAlarmNotch = 9;
         el.rngAlarmVol.addEventListener('input', () => {
           const pct = parseInt(el.rngAlarmVol.value, 10);
           const notch = Math.floor(pct / 10);
-          if (notch !== lastAlarmVolNotch) { lastAlarmVolNotch = notch; vibrateNow(10); }
+          if (notch !== lastAlarmNotch) { lastAlarmNotch = notch; vibrateNow(10); }
           el.badgeAlarmVol.textContent = pct + '%';
           MobileAlarm.setVolume(pct / 100);
         });
 
         el.btnTestAlarm.addEventListener('click', () => {
           vibrateNow([25, 35, 25]);
-          MobileAlarm.trigger('Test • ' + (ALARM_MODES[state.alarmMode] || 'Alarm'), true);
+          MobileAlarm.trigger('Test • ' + (ALARM_MODES[state.alarmMode] || 'Siren'), true);
         });
 
         el.btnSilence.addEventListener('click', () => {
-          vibrateNow(18);
+          vibrateNow(16);
           MobileAlarm.stop(true);
         });
 
-        // Re-scale HiDPI canvases cleanly on orientation change
         window.addEventListener('resize', () => {
-          initHiDpiCanvases();
-          drawHeroMatrix(performance.now());
+          initCanvases();
+          drawHeroBoard(performance.now());
           drawCompassDial();
         });
       }
@@ -4501,16 +4695,16 @@
       /* ========================================================================
          BOOT SEQUENCE
          ======================================================================== */
-      initHiDpiCanvases();
+      initCanvases();
       buildAnimGrid();
 
       let savedTheme = 'white-yellow';
       let savedFont = 'normal';
       let savedMatrix = 'cyan';
       try {
-        savedTheme = localStorage.getItem('mb_keychain_theme_v5') || 'white-yellow';
-        savedFont = localStorage.getItem('mb_keychain_font_v5') || (savedTheme === 'nothing-os' ? 'nothing' : 'normal');
-        savedMatrix = localStorage.getItem('mb_keychain_matrix_v5') || (savedTheme === 'nothing-os' ? 'nothing-bw' : 'cyan');
+        savedTheme = localStorage.getItem('mb_kc_theme_v6') || 'white-yellow';
+        savedFont = localStorage.getItem('mb_kc_font_v6') || (savedTheme === 'nothing-os' ? 'nothing' : 'normal');
+        savedMatrix = localStorage.getItem('mb_kc_matrix_v6') || (savedTheme === 'nothing-os' ? 'nothing-bw' : 'cyan');
       } catch (e) {}
 
       applyTheme(savedTheme, false);
