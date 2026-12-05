@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="white-yellow" data-font="normal" data-matrix="cyan">
+<html lang="en" data-theme="gold-white" data-font="normal" data-matrix="cyan">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
@@ -13,40 +13,45 @@
     /* ==========================================================================
        MICRO:BIT KEYCHAIN — BY OM PRAKASH
        100% Offline Single-File PWA · Zero External CDNs · 4K HiDPI 120fps
-       5 Themes: White & Yellow | Lime & Black | Nothing OS | Cyan & Black | Ivory & Coral
+       5 Saved Luxury Themes:
+         1. Gold & White   (#FFFFFF / #FFD600 / #111111)
+         2. Neon Lime      (#7CFF00 / #0A0A0A)
+         3. Nothing OS     (#000000 / #FFFFFF / #D71921 / dotted borders)
+         4. Cyan & Black   (#00E5FF / #000000)
+         5. Ivory & Coral  (#FFF6EE / #FF4D2D / #181412)
        ========================================================================== */
 
-    /* 1. WHITE & YELLOW (DEFAULT) */
+    /* 1. GOLD & WHITE */
     :root,
-    [data-theme="white-yellow"] {
-      --bg: #FAFAFA;
-      --bg-pattern: radial-gradient(circle at 14% -4%, rgba(255, 212, 0, 0.24) 0%, transparent 46%),
-                    radial-gradient(circle at 88% 8%, rgba(255, 212, 0, 0.14) 0%, transparent 42%);
+    [data-theme="gold-white"] {
+      --bg: #FFFFFF;
+      --bg-pattern: radial-gradient(circle at 12% -5%, rgba(255, 214, 0, 0.28) 0%, transparent 48%),
+                    radial-gradient(circle at 88% 8%, rgba(255, 214, 0, 0.16) 0%, transparent 44%);
       --card: #FFFFFF;
-      --surface: #F7F5EC;
-      --border: rgba(17, 17, 17, 0.14);
-      --border-strong: rgba(17, 17, 17, 0.30);
+      --surface: #FBF8E9;
+      --border: rgba(17, 17, 17, 0.16);
+      --border-strong: rgba(17, 17, 17, 0.34);
       --border-style: solid;
       --border-w: 1.5px;
-      --accent: #FFD400;
-      --accent-soft: rgba(255, 212, 0, 0.22);
-      --accent-glow: rgba(230, 184, 0, 0.35);
+      --accent: #FFD600;
+      --accent-soft: rgba(255, 214, 0, 0.24);
+      --accent-glow: rgba(214, 174, 0, 0.36);
       --accent-ink: #111111;
       --text: #111111;
-      --text-dim: #2E2E34;
-      --text-muted: #666670;
-      --ok: #059669;
-      --ok-soft: rgba(5, 150, 105, 0.13);
-      --warn: #D97706;
-      --warn-soft: rgba(217, 119, 6, 0.14);
+      --text-dim: #27272A;
+      --text-muted: #5C5C66;
+      --ok: #047857;
+      --ok-soft: rgba(4, 120, 87, 0.13);
+      --warn: #B45309;
+      --warn-soft: rgba(180, 83, 9, 0.14);
       --danger: #D71921;
       --danger-soft: rgba(215, 25, 33, 0.12);
-      --track: rgba(17, 17, 17, 0.12);
-      --switch-off: #E2DFD0;
+      --track: rgba(17, 17, 17, 0.14);
+      --switch-off: #E5E0CC;
       --switch-knob: #FFFFFF;
       --shadow: 0 8px 24px rgba(17, 17, 17, 0.06), 0 1px 2px rgba(17, 17, 17, 0.04);
       --compass-bg: #FFFFFF;
-      --compass-ring: rgba(17, 17, 17, 0.18);
+      --compass-ring: rgba(17, 17, 17, 0.20);
       --compass-tick: rgba(17, 17, 17, 0.34);
       --compass-major: #111111;
       --compass-label: #111111;
@@ -54,83 +59,83 @@
       --compass-north: #D71921;
     }
 
-    /* 2. LIME & BLACK */
-    [data-theme="lime-black"] {
-      --bg: #8CFF00;
-      --bg-pattern: radial-gradient(circle at 20% -6%, rgba(255, 255, 255, 0.26) 0%, transparent 45%);
-      --card: #9EFF00;
-      --surface: #8CFF00;
-      --border: #0B0B0B;
-      --border-strong: #0B0B0B;
+    /* 2. NEON LIME */
+    [data-theme="neon-lime"] {
+      --bg: #7CFF00;
+      --bg-pattern: radial-gradient(circle at 18% -6%, rgba(255, 255, 255, 0.28) 0%, transparent 45%);
+      --card: #8EFF24;
+      --surface: #7CFF00;
+      --border: #0A0A0A;
+      --border-strong: #0A0A0A;
       --border-style: solid;
       --border-w: 2px;
-      --accent: #0B0B0B;
-      --accent-soft: rgba(11, 11, 11, 0.12);
-      --accent-glow: rgba(11, 11, 11, 0.24);
-      --accent-ink: #9EFF00;
-      --text: #0B0B0B;
-      --text-dim: #111111;
-      --text-muted: #1E3104;
-      --ok: #0B0B0B;
-      --ok-soft: rgba(11, 11, 11, 0.13);
+      --accent: #0A0A0A;
+      --accent-soft: rgba(10, 10, 10, 0.12);
+      --accent-glow: rgba(10, 10, 10, 0.25);
+      --accent-ink: #7CFF00;
+      --text: #0A0A0A;
+      --text-dim: #0A0A0A;
+      --text-muted: #183000;
+      --ok: #0A0A0A;
+      --ok-soft: rgba(10, 10, 10, 0.14);
       --warn: #7C2D12;
-      --warn-soft: rgba(124, 45, 18, 0.16);
+      --warn-soft: rgba(124, 45, 18, 0.18);
       --danger: #C81018;
-      --danger-soft: rgba(200, 16, 24, 0.16);
-      --track: rgba(11, 11, 11, 0.22);
-      --switch-off: rgba(11, 11, 11, 0.24);
-      --switch-knob: #9EFF00;
-      --shadow: 0 3px 0 #0B0B0B;
-      --compass-bg: #8CFF00;
-      --compass-ring: #0B0B0B;
-      --compass-tick: rgba(11, 11, 11, 0.45);
-      --compass-major: #0B0B0B;
-      --compass-label: #0B0B0B;
-      --compass-tail: #0B0B0B;
+      --danger-soft: rgba(200, 16, 24, 0.18);
+      --track: rgba(10, 10, 10, 0.24);
+      --switch-off: rgba(10, 10, 10, 0.26);
+      --switch-knob: #7CFF00;
+      --shadow: 0 3px 0 #0A0A0A;
+      --compass-bg: #7CFF00;
+      --compass-ring: #0A0A0A;
+      --compass-tick: rgba(10, 10, 10, 0.44);
+      --compass-major: #0A0A0A;
+      --compass-label: #0A0A0A;
+      --compass-tail: #0A0A0A;
       --compass-north: #D71921;
     }
 
-    /* 3. NOTHING OS (MONOCHROME + #D71921 NOTHING RED + DOTTED BORDERS) */
+    /* 3. NOTHING OS */
     [data-theme="nothing-os"] {
       --bg: #000000;
-      --bg-pattern: radial-gradient(rgba(255, 255, 255, 0.085) 1px, transparent 1px);
-      --card: #0E0E0E;
-      --surface: #161616;
-      --border: #333333;
-      --border-strong: #585858;
+      --bg-pattern: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px);
+      --card: #0A0A0A;
+      --surface: #141414;
+      --border: #3B3B3F;
+      --border-strong: #686870;
       --border-style: dotted;
       --border-w: 1.5px;
-      --accent: #FFFFFF;
-      --accent-soft: rgba(255, 255, 255, 0.10);
-      --accent-glow: rgba(255, 255, 255, 0.20);
-      --accent-ink: #000000;
+      --accent: #D71921;
+      --accent-soft: rgba(215, 25, 33, 0.20);
+      --accent-glow: rgba(215, 25, 33, 0.40);
+      --accent-ink: #FFFFFF;
       --text: #FFFFFF;
-      --text-dim: #E5E5E5;
-      --text-muted: #92929A;
+      --text-dim: #E4E4E7;
+      --text-muted: #9C9CA6;
       --ok: #FFFFFF;
       --ok-soft: rgba(255, 255, 255, 0.12);
       --warn: #D71921;
-      --warn-soft: rgba(215, 25, 33, 0.20);
+      --warn-soft: rgba(215, 25, 33, 0.22);
       --danger: #D71921;
-      --danger-soft: rgba(215, 25, 33, 0.22);
-      --track: #262626;
-      --switch-off: #2A2A2A;
+      --danger-soft: rgba(215, 25, 33, 0.24);
+      --track: #27272A;
+      --switch-off: #2C2C32;
       --switch-knob: #FFFFFF;
       --shadow: none;
       --compass-bg: #050505;
-      --compass-ring: #3A3A3A;
-      --compass-tick: #4A4A4A;
+      --compass-ring: #424247;
+      --compass-tick: #52525B;
       --compass-major: #FFFFFF;
       --compass-label: #FFFFFF;
-      --compass-tail: #737373;
+      --compass-tail: #71717A;
       --compass-north: #D71921;
     }
 
     /* 4. CYAN & BLACK */
     [data-theme="cyan-black"] {
       --bg: #00E5FF;
-      --bg-pattern: radial-gradient(circle at 18% -6%, rgba(255, 255, 255, 0.28) 0%, transparent 46%);
-      --card: #1CEBFF;
+      --bg-pattern: radial-gradient(circle at 18% -6%, rgba(255, 255, 255, 0.30) 0%, transparent 46%);
+      --card: #26ECFF;
       --surface: #00E5FF;
       --border: #000000;
       --border-strong: #000000;
@@ -142,20 +147,20 @@
       --accent-ink: #00E5FF;
       --text: #000000;
       --text-dim: #000000;
-      --text-muted: #062A33;
+      --text-muted: #042E38;
       --ok: #000000;
-      --ok-soft: rgba(0, 0, 0, 0.12);
+      --ok-soft: rgba(0, 0, 0, 0.13);
       --warn: #7C2D12;
-      --warn-soft: rgba(124, 45, 18, 0.16);
+      --warn-soft: rgba(124, 45, 18, 0.18);
       --danger: #C81018;
-      --danger-soft: rgba(200, 16, 24, 0.16);
-      --track: rgba(0, 0, 0, 0.22);
-      --switch-off: rgba(0, 0, 0, 0.24);
+      --danger-soft: rgba(200, 16, 24, 0.18);
+      --track: rgba(0, 0, 0, 0.24);
+      --switch-off: rgba(0, 0, 0, 0.26);
       --switch-knob: #00E5FF;
       --shadow: 0 3px 0 #000000;
       --compass-bg: #00E5FF;
       --compass-ring: #000000;
-      --compass-tick: rgba(0, 0, 0, 0.42);
+      --compass-tick: rgba(0, 0, 0, 0.44);
       --compass-major: #000000;
       --compass-label: #000000;
       --compass-tail: #000000;
@@ -165,58 +170,54 @@
     /* 5. IVORY & CORAL */
     [data-theme="ivory-coral"] {
       --bg: #FFF6EE;
-      --bg-pattern: radial-gradient(circle at 18% -5%, rgba(255, 85, 51, 0.18) 0%, transparent 46%),
-                    radial-gradient(circle at 86% 8%, rgba(255, 150, 118, 0.16) 0%, transparent 44%);
+      --bg-pattern: radial-gradient(circle at 14% -5%, rgba(255, 77, 45, 0.16) 0%, transparent 48%),
+                    radial-gradient(circle at 86% 8%, rgba(255, 145, 110, 0.14) 0%, transparent 45%);
       --card: #FFFFFF;
-      --surface: #FFF0E3;
-      --border: rgba(26, 20, 18, 0.14);
-      --border-strong: rgba(26, 20, 18, 0.28);
+      --surface: #F7ECE2;
+      --border: rgba(24, 20, 18, 0.15);
+      --border-strong: rgba(24, 20, 18, 0.32);
       --border-style: solid;
       --border-w: 1.5px;
-      --accent: #FF5533;
-      --accent-soft: rgba(255, 85, 51, 0.14);
-      --accent-glow: rgba(255, 85, 51, 0.34);
+      --accent: #FF4D2D;
+      --accent-soft: rgba(255, 77, 45, 0.14);
+      --accent-glow: rgba(255, 77, 45, 0.36);
       --accent-ink: #FFFFFF;
-      --text: #1A1412;
-      --text-dim: #382E2B;
-      --text-muted: #706460;
-      --ok: #059669;
-      --ok-soft: rgba(5, 150, 105, 0.14);
+      --text: #181412;
+      --text-dim: #3A2C27;
+      --text-muted: #705D56;
+      --ok: #047857;
+      --ok-soft: rgba(4, 120, 87, 0.14);
       --warn: #D97706;
       --warn-soft: rgba(217, 119, 6, 0.15);
       --danger: #D71921;
       --danger-soft: rgba(215, 25, 33, 0.12);
-      --track: rgba(26, 20, 18, 0.12);
-      --switch-off: #ECD8C8;
+      --track: rgba(24, 20, 18, 0.13);
+      --switch-off: #E2D3C5;
       --switch-knob: #FFFFFF;
-      --shadow: 0 10px 26px rgba(255, 85, 51, 0.08), 0 1px 2px rgba(26, 20, 18, 0.04);
+      --shadow: 0 10px 26px rgba(24, 20, 18, 0.06), 0 1px 2px rgba(24, 20, 18, 0.04);
       --compass-bg: #FFFBF7;
-      --compass-ring: rgba(26, 20, 18, 0.18);
-      --compass-tick: rgba(26, 20, 18, 0.34);
-      --compass-major: #1A1412;
-      --compass-label: #1A1412;
-      --compass-tail: #5C524E;
-      --compass-north: #FF5533;
+      --compass-ring: rgba(24, 20, 18, 0.20);
+      --compass-tick: rgba(24, 20, 18, 0.34);
+      --compass-major: #181412;
+      --compass-label: #181412;
+      --compass-tail: #63534D;
+      --compass-north: #FF4D2D;
     }
 
-    /* MATRIX COLOR STYLES (DEFAULT: CYAN + FULL BLACK) */
+    /* LED MATRIX COLOR MODES */
     :root,
     [data-matrix="cyan"] {
       --tile-bg: #00E5FF;
       --tile-border: #000000;
-      --matrix-bg: #00E5FF;
       --matrix-led-on: #000000;
       --matrix-led-off: rgba(0, 0, 0, 0.13);
-      --matrix-accent: #000000;
     }
 
     [data-matrix="nothing-bw"] {
       --tile-bg: #000000;
-      --tile-border: #333333;
-      --matrix-bg: #000000;
+      --tile-border: #3B3B3F;
       --matrix-led-on: #FFFFFF;
-      --matrix-led-off: rgba(255, 255, 255, 0.13);
-      --matrix-accent: #D71921;
+      --matrix-led-off: rgba(255, 255, 255, 0.14);
     }
 
     :root {
@@ -255,9 +256,9 @@
       line-height: 1.35;
       padding:
         calc(12px + env(safe-area-inset-top, 0px))
-        calc(13px + env(safe-area-inset-right, 0px))
+        calc(12px + env(safe-area-inset-right, 0px))
         calc(44px + env(safe-area-inset-bottom, 0px))
-        calc(13px + env(safe-area-inset-left, 0px));
+        calc(12px + env(safe-area-inset-left, 0px));
     }
 
     [data-theme="nothing-os"] body {
@@ -265,12 +266,8 @@
       background-size: 16px 16px;
     }
 
-    [data-theme="nothing-os"] .dot {
-      background: #D71921;
-    }
-
     /* ==========================================================================
-       NOTHING OS DOT-MATRIX TYPOGRAPHY (100% OFFLINE CSS PIXEL-GRID SYSTEM)
+       100% OFFLINE NOTHING DOT-MATRIX LETTER STYLE
        ========================================================================== */
     [data-font="nothing"] body,
     [data-font="nothing"] button,
@@ -284,32 +281,27 @@
       font-family: var(--mono);
       font-weight: 900;
       text-transform: uppercase;
-      letter-spacing: 0.1em;
-      -webkit-mask-image: radial-gradient(circle, #000 57%, transparent 63%);
-      mask-image: radial-gradient(circle, #000 57%, transparent 63%);
-      -webkit-mask-size: 2.5px 2.5px;
-      mask-size: 2.5px 2.5px;
+      letter-spacing: 0.11em;
+      -webkit-mask-image: radial-gradient(circle, #000 58%, transparent 64%);
+      mask-image: radial-gradient(circle, #000 58%, transparent 64%);
+      -webkit-mask-size: 2.4px 2.4px;
+      mask-size: 2.4px 2.4px;
       -webkit-mask-repeat: repeat;
       mask-repeat: repeat;
     }
 
     [data-font="nothing"] .hero-title {
-      font-size: 1.32rem;
+      font-size: 1.24rem;
       letter-spacing: 0.09em;
     }
 
     [data-font="nothing"] .compass-cardinal {
-      font-size: 2.15rem;
+      font-size: 2.02rem;
       letter-spacing: 0.12em;
     }
 
-    [data-font="nothing"] .metric-val {
-      font-weight: 900;
-      letter-spacing: 0.05em;
-    }
-
     /* ==========================================================================
-       APP LAYOUT SHELL
+       APP LAYOUT
        ========================================================================== */
     .app {
       width: 100%;
@@ -321,22 +313,21 @@
     }
 
     /* ==========================================================================
-       STICKY ACTIVE SECURITY ALERT BANNER
+       RED PULSING STICKY SECURITY ALERT BANNER
        ========================================================================== */
     .alert-banner {
       display: none;
       position: sticky;
       top: calc(8px + env(safe-area-inset-top, 0px));
-      z-index: 160;
-      background: linear-gradient(135deg, #D71921, #991016);
-      border: 1.5px solid rgba(255, 255, 255, 0.45);
+      z-index: 200;
+      background: linear-gradient(135deg, #D71921, #8B0B11);
+      border: 2px solid rgba(255, 255, 255, 0.65);
       border-radius: var(--r-xl);
-      padding: 13px 15px;
+      padding: 14px 15px;
       color: #FFFFFF;
-      box-shadow: 0 14px 36px rgba(215, 25, 33, 0.48);
+      box-shadow: 0 16px 42px rgba(215, 25, 33, 0.62);
       will-change: transform;
-      transform: translate3d(0, 0, 0);
-      animation: alertPulse 0.65s var(--ease) infinite alternate;
+      animation: alertPulse 0.55s var(--ease) infinite alternate;
     }
 
     .alert-banner.active {
@@ -347,7 +338,7 @@
 
     @keyframes alertPulse {
       from { transform: translate3d(0, 0, 0) scale(1); }
-      to   { transform: translate3d(0, 0, 0) scale(1.012); }
+      to   { transform: translate3d(0, 0, 0) scale(1.015); }
     }
 
     .alert-top {
@@ -359,7 +350,7 @@
     }
 
     .alert-title {
-      font-size: 0.88rem;
+      font-size: 0.94rem;
       font-weight: 900;
       letter-spacing: 0.09em;
       text-transform: uppercase;
@@ -367,35 +358,38 @@
 
     .alert-pill {
       font-size: 0.72rem;
-      font-weight: 800;
+      font-weight: 850;
       padding: 4px 10px;
       border-radius: 999px;
-      background: rgba(0, 0, 0, 0.34);
+      background: rgba(0, 0, 0, 0.38);
+      color: #FFFFFF;
     }
 
     .alert-actions {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1.4fr 1fr;
       gap: 8px;
     }
 
     .btn-alert {
-      min-height: 44px;
+      min-height: 48px;
       border-radius: 13px;
       border: none;
-      font-size: 0.78rem;
-      font-weight: 850;
+      font-size: 0.82rem;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
       cursor: pointer;
       will-change: transform;
       transition: transform 0.12s var(--ease);
     }
 
-    .btn-alert:active { transform: translate3d(0, 0, 0) scale(0.96); }
-    .btn-alert.light { background: #FFFFFF; color: #111111; }
-    .btn-alert.dark { background: rgba(0, 0, 0, 0.48); color: #FFFFFF; border: 1px solid rgba(255, 255, 255, 0.35); }
+    .btn-alert:active { transform: translate3d(0, 0, 0) scale(0.95); }
+    .btn-alert.primary { background: #FFFFFF; color: #111111; }
+    .btn-alert.ghost { background: rgba(0, 0, 0, 0.45); color: #FFFFFF; border: 1.5px solid rgba(255, 255, 255, 0.45); }
 
     /* ==========================================================================
-       TOP BAR: 5 THEMES + NORMAL / NOTHING LETTER STYLE TOGGLE
+       TOP BAR: 5 LUXURY THEMES + LETTER STYLE
        ========================================================================== */
     .top-bar {
       display: flex;
@@ -425,7 +419,7 @@
 
     .theme-label {
       font-size: 0.72rem;
-      font-weight: 850;
+      font-weight: 900;
       letter-spacing: 0.06em;
       text-transform: uppercase;
       color: var(--text);
@@ -442,8 +436,8 @@
     }
 
     .theme-dot {
-      width: 28px;
-      height: 28px;
+      width: 29px;
+      height: 29px;
       border-radius: 999px;
       border: 2px solid var(--border-strong);
       cursor: pointer;
@@ -460,11 +454,11 @@
       box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--text);
     }
 
-    .theme-dot[data-set-theme="white-yellow"] { background: linear-gradient(135deg, #FFFFFF 46%, #FFD400 47%); }
-    .theme-dot[data-set-theme="lime-black"]   { background: linear-gradient(135deg, #8CFF00 48%, #0B0B0B 49%); }
-    .theme-dot[data-set-theme="nothing-os"]   { background: radial-gradient(circle at 72% 28%, #D71921 20%, transparent 22%), linear-gradient(135deg, #000000 50%, #FFFFFF 51%); }
-    .theme-dot[data-set-theme="cyan-black"]   { background: linear-gradient(135deg, #00E5FF 48%, #000000 49%); }
-    .theme-dot[data-set-theme="ivory-coral"]  { background: linear-gradient(135deg, #FFF6EE 46%, #FF5533 47%); }
+    .theme-dot[data-set-theme="gold-white"]  { background: linear-gradient(135deg, #FFFFFF 46%, #FFD600 47%); }
+    .theme-dot[data-set-theme="neon-lime"]   { background: linear-gradient(135deg, #7CFF00 48%, #0A0A0A 49%); }
+    .theme-dot[data-set-theme="nothing-os"]  { background: radial-gradient(circle at 72% 28%, #D71921 20%, transparent 22%), linear-gradient(135deg, #000000 50%, #FFFFFF 51%); }
+    .theme-dot[data-set-theme="cyan-black"]  { background: linear-gradient(135deg, #00E5FF 48%, #000000 49%); }
+    .theme-dot[data-set-theme="ivory-coral"] { background: linear-gradient(135deg, #FFF6EE 46%, #FF4D2D 47%); }
 
     .font-row {
       display: flex;
@@ -515,7 +509,7 @@
     }
 
     /* ==========================================================================
-       CARDS, SECTION HEADERS & BADGES
+       CARDS, HEADERS & BADGES
        ========================================================================== */
     .card {
       background: var(--card);
@@ -524,6 +518,10 @@
       padding: 15px;
       box-shadow: var(--shadow);
       contain: layout style;
+    }
+
+    .card.security-card {
+      border-color: var(--danger);
     }
 
     .card-head {
@@ -597,8 +595,24 @@
       color: var(--danger);
     }
 
+    .tx-tag {
+      font-family: var(--mono);
+      font-size: 0.63rem;
+      font-weight: 900;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: var(--text);
+      color: var(--card);
+      margin-left: 2px;
+      display: none;
+    }
+
+    .tx-tag.show {
+      display: inline-block;
+    }
+
     /* ==========================================================================
-       HERO CARD & 4K HiDPI 120FPS MICRO:BIT BOARD CANVAS
+       HERO CARD & 4K HiDPI 120FPS MICRO:BIT CANVAS
        ========================================================================== */
     .hero-card {
       display: flex;
@@ -638,14 +652,6 @@
       color: var(--text-muted);
     }
 
-    .hero-pills {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-    }
-
     .conn-bar {
       width: 100%;
       display: flex;
@@ -655,7 +661,7 @@
 
     .btn-connect {
       flex: 1;
-      min-height: 44px;
+      min-height: 46px;
       padding: 0 16px;
       border-radius: 999px;
       border: 1.5px solid var(--accent);
@@ -695,11 +701,11 @@
 
     @keyframes blink {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.22; }
+      50% { opacity: 0.2; }
     }
 
     .btn-scan {
-      min-height: 44px;
+      min-height: 46px;
       padding: 0 13px;
       border-radius: 999px;
       border: 1.5px solid var(--border-strong);
@@ -716,8 +722,8 @@
     .btn-scan:active { transform: translate3d(0, 0, 0) scale(0.95); }
 
     .icon-btn {
-      width: 44px;
-      height: 44px;
+      width: 46px;
+      height: 46px;
       border-radius: 999px;
       border: 1.5px solid var(--border-strong);
       background: var(--surface);
@@ -764,15 +770,24 @@
       box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
     }
 
+    .hero-subbar {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
     .now-playing-pill {
       display: inline-flex;
       align-items: center;
       gap: 7px;
-      padding: 5px 14px;
+      padding: 5px 13px;
       border-radius: 999px;
       background: var(--surface);
       border: 1.5px solid var(--border);
-      font-size: 0.74rem;
+      font-size: 0.73rem;
       font-weight: 850;
       color: var(--text);
       max-width: 100%;
@@ -795,11 +810,10 @@
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 8px;
-      margin-top: 2px;
     }
 
     .hero-act-btn {
-      min-height: 44px;
+      min-height: 45px;
       padding: 0 8px;
       border-radius: 999px;
       border: 1.5px solid var(--border-strong);
@@ -829,11 +843,98 @@
       border-color: #D71921;
       color: #FFFFFF;
       letter-spacing: 0.05em;
-      box-shadow: 0 4px 14px rgba(215, 25, 33, 0.36);
+      box-shadow: 0 4px 14px rgba(215, 25, 33, 0.38);
     }
 
     /* ==========================================================================
-       64-ICON LED ANIMATIONS GRID + ANIMATION TEMPO SLIDER
+       PROMINENT SECURITY & SIREN SYSTEM (3 BOARD TONES + 8 MOBILE TONES)
+       ========================================================================== */
+    .btn-disarm-huge {
+      width: 100%;
+      min-height: 54px;
+      margin-top: 9px;
+      padding: 0 16px;
+      border-radius: 15px;
+      border: 2px solid #FF6B70;
+      background: linear-gradient(135deg, #E11D25, #A50C12);
+      color: #FFFFFF;
+      font-size: 0.92rem;
+      font-weight: 900;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 8px 22px rgba(215, 25, 33, 0.42);
+      will-change: transform;
+      transition: transform 0.12s var(--ease);
+    }
+
+    .btn-disarm-huge:active { transform: translate3d(0, 0, 0) scale(0.97); }
+
+    .board-tone-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 7px;
+    }
+
+    .mobile-tone-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 7px;
+    }
+
+    .tone-btn {
+      min-height: 44px;
+      padding: 8px 8px;
+      border-radius: var(--r-md);
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.71rem;
+      font-weight: 850;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 5px;
+      line-height: 1.15;
+      will-change: transform;
+      transition: transform 0.12s var(--ease), background-color 0.14s, border-color 0.14s, color 0.14s;
+    }
+
+    .tone-btn:active { transform: translate3d(0, 0, 0) scale(0.95); }
+    .tone-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+      box-shadow: 0 4px 12px var(--accent-glow);
+    }
+
+    .tone-btn.mobile-active-ring {
+      background: #D71921;
+      border-color: #D71921;
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(215, 25, 33, 0.42);
+    }
+
+    .tone-subhead {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin: 13px 0 7px;
+    }
+
+    .tone-subhead .sub-label {
+      margin: 0;
+    }
+
+    /* ==========================================================================
+       64-ICON LED ANIMATIONS GRID
        ========================================================================== */
     .anim-toolbar {
       display: flex;
@@ -843,8 +944,8 @@
     }
 
     .btn-mini {
-      min-height: 31px;
-      padding: 0 10px;
+      min-height: 32px;
+      padding: 0 11px;
       border-radius: 999px;
       border: 1.5px solid var(--border-strong);
       background: var(--surface);
@@ -866,12 +967,6 @@
       background: var(--accent);
       border-color: var(--accent);
       color: var(--accent-ink);
-    }
-
-    .btn-mini.danger {
-      background: var(--danger);
-      border-color: var(--danger);
-      color: #FFFFFF;
     }
 
     .anim-grid {
@@ -914,11 +1009,24 @@
     }
 
     /* ==========================================================================
-       LIVE COMPASS & INTERACTIVE MANUAL GYRO CALIBRATION OVERLAY
+       LIVE COMPASS CARD & MANUAL DIRECTION SENSOR
        ========================================================================== */
-    .compass-card {
-      position: relative;
-      overflow: hidden;
+    .dir-switch-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 11px 13px;
+      border-radius: var(--r-lg);
+      background: var(--surface);
+      border: 1.5px solid var(--border-strong);
+      margin-bottom: 12px;
+      cursor: pointer;
+    }
+
+    .dir-switch-banner.active {
+      border-color: var(--ok);
+      background: var(--ok-soft);
     }
 
     .compass-body {
@@ -927,7 +1035,10 @@
       gap: 14px;
       align-items: center;
       margin-bottom: 12px;
+      transition: opacity 0.2s var(--ease);
     }
+
+    .compass-body.idle { opacity: 0.72; }
 
     @media (max-width: 365px) {
       .compass-body {
@@ -973,9 +1084,9 @@
       text-overflow: ellipsis;
     }
 
-    .compass-cardinal.uncal {
-      font-size: 1.2rem;
-      color: var(--warn);
+    .compass-cardinal.off-state {
+      font-size: 1.35rem;
+      color: var(--text-muted);
     }
 
     .compass-deg-row {
@@ -1001,74 +1112,7 @@
       font-size: 0.68rem;
       font-weight: 700;
       color: var(--text-muted);
-      line-height: 1.35;
-    }
-
-    /* Interactive Gyro Calibration Screen Overlay */
-    .gyro-overlay {
-      display: none;
-      position: absolute;
-      inset: 0;
-      z-index: 20;
-      background: var(--card);
-      padding: 16px;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      gap: 10px;
-      animation: fadeSlideIn 0.2s var(--ease);
-    }
-
-    .gyro-overlay.active {
-      display: flex;
-    }
-
-    @keyframes fadeSlideIn {
-      from { opacity: 0; transform: translate3d(0, 6px, 0); }
-      to   { opacity: 1; transform: translate3d(0, 0, 0); }
-    }
-
-    .gyro-head {
-      font-size: 0.82rem;
-      font-weight: 900;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--text);
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    #gyroCanvas {
-      width: 118px;
-      height: 118px;
-      display: block;
-    }
-
-    .gyro-instruction {
-      font-size: 0.76rem;
-      font-weight: 800;
-      color: var(--text-dim);
-      max-width: 280px;
-      line-height: 1.35;
-    }
-
-    .gyro-progress-wrap {
-      width: 100%;
-      max-width: 260px;
-      display: flex;
-      flex-direction: column;
-      gap: 5px;
-    }
-
-    .gyro-progress-meta {
-      display: flex;
-      justify-content: space-between;
-      font-family: var(--mono);
-      font-size: 0.68rem;
-      font-weight: 850;
-      color: var(--text-muted);
+      line-height: 1.38;
     }
 
     /* ==========================================================================
@@ -1087,8 +1131,8 @@
     }
 
     .pill-btn {
-      min-height: 44px;
-      padding: 7px 6px;
+      min-height: 45px;
+      padding: 7px 7px;
       border-radius: var(--r-md);
       border: 1.5px solid var(--border);
       background: var(--surface);
@@ -1101,8 +1145,9 @@
       justify-content: center;
       gap: 5px;
       text-align: center;
+      line-height: 1.15;
       will-change: transform;
-      transition: transform 0.12s var(--ease), background-color 0.14s, border-color 0.14s, color 0.14s;
+      transition: transform 0.12s var(--ease), background-color 0.14s, border-color 0.14s, color 0.14s, opacity 0.14s;
     }
 
     .pill-btn:active { transform: translate3d(0, 0, 0) scale(0.95); }
@@ -1130,6 +1175,8 @@
       border-color: var(--ok);
       color: var(--ok);
     }
+
+    .pill-btn.is-disabled { opacity: 0.45; }
 
     /* Smooth Sliding Switches */
     .switch {
@@ -1180,11 +1227,6 @@
 
     .switch input:checked + .switch-track::after {
       transform: translate3d(20px, 0, 0);
-    }
-
-    [data-theme="nothing-os"] .switch input:checked + .switch-track {
-      background: #D71921;
-      border-color: #D71921;
     }
 
     .switch.ok input:checked + .switch-track {
@@ -1242,7 +1284,7 @@
     }
 
     .seg-btn {
-      min-height: 36px;
+      min-height: 37px;
       border: none;
       border-radius: 999px;
       background: transparent;
@@ -1270,137 +1312,7 @@
     }
 
     /* ==========================================================================
-       TELEMETRY METRIC CARDS
-       ========================================================================== */
-    .tele-toolbar {
-      display: flex;
-      flex-direction: column;
-      gap: 9px;
-      margin-bottom: 12px;
-    }
-
-    .tele-top-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .bento-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 9px;
-    }
-
-    .metric-card {
-      background: var(--surface);
-      border: 1.5px solid var(--border);
-      border-radius: var(--r-lg);
-      padding: 11px 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-    }
-
-    .metric-card.full { grid-column: 1 / -1; }
-
-    .metric-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 6px;
-      font-size: 0.64rem;
-      font-weight: 850;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--text-muted);
-    }
-
-    .metric-val {
-      font-family: var(--mono);
-      font-variant-numeric: tabular-nums;
-      font-size: 1.32rem;
-      font-weight: 900;
-      letter-spacing: -0.02em;
-      color: var(--text);
-      display: flex;
-      align-items: baseline;
-      gap: 4px;
-      line-height: 1.1;
-    }
-
-    .metric-val.volt { font-size: 1.12rem; }
-    .metric-unit { font-size: 0.66rem; font-weight: 800; color: var(--text-muted); }
-
-    .bar-track {
-      width: 100%;
-      height: 6px;
-      border-radius: 999px;
-      background: var(--track);
-      overflow: hidden;
-    }
-
-    .bar-fill {
-      width: 100%;
-      height: 100%;
-      border-radius: 999px;
-      background: var(--accent);
-      transform-origin: left center;
-      transform: scaleX(0);
-      will-change: transform;
-    }
-
-    .bar-fill.ok { background: var(--ok); }
-    [data-theme="nothing-os"] .bar-fill { background: #FFFFFF; }
-    [data-theme="nothing-os"] .bar-fill.ok { background: #D71921; }
-
-    .sig-row {
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .sig-stats {
-      display: flex;
-      align-items: baseline;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .sig-sub {
-      font-family: var(--mono);
-      font-size: 0.76rem;
-      font-weight: 850;
-      color: var(--text-dim);
-    }
-
-    .sig-bars {
-      display: flex;
-      align-items: flex-end;
-      gap: 4px;
-      height: 24px;
-    }
-
-    .sig-bar {
-      width: 6px;
-      border-radius: 999px;
-      background: var(--track);
-      transition: background-color 0.2s var(--ease);
-    }
-
-    .sig-bar.b1 { height: 28%; }
-    .sig-bar.b2 { height: 46%; }
-    .sig-bar.b3 { height: 64%; }
-    .sig-bar.b4 { height: 82%; }
-    .sig-bar.b5 { height: 100%; }
-    .sig-bar.lit { background: var(--accent); }
-    [data-theme="nothing-os"] .sig-bar.lit { background: #D71921; }
-
-    /* ==========================================================================
-       SLIDERS, MESSENGER & LOOPING QUICK MESSAGES
+       SLIDERS
        ========================================================================== */
     .slider-box {
       padding: 11px 13px;
@@ -1457,15 +1369,108 @@
       transition: transform 0.12s var(--ease);
     }
 
-    [data-theme="nothing-os"] input[type="range"].studio-range::-webkit-slider-thumb {
-      background: #D71921;
-      border-color: #FFFFFF;
-    }
-
     input[type="range"].studio-range:active::-webkit-slider-thumb {
       transform: translate3d(0, 0, 0) scale(1.16);
     }
 
+    /* ==========================================================================
+       TELEMETRY METRIC CARDS
+       ========================================================================== */
+    .tele-toolbar {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-bottom: 12px;
+    }
+
+    .tele-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 9px;
+    }
+
+    .metric-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--r-lg);
+      padding: 11px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .metric-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 0.64rem;
+      font-weight: 850;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .metric-val {
+      font-family: var(--mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 1.3rem;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      display: flex;
+      align-items: baseline;
+      gap: 4px;
+      line-height: 1.1;
+    }
+
+    .metric-val.volt { font-size: 1.08rem; }
+    .metric-unit { font-size: 0.66rem; font-weight: 800; color: var(--text-muted); }
+
+    .bar-track {
+      width: 100%;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--track);
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      width: 100%;
+      height: 100%;
+      border-radius: 999px;
+      background: var(--accent);
+      transform-origin: left center;
+      transform: scaleX(0);
+      will-change: transform;
+    }
+
+    .bar-fill.ok { background: var(--ok); }
+    [data-theme="nothing-os"] .bar-fill { background: #FFFFFF; }
+    [data-theme="nothing-os"] .bar-fill.ok { background: #D71921; }
+
+    .hb-pulse {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--ok);
+      transition: transform 0.18s var(--ease);
+    }
+
+    .hb-pulse.beat { transform: scale(1.7); }
+
+    /* ==========================================================================
+       MESSENGER & VOICE
+       ========================================================================== */
     .input-row {
       display: flex;
       gap: 7px;
@@ -1607,23 +1612,15 @@
       white-space: nowrap;
     }
 
-    .alarm-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 8px;
-      margin-bottom: 11px;
-    }
-
-    @media (min-width: 440px) {
-      .alarm-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-    }
-
+    /* ==========================================================================
+       TOASTS & FOOTER
+       ========================================================================== */
     .toast-host {
       position: fixed;
       bottom: calc(18px + env(safe-area-inset-bottom, 0px));
       left: 50%;
       transform: translate3d(-50%, 0, 0);
-      z-index: 200;
+      z-index: 240;
       width: calc(100% - 28px);
       max-width: 360px;
       display: flex;
@@ -1665,36 +1662,36 @@
 <body>
   <main class="app">
 
-    <!-- STICKY SECURITY ALERT BANNER -->
+    <!-- STICKY RED PULSING SECURITY ALERT BANNER -->
     <section id="alertBanner" class="alert-banner" role="alert" aria-live="assertive">
       <div class="alert-top">
-        <div class="alert-title ndot">Mobile Siren Active</div>
-        <div id="alertReason" class="alert-pill">Security Alert</div>
+        <div class="alert-title ndot">SECURITY ALERT</div>
+        <div id="alertReason" class="alert-pill">THEFT DETECTED</div>
       </div>
       <div class="alert-actions">
-        <button id="btnSilenceBanner" class="btn-alert light" type="button">Stop Phone Siren</button>
-        <button id="btnDisarmBanner" class="btn-alert dark" type="button">Disarm All</button>
+        <button id="btnDisarmBanner" class="btn-alert primary" type="button">DISARM BOTH</button>
+        <button id="btnSilenceBanner" class="btn-alert ghost" type="button">Silence Phone</button>
       </div>
     </section>
 
-    <!-- 1. TOP BAR: 5 SAVED THEMES + NORMAL / NOTHING LETTER TOGGLE -->
-    <nav class="top-bar" aria-label="Theme and Typography Controls">
+    <!-- 1. TOP BAR: 5 LUXURY THEMES + NORMAL / NOTHING LETTER STYLE -->
+    <nav class="top-bar" aria-label="Theme and Letter Style">
       <div class="top-row">
         <div class="theme-meta">
           <span class="dot"></span>
-          <span id="themeName" class="theme-label">White &amp; Yellow</span>
+          <span id="themeName" class="theme-label">Gold &amp; White</span>
         </div>
         <div class="theme-dots" role="group" aria-label="5 Color Themes">
-          <button class="theme-dot active" data-set-theme="white-yellow" title="White & Yellow" aria-label="White and Yellow theme" type="button"></button>
-          <button class="theme-dot"        data-set-theme="lime-black"   title="Lime & Black"   aria-label="Lime and Black theme"   type="button"></button>
-          <button class="theme-dot"        data-set-theme="nothing-os"   title="Nothing OS"     aria-label="Nothing OS theme"       type="button"></button>
-          <button class="theme-dot"        data-set-theme="cyan-black"   title="Cyan & Black"   aria-label="Cyan and Black theme"   type="button"></button>
-          <button class="theme-dot"        data-set-theme="ivory-coral"  title="Ivory & Coral"  aria-label="Ivory and Coral theme"  type="button"></button>
+          <button class="theme-dot active" data-set-theme="gold-white"  title="Gold & White"  aria-label="Gold and White theme"  type="button"></button>
+          <button class="theme-dot"        data-set-theme="neon-lime"   title="Neon Lime"     aria-label="Neon Lime theme"       type="button"></button>
+          <button class="theme-dot"        data-set-theme="nothing-os"  title="Nothing OS"    aria-label="Nothing OS theme"      type="button"></button>
+          <button class="theme-dot"        data-set-theme="cyan-black"  title="Cyan & Black"  aria-label="Cyan and Black theme"  type="button"></button>
+          <button class="theme-dot"        data-set-theme="ivory-coral" title="Ivory & Coral" aria-label="Ivory and Coral theme" type="button"></button>
         </div>
       </div>
 
       <div class="font-row">
-        <span class="font-caption">Letter Style</span>
+        <span class="font-caption">LETTER STYLE</span>
         <div class="pill-toggle" role="group" aria-label="Normal or Nothing Letter Style">
           <button class="pill-toggle-btn active" data-set-font="normal"  type="button">Normal</button>
           <button class="pill-toggle-btn"        data-set-font="nothing" type="button">Nothing</button>
@@ -1702,20 +1699,18 @@
       </div>
     </nav>
 
-    <!-- 2. HERO CARD & 4K HiDPI 120FPS 5x5 MICRO:BIT PREVIEW -->
+    <!-- 2. HERO CARD: CONNECT + 4K HiDPI 120FPS 5x5 PREVIEW + NORMAL / SHOW TEMP / STOP ALL -->
     <header class="card hero-card">
       <div class="hero-top">
         <div class="hero-brand">
           <h1 class="hero-title ndot">micro:bit Keychain</h1>
           <div class="hero-byline">BY OM PRAKASH</div>
         </div>
-        <div class="hero-pills">
-          <span id="demoPill" class="badge accent" style="display:none;">Demo</span>
-          <span id="connPill" class="badge">
-            <span id="connPillDot" class="dot"></span>
-            <span id="connPillText">Standby</span>
-          </span>
-        </div>
+        <span id="connPill" class="badge">
+          <span id="connPillDot" class="dot"></span>
+          <span id="connPillText">Standby</span>
+          <span id="txTag" class="tx-tag"></span>
+        </span>
       </div>
 
       <div class="conn-bar">
@@ -1736,9 +1731,15 @@
         <canvas id="heroCanvas" aria-label="4K Live micro:bit V2 5x5 LED Preview"></canvas>
       </div>
 
-      <div id="nowPlayingPill" class="now-playing-pill">
-        <span id="nowPlayingDot" class="dot"></span>
-        <span id="nowPlayingName">Auto Loop</span>
+      <div class="hero-subbar">
+        <div id="nowPlayingPill" class="now-playing-pill">
+          <span id="nowPlayingDot" class="dot"></span>
+          <span id="nowPlayingName">Normal Auto</span>
+        </div>
+        <div class="pill-toggle" role="group" aria-label="Matrix Style">
+          <button class="pill-toggle-btn active" data-set-matrix="cyan"       type="button">Cyan</button>
+          <button class="pill-toggle-btn"        data-set-matrix="nothing-bw" type="button">Nothing B&amp;W</button>
+        </div>
       </div>
 
       <div class="quick-hero-row">
@@ -1748,16 +1749,74 @@
       </div>
     </header>
 
-    <!-- 3. 64-ICON LED ANIMATIONS GRID + ANIMATION TEMPO SLIDER -->
+    <!-- 3. PROMINENT SECURITY & SIREN SYSTEM (3 BOARD SIREN TONES + 8 MOBILE SIREN TONES) -->
+    <section class="card security-card" aria-label="Security and Siren System">
+      <div class="card-head">
+        <h2 class="card-title ndot"><span class="dot danger"></span>Security &amp; Siren System</h2>
+        <span id="guardBadge" class="badge">Standby</span>
+      </div>
+
+      <!-- Master Security & Siren Controls -->
+      <div class="grid-2">
+        <button id="btnArmGuard"    class="pill-btn danger" type="button">Arm Theft Guard</button>
+        <button id="btnClapFinder"  class="pill-btn"        type="button">Clap Finder</button>
+        <button id="btnBoardSiren"  class="pill-btn danger" type="button">Board Siren ON</button>
+        <button id="btnMobileSiren" class="pill-btn danger" type="button">Mobile Siren ON</button>
+      </div>
+
+      <!-- Huge Prominent DISARM BOTH Button -->
+      <button id="btnDisarmBoth" class="btn-disarm-huge ndot" type="button">
+        <span>DISARM BOTH (PHONE + MICRO:BIT)</span>
+      </button>
+
+      <!-- 3 BOARD SIREN TONES (N:0, N:1, N:2) -->
+      <div class="tone-subhead">
+        <div class="sub-label">3 Board Siren Tones (micro:bit)</div>
+        <span id="boardToneBadge" class="badge accent">3 · Hyper Sweep</span>
+      </div>
+      <div class="board-tone-grid" role="group" aria-label="3 Board Siren Tones">
+        <button class="tone-btn"        data-board-tone="0" type="button">1 · Euro Hi-Lo</button>
+        <button class="tone-btn"        data-board-tone="1" type="button">2 · Rapid Pulse</button>
+        <button class="tone-btn active" data-board-tone="2" type="button">3 · Hyper Sweep</button>
+      </div>
+
+      <!-- 8 MOBILE SIREN TONES (2x4 Grid, 0.5s preview or live switch) -->
+      <div class="tone-subhead">
+        <div class="sub-label">8 Mobile Siren Tones (Phone)</div>
+        <span id="mobileToneBadge" class="badge accent">1 · Air Raid</span>
+      </div>
+      <div class="mobile-tone-grid" role="group" aria-label="8 Mobile Siren Tones">
+        <button class="tone-btn active" data-mobile-tone="0" type="button">1 · Air Raid</button>
+        <button class="tone-btn"        data-mobile-tone="1" type="button">2 · Police Yelp</button>
+        <button class="tone-btn"        data-mobile-tone="2" type="button">3 · Wail Siren</button>
+        <button class="tone-btn"        data-mobile-tone="3" type="button">4 · Tactical Horn</button>
+        <button class="tone-btn"        data-mobile-tone="4" type="button">5 · Panic Pulse</button>
+        <button class="tone-btn"        data-mobile-tone="5" type="button">6 · Sonar Alarm</button>
+        <button class="tone-btn"        data-mobile-tone="6" type="button">7 · Nuclear Klaxon</button>
+        <button class="tone-btn"        data-mobile-tone="7" type="button">8 · Cyber Alert</button>
+      </div>
+
+      <!-- Auto Mobile Siren Toggle -->
+      <div style="margin-top:11px;">
+        <label class="sw-tile full">
+          <div>
+            <div class="sw-name">Auto Mobile Siren</div>
+            <div class="sw-note">Auto-launches selected phone siren + vibration on ALERT: from board</div>
+          </div>
+          <span class="switch danger">
+            <input id="swAutoSiren" type="checkbox" checked />
+            <span class="switch-track"></span>
+          </span>
+        </label>
+      </div>
+    </section>
+
+    <!-- 4. 64-ICON LED ANIMATIONS GRID + ANIMATION TEMPO SLIDER -->
     <section class="card" aria-label="LED Animations">
       <div class="card-head">
-        <h2 class="card-title ndot"><span class="dot"></span>LED Animations</h2>
+        <h2 class="card-title ndot"><span class="dot"></span>LED Animations (64)</h2>
         <div class="anim-toolbar">
-          <div class="pill-toggle" role="group" aria-label="Matrix Style">
-            <button class="pill-toggle-btn active" data-set-matrix="cyan"       type="button">Cyan</button>
-            <button class="pill-toggle-btn"        data-set-matrix="nothing-bw" type="button">Nothing B&amp;W</button>
-          </div>
-          <button id="btnGridExpand" class="btn-mini" type="button">Expand</button>
+          <button id="btnGridExpand" class="btn-mini"        type="button">Expand</button>
           <button id="btnGridPlay"   class="btn-mini accent" type="button">Pause</button>
         </div>
       </div>
@@ -1778,194 +1837,43 @@
       </div>
     </section>
 
-    <!-- 4. DISPLAY MODES (12 EXACT 1-TO-1 BUTTONS: M:0 .. M:11) -->
+    <!-- 5. 12 DISPLAY MODES (M:0 .. M:11) -->
     <section class="card" aria-label="Display Modes">
       <div class="card-head">
         <h2 class="card-title ndot"><span class="dot"></span>Display Modes</h2>
-        <span id="modeBadge" class="badge accent">Auto Loop</span>
+        <span id="modeBadge" class="badge accent">Normal Auto</span>
       </div>
       <div class="pill-grid">
-        <button class="pill-btn active" data-mode-id="0"  data-mode-name="Auto Loop"     type="button">Auto Loop</button>
-        <button class="pill-btn"        data-mode-id="1"  data-mode-name="Preset 1"      type="button">Preset 1</button>
-        <button class="pill-btn"        data-mode-id="2"  data-mode-name="Smooth Fade"   type="button">Smooth Fade</button>
-        <button class="pill-btn"        data-mode-id="3"  data-mode-name="Pulse Eyes"    type="button">Pulse Eyes</button>
-        <button class="pill-btn"        data-mode-id="4"  data-mode-name="Mic Bars"      type="button">Mic Bars</button>
-        <button class="pill-btn"        data-mode-id="5"  data-mode-name="Mic Fill"      type="button">Mic Fill</button>
-        <button class="pill-btn"        data-mode-id="6"  data-mode-name="Waterfall"     type="button">Waterfall</button>
-        <button class="pill-btn"        data-mode-id="7"  data-mode-name="Clap Finder"   type="button">Clap Finder</button>
-        <button class="pill-btn"        data-mode-id="8"  data-mode-name="Step Counter"  type="button">Step Counter</button>
-        <button class="pill-btn"        data-mode-id="9"  data-mode-name="Theft Guard"   type="button">Theft Guard</button>
-        <button class="pill-btn"        data-mode-id="10" data-mode-name="BT Beacon"     type="button">BT Beacon</button>
-        <button class="pill-btn"        data-mode-id="11" data-mode-name="Board Compass" type="button">Board Compass</button>
+        <button class="pill-btn active" data-mode-id="0"  type="button">Normal Auto</button>
+        <button class="pill-btn"        data-mode-id="1"  type="button">Scroll Msg 1</button>
+        <button class="pill-btn"        data-mode-id="2"  type="button">Fade Morph</button>
+        <button class="pill-btn"        data-mode-id="3"  type="button">Blink Eyes</button>
+        <button class="pill-btn"        data-mode-id="4"  type="button">Mic Bars</button>
+        <button class="pill-btn"        data-mode-id="5"  type="button">Mic Fill</button>
+        <button class="pill-btn"        data-mode-id="6"  type="button">Row Slide</button>
+        <button class="pill-btn"        data-mode-id="7"  type="button">Clap Finder</button>
+        <button class="pill-btn"        data-mode-id="8"  type="button">Step Counter</button>
+        <button class="pill-btn"        data-mode-id="9"  type="button">Theft Guard</button>
+        <button class="pill-btn"        data-mode-id="10" type="button">BT Beacon</button>
+        <button class="pill-btn"        data-mode-id="11" type="button">Board Compass</button>
       </div>
     </section>
 
-    <!-- 5. LIVE COMPASS SCREEN + MANUAL GYRO CALIBRATION OVERLAY -->
-    <section class="card compass-card" aria-label="Live Compass">
+    <!-- 6. HARDWARE SWITCHES & SLIDERS (D, F, O, VIBE, KEEP ALIVE, B, V) -->
+    <section class="card" aria-label="Hardware Controls and Sliders">
       <div class="card-head">
-        <h2 class="card-title ndot"><span class="dot danger"></span>Live Compass</h2>
-        <span id="compassStatusBadge" class="badge warn">Tap Calibrate</span>
-      </div>
-
-      <div class="compass-body">
-        <div class="compass-dial-wrap">
-          <canvas id="compassCanvas" aria-label="4K Live Compass Dial"></canvas>
-        </div>
-        <div class="compass-info">
-          <div id="compassCardinal" class="compass-cardinal uncal ndot">UNCALIBRATED</div>
-          <div class="compass-deg-row">
-            <span id="compassDeg" class="compass-deg ndot">---°</span>
-            <span id="compassInter" class="badge">--</span>
-          </div>
-          <div id="compassMeta" class="compass-sub">Tap Calibrate Compass to run gyro calibration, then refresh heading.</div>
-        </div>
-      </div>
-
-      <div class="grid-2">
-        <button id="btnCalibrate"    class="pill-btn active" type="button">Calibrate Compass</button>
-        <button id="btnBoardCompass" class="pill-btn"        type="button">Board Compass</button>
-      </div>
-
-      <!-- INTERACTIVE GYRO CALIBRATION SCREEN OVERLAY -->
-      <div id="gyroOverlay" class="gyro-overlay" role="dialog" aria-modal="false" aria-label="Gyro Calibration">
-        <div class="gyro-head ndot"><span class="dot danger"></span>Gyro Calibration</div>
-        <canvas id="gyroCanvas" aria-label="360-degree gyro calibration ring"></canvas>
-        <div class="gyro-instruction">Rotate micro:bit smoothly in a circle — no LED text</div>
-        <div class="gyro-progress-wrap">
-          <div class="gyro-progress-meta">
-            <span id="gyroStepText">Calibrating Magnetometer...</span>
-            <span id="gyroCountdown">4.0s</span>
-          </div>
-          <div class="bar-track"><div id="gyroProgressFill" class="bar-fill"></div></div>
-        </div>
-        <button id="btnCancelGyro" class="btn-mini" type="button">Close</button>
-      </div>
-    </section>
-
-    <!-- 6. LIVE SENSORS SECTION -->
-    <section class="card" aria-label="Live Sensors">
-      <div class="card-head">
-        <h2 class="card-title ndot"><span class="dot ok"></span>Live Sensors</h2>
-        <span id="lastUpdated" class="badge">Ready</span>
-      </div>
-
-      <div class="tele-toolbar">
-        <div class="tele-top-row">
-          <button id="btnRefresh" class="btn-mini accent" type="button">Refresh Now</button>
-          <span id="guardBadge" class="badge">Standby</span>
-        </div>
-
-        <div class="switches-grid">
-          <label class="sw-tile">
-            <div>
-              <div class="sw-name">Live 2s Updates</div>
-              <div class="sw-note">Auto sensor stream</div>
-            </div>
-            <span class="switch ok">
-              <input id="swLive2s" type="checkbox" />
-              <span class="switch-track"></span>
-            </span>
-          </label>
-
-          <label class="sw-tile">
-            <div>
-              <div class="sw-name">Keep Alive</div>
-              <div class="sw-note">Wake + 12s ping</div>
-            </div>
-            <span class="switch ok">
-              <input id="swKeepAlive" type="checkbox" checked />
-              <span class="switch-track"></span>
-            </span>
-          </label>
-
-          <label class="sw-tile full">
-            <div>
-              <div class="sw-name">Demo Mode</div>
-              <div class="sw-note">Simulate live sensors, voltages &amp; compass offline</div>
-            </div>
-            <span class="switch">
-              <input id="swDemo" type="checkbox" />
-              <span class="switch-track"></span>
-            </span>
-          </label>
-        </div>
-      </div>
-
-      <div class="bento-grid">
-        <div class="metric-card">
-          <div class="metric-head"><span>Temperature</span><span>0–50°C</span></div>
-          <div id="valTemp" class="metric-val ndot">--<span class="metric-unit">°C</span></div>
-          <div class="bar-track"><div id="barTemp" class="bar-fill"></div></div>
-        </div>
-
-        <div class="metric-card">
-          <div class="metric-head"><span>Light Level</span><span id="pctLight">0%</span></div>
-          <div id="valLight" class="metric-val ndot">--<span class="metric-unit">/255</span></div>
-          <div class="bar-track"><div id="barLight" class="bar-fill"></div></div>
-        </div>
-
-        <div class="metric-card">
-          <div class="metric-head"><span>Mic Level</span><span id="pctMic">0%</span></div>
-          <div id="valMic" class="metric-val ndot">--<span class="metric-unit">/255</span></div>
-          <div class="bar-track"><div id="barMic" class="bar-fill ok"></div></div>
-        </div>
-
-        <div class="metric-card">
-          <div class="metric-head">
-            <span>Step Counter</span>
-            <button id="btnStepReset" class="btn-mini" style="min-height:24px;padding:0 8px;font-size:0.63rem;" type="button">Reset</button>
-          </div>
-          <div id="valSteps" class="metric-val ndot">0<span class="metric-unit">steps</span></div>
-          <div class="bar-track"><div id="barSteps" class="bar-fill ok"></div></div>
-        </div>
-
-        <div class="metric-card">
-          <div class="metric-head"><span>VCC Voltage</span><span id="tagVcc">--%</span></div>
-          <div id="valVcc" class="metric-val volt ndot">-.----<span class="metric-unit">V</span></div>
-          <div class="bar-track"><div id="barVcc" class="bar-fill"></div></div>
-        </div>
-
-        <div class="metric-card">
-          <div class="metric-head"><span>CPU Voltage</span><span id="tagCpu">CORE</span></div>
-          <div id="valCpu" class="metric-val volt ndot">-.----<span class="metric-unit">V</span></div>
-          <div class="bar-track"><div id="barCpu" class="bar-fill"></div></div>
-        </div>
-
-        <div class="metric-card full">
-          <div class="metric-head"><span>Signal &amp; Range</span><span id="tagSigSrc">Standby</span></div>
-          <div class="sig-row">
-            <div class="sig-stats">
-              <div id="valRssi" class="metric-val ndot">--<span class="metric-unit">dBm</span></div>
-              <span id="valSigPct" class="sig-sub">0%</span>
-              <span id="valRange"  class="sig-sub">~-- m</span>
-            </div>
-            <div id="sigBars" class="sig-bars" aria-label="Signal Strength">
-              <span class="sig-bar b1"></span>
-              <span class="sig-bar b2"></span>
-              <span class="sig-bar b3"></span>
-              <span class="sig-bar b4"></span>
-              <span class="sig-bar b5"></span>
-            </div>
-          </div>
-          <div class="bar-track"><div id="barSig" class="bar-fill"></div></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. CONTROLS & SWITCHES SECTION -->
-    <section class="card" aria-label="Controls and Switches">
-      <div class="card-head">
-        <h2 class="card-title ndot"><span class="dot"></span>Controls &amp; Switches</h2>
+        <h2 class="card-title ndot"><span class="dot"></span>Hardware Controls</h2>
+        <span id="kaStatusBadge" class="badge ok">Keep Alive ON</span>
       </div>
 
       <div class="switches-grid" style="margin-bottom:11px;">
         <label class="sw-tile">
           <div>
             <div class="sw-name">LED Display</div>
-            <div class="sw-note">Screen power</div>
+            <div class="sw-note">Screen ON / OFF</div>
           </div>
           <span class="switch">
-            <input id="swPower" type="checkbox" checked />
+            <input id="swDisplay" type="checkbox" checked />
             <span class="switch-track"></span>
           </span>
         </label>
@@ -1973,43 +1881,43 @@
         <label class="sw-tile">
           <div>
             <div class="sw-name">Auto-Tilt Flip</div>
-            <div class="sw-note">Gyro orientation</div>
+            <div class="sw-note">Flip display gyro</div>
           </div>
           <span class="switch">
-            <input id="swGyro" type="checkbox" checked />
+            <input id="swFlip" type="checkbox" checked />
             <span class="switch-track"></span>
           </span>
         </label>
 
         <label class="sw-tile">
           <div>
-            <div class="sw-name">Board Sound</div>
-            <div class="sw-note">Animation audio</div>
+            <div class="sw-name">Animation Audio</div>
+            <div class="sw-note">Board SFX tones</div>
           </div>
           <span class="switch">
-            <input id="swSound" type="checkbox" />
+            <input id="swAudio" type="checkbox" />
             <span class="switch-track"></span>
           </span>
         </label>
 
         <label class="sw-tile">
           <div>
-            <div class="sw-name">Phone Theft Alert</div>
-            <div class="sw-note">Auto mobile siren</div>
+            <div class="sw-name">Phone Vibration</div>
+            <div class="sw-note">Tactile tap haptics</div>
           </div>
-          <span class="switch danger">
-            <input id="swPhoneAuto" type="checkbox" checked />
+          <span class="switch ok">
+            <input id="swVibe" type="checkbox" checked />
             <span class="switch-track"></span>
           </span>
         </label>
 
         <label class="sw-tile full">
           <div>
-            <div class="sw-name">Phone Vibration</div>
-            <div class="sw-note">Tactile haptics on taps &amp; alarms</div>
+            <div class="sw-name">Keep Alive</div>
+            <div class="sw-note">Wake Lock + silent audio + 10s K:1 ping + auto-reconnect</div>
           </div>
           <span class="switch ok">
-            <input id="swVibe" type="checkbox" checked />
+            <input id="swKeepAlive" type="checkbox" checked />
             <span class="switch-track"></span>
           </span>
         </label>
@@ -2020,7 +1928,7 @@
           <span>LED Brightness</span>
           <span id="badgeBrt" class="badge accent">255</span>
         </div>
-        <input id="rngBrt" class="studio-range" type="range" min="0" max="255" value="255" aria-label="LED Brightness" />
+        <input id="rngBrt" class="studio-range" type="range" min="0" max="255" step="1" value="255" aria-label="LED Brightness" />
       </div>
 
       <div class="slider-box">
@@ -2028,11 +1936,11 @@
           <span>Speaker Volume</span>
           <span id="badgeVol" class="badge accent">255</span>
         </div>
-        <input id="rngVol" class="studio-range" type="range" min="0" max="255" value="255" aria-label="Speaker Volume" />
+        <input id="rngVol" class="studio-range" type="range" min="0" max="255" step="1" value="255" aria-label="Speaker Volume" />
       </div>
     </section>
 
-    <!-- 8. MESSENGER & VOICE SECTION -->
+    <!-- 7. MESSENGER & VOICE (G, C, W, Q:1..3/0) -->
     <section class="card" aria-label="Messenger and Voice">
       <div class="card-head">
         <h2 class="card-title ndot"><span class="dot"></span>Messenger &amp; Voice</h2>
@@ -2051,7 +1959,7 @@
         </button>
         <button class="btn-send" type="submit">Send</button>
       </form>
-      <p class="voice-caption">Always sent in CAPITAL LETTERS • Supports &lt;3 heart icon • Tap mic to dictate &amp; send.</p>
+      <p class="voice-caption">Always sent in UPPERCASE • Use &lt;3 for heart icon • Tap mic to dictate &amp; send.</p>
 
       <div class="sub-label">Text Style</div>
       <div class="segmented" role="group" aria-label="Text Style">
@@ -2101,50 +2009,108 @@
       </div>
     </section>
 
-    <!-- 9. SECURITY & MOBILE ALARM SECTION -->
-    <section class="card" aria-label="Security and Mobile Alarm">
+    <!-- 8. LIVE COMPASS & MANUAL DIRECTION SENSOR (STRICTLY OFF BY DEFAULT) -->
+    <section class="card" aria-label="Live Compass and Direction Sensor">
       <div class="card-head">
-        <h2 class="card-title ndot"><span class="dot danger"></span>Security &amp; Mobile Alarm</h2>
-        <span id="alarmModeBadge" class="badge accent">Piezo Blast</span>
+        <h2 class="card-title ndot"><span class="dot danger"></span>Live Compass</h2>
+        <span id="compassBadge" class="badge">OFF</span>
       </div>
 
-      <div class="grid-2" style="margin-bottom:10px;">
-        <button id="btnArm"       class="pill-btn danger" type="button">Arm Guard</button>
-        <button id="btnBoardSiren" class="pill-btn danger" type="button">Board Siren</button>
-        <button id="btnClapFind"  class="pill-btn"        type="button">Clap Find</button>
-        <button id="btnDisarmAll" class="pill-btn ok-btn" type="button">Disarm All</button>
-      </div>
-
-      <div class="sub-label">Board Siren Tone</div>
-      <div class="segmented" role="group" aria-label="Board Siren Tone">
-        <button class="seg-btn"        data-tone="0" type="button">Classic</button>
-        <button class="seg-btn"        data-tone="1" type="button">Pulse</button>
-        <button class="seg-btn active" data-tone="2" type="button">Max Blast</button>
-      </div>
-
-      <div class="sub-label">Mobile Alarm Engine (8 Built-In Sirens)</div>
-      <div class="alarm-grid" role="group" aria-label="Mobile Alarm Modes">
-        <button class="pill-btn active" data-alarm-mode="piezo-blast"    type="button">Piezo Blast</button>
-        <button class="pill-btn"        data-alarm-mode="air-raid"       type="button">Air Raid</button>
-        <button class="pill-btn"        data-alarm-mode="police-hilo"    type="button">Police Hi-Lo</button>
-        <button class="pill-btn"        data-alarm-mode="tactical-pulse" type="button">Tactical Pulse</button>
-        <button class="pill-btn"        data-alarm-mode="laser-sweep"    type="button">Laser Sweep</button>
-        <button class="pill-btn"        data-alarm-mode="foghorn"        type="button">Foghorn</button>
-        <button class="pill-btn"        data-alarm-mode="sonar-ping"     type="button">Sonar Ping</button>
-        <button class="pill-btn"        data-alarm-mode="hyper-strobe"   type="button">Hyper Strobe</button>
-      </div>
-
-      <div class="slider-box" style="margin-bottom:10px;">
-        <div class="slider-head">
-          <span>Mobile Siren Volume</span>
-          <span id="badgeAlarmVol" class="badge accent">90%</span>
+      <label id="dirSwitchRow" class="dir-switch-banner">
+        <div>
+          <div class="sw-name">Direction Sensor</div>
+          <div class="sw-note">Manual magnetometer ON / OFF — strictly OFF by default</div>
         </div>
-        <input id="rngAlarmVol" class="studio-range" type="range" min="10" max="100" value="90" aria-label="Mobile Siren Volume" />
+        <span class="switch ok">
+          <input id="swDirection" type="checkbox" />
+          <span class="switch-track"></span>
+        </span>
+      </label>
+
+      <div id="compassBody" class="compass-body idle">
+        <div class="compass-dial-wrap">
+          <canvas id="compassCanvas" aria-label="4K Live Compass Dial"></canvas>
+        </div>
+        <div class="compass-info">
+          <div id="compassCardinal" class="compass-cardinal off-state ndot">OFF</div>
+          <div class="compass-deg-row">
+            <span id="compassDeg" class="compass-deg ndot">---°</span>
+            <span id="compassInter" class="badge">--</span>
+          </div>
+          <div id="compassMeta" class="compass-sub">Direction is OFF — switch ON when needed.</div>
+        </div>
       </div>
 
       <div class="grid-2">
-        <button id="btnTestAlarm" class="pill-btn danger" type="button">Test Phone Siren</button>
-        <button id="btnSilence"   class="pill-btn ok-btn" type="button">Stop Phone Siren</button>
+        <button id="btnReZero"       class="pill-btn is-disabled" type="button">Re-Zero</button>
+        <button id="btnBoardCompass" class="pill-btn is-disabled" type="button">Board Compass</button>
+      </div>
+    </section>
+
+    <!-- 9. LIVE TELEMETRY (S:1, L:1/0 OFF BY DEFAULT, Z:0, PONG) -->
+    <section class="card" aria-label="Live Telemetry">
+      <div class="card-head">
+        <h2 class="card-title ndot"><span class="dot ok"></span>Live Telemetry</h2>
+        <span id="hbBadge" class="badge">
+          <span id="hbDot" class="hb-pulse"></span>
+          <span id="hbText">Ready</span>
+        </span>
+      </div>
+
+      <div class="tele-toolbar">
+        <div class="tele-top-row">
+          <button id="btnRefresh" class="btn-mini accent" type="button">Refresh Now</button>
+          <button id="btnResetSteps" class="btn-mini" type="button">Reset Steps</button>
+        </div>
+
+        <label class="sw-tile full">
+          <div>
+            <div class="sw-name">Live 2s Updates</div>
+            <div class="sw-note">Auto 2-second sensor stream (strictly OFF by default)</div>
+          </div>
+          <span class="switch ok">
+            <input id="swLive2s" type="checkbox" />
+            <span class="switch-track"></span>
+          </span>
+        </label>
+      </div>
+
+      <div class="bento-grid">
+        <div class="metric-card">
+          <div class="metric-head"><span>Temperature</span><span>0–50°C</span></div>
+          <div id="valTemp" class="metric-val ndot">--<span class="metric-unit">°C</span></div>
+          <div class="bar-track"><div id="barTemp" class="bar-fill"></div></div>
+        </div>
+
+        <div class="metric-card">
+          <div class="metric-head"><span>Light Level</span><span id="pctLight">0%</span></div>
+          <div id="valLight" class="metric-val ndot">--<span class="metric-unit">/255</span></div>
+          <div class="bar-track"><div id="barLight" class="bar-fill"></div></div>
+        </div>
+
+        <div class="metric-card">
+          <div class="metric-head"><span>Mic Level</span><span id="pctMic">0%</span></div>
+          <div id="valMic" class="metric-val ndot">--<span class="metric-unit">/255</span></div>
+          <div class="bar-track"><div id="barMic" class="bar-fill ok"></div></div>
+        </div>
+
+        <div class="metric-card">
+          <div class="metric-head"><span>Steps</span><span>PEDOMETER</span></div>
+          <div id="valSteps" class="metric-val ndot">0<span class="metric-unit">steps</span></div>
+          <div class="bar-track"><div id="barSteps" class="bar-fill ok"></div></div>
+        </div>
+
+        <div class="metric-card">
+          <div class="metric-head"><span>VCC</span><span id="tagVcc">--%</span></div>
+          <div id="valVcc" class="metric-val volt ndot">-.----<span class="metric-unit">V</span></div>
+          <div class="bar-track"><div id="barVcc" class="bar-fill"></div></div>
+        </div>
+
+        <div class="metric-card">
+          <div class="metric-head"><span>CPU</span><span id="tagCpu">CLOCK</span></div>
+          <div id="valCpu" class="metric-val volt ndot">--<span class="metric-unit">MHz</span></div>
+          <div class="bar-track"><div id="barCpu" class="bar-fill"></div></div>
+        </div>
       </div>
     </section>
 
@@ -2158,38 +2124,43 @@
       'use strict';
 
       /* ========================================================================
-         CONSTANTS, NORDIC UART UUIDS, THEMES & EXACT 64-ICON FIRMWARE BITMASKS
+         CONSTANTS, NORDIC UART UUIDS, THEMES, TONES & EXACT 64-ICON BITMASKS
          ======================================================================== */
       const UART_SERVICE_UUID = '6e400001-b5a3-f393-e0a9-e50e24dcca9e';
       const UART_TX_NOTIFY    = '6e400002-b5a3-f393-e0a9-e50e24dcca9e';
       const UART_RX_WRITE     = '6e400003-b5a3-f393-e0a9-e50e24dcca9e';
-      const BLE_CHUNK_BYTES   = 18;
-      const BLE_INTER_MS      = 12;
+      const BLE_CHUNK_SIZE    = 18;
 
       const THEMES = {
-        'white-yellow': { label: 'White & Yellow', bg: '#FAFAFA' },
-        'lime-black':   { label: 'Lime & Black',   bg: '#8CFF00' },
-        'nothing-os':   { label: 'Nothing OS',     bg: '#000000' },
-        'cyan-black':   { label: 'Cyan & Black',   bg: '#00E5FF' },
-        'ivory-coral':  { label: 'Ivory & Coral',  bg: '#FFF6EE' }
+        'gold-white':  { label: 'Gold & White',  bg: '#FFFFFF' },
+        'neon-lime':   { label: 'Neon Lime',     bg: '#7CFF00' },
+        'nothing-os':  { label: 'Nothing OS',    bg: '#000000' },
+        'cyan-black':  { label: 'Cyan & Black',  bg: '#00E5FF' },
+        'ivory-coral': { label: 'Ivory & Coral', bg: '#FFF6EE' }
       };
 
       const MODE_NAMES = [
-        'Auto Loop', 'Preset 1', 'Smooth Fade', 'Pulse Eyes',
-        'Mic Bars', 'Mic Fill', 'Waterfall', 'Clap Finder',
+        'Normal Auto', 'Scroll Msg 1', 'Fade Morph', 'Blink Eyes',
+        'Mic Bars', 'Mic Fill', 'Row Slide', 'Clap Finder',
         'Step Counter', 'Theft Guard', 'BT Beacon', 'Board Compass'
       ];
 
-      const ALARM_MODES = {
-        'piezo-blast':    'Piezo Blast',
-        'air-raid':       'Air Raid',
-        'police-hilo':    'Police Hi-Lo',
-        'tactical-pulse': 'Tactical Pulse',
-        'laser-sweep':    'Laser Sweep',
-        'foghorn':        'Foghorn',
-        'sonar-ping':     'Sonar Ping',
-        'hyper-strobe':   'Hyper Strobe'
-      };
+      const BOARD_TONE_NAMES = [
+        '1 · Euro Hi-Lo',
+        '2 · Rapid Pulse',
+        '3 · Hyper Sweep'
+      ];
+
+      const MOBILE_TONE_NAMES = [
+        '1 · Air Raid',
+        '2 · Police Yelp',
+        '3 · Wail Siren',
+        '4 · Tactical Horn',
+        '5 · Panic Pulse',
+        '6 · Sonar Alarm',
+        '7 · Nuclear Klaxon',
+        '8 · Cyber Alert'
+      ];
 
       const TEMPO_LABELS = {
         1: 'Slow', 2: 'Calm', 3: 'Easy', 4: 'Steady', 5: 'Normal',
@@ -2201,7 +2172,7 @@
         6: 'Normal', 7: 'Brisk', 8: 'Fast', 9: 'Rapid', 10: 'Turbo'
       };
 
-      /* EXACT 64-ELEMENT 25-BIT FIRMWARE ARRAYS — PIXEL-IDENTICAL TO MICRO:BIT */
+      /* EXACT 64-ICON FIRMWARE BITMASKS — PIXEL-IDENTICAL TO MICRO:BIT */
       const F0 = [
         11533764,359903,412889,4539716,33080895,5214545,29332475,15557518,
         15400949,15400394,328238,33391150,17857602,18154485,885184,27071321,
@@ -2224,10 +2195,10 @@
         3244824,15392302,18732593,28873275,15382677,5330196,15255086,32855381
       ];
 
-      /* Crisp 5x5 Uppercase Font + Heart ('\u2665' from '<3') + Degree ('°') */
+      /* Crisp 5x5 Uppercase Font (open 'C' matching fixed firmware) + Heart */
       const FONT_5X5 = {
         ' ': [0,0,0,0,0],
-        'A': [0x0E,0x11,0x1F,0x11,0x11], 'B': [0x1E,0x11,0x1E,0x11,0x1E], 'C': [0x0E,0x11,0x10,0x11,0x0E],
+        'A': [0x0E,0x11,0x1F,0x11,0x11], 'B': [0x1E,0x11,0x1E,0x11,0x1E], 'C': [0x0E,0x10,0x10,0x10,0x0E],
         'D': [0x1E,0x11,0x11,0x11,0x1E], 'E': [0x1F,0x10,0x1E,0x10,0x1F], 'F': [0x1F,0x10,0x1E,0x10,0x10],
         'G': [0x0E,0x10,0x17,0x11,0x0E], 'H': [0x11,0x11,0x1F,0x11,0x11], 'I': [0x0E,0x04,0x04,0x04,0x0E],
         'J': [0x07,0x02,0x02,0x12,0x0C], 'K': [0x11,0x12,0x1C,0x12,0x11], 'L': [0x10,0x10,0x10,0x10,0x1F],
@@ -2248,8 +2219,7 @@
          APPLICATION STATE
          ======================================================================== */
       const state = {
-        // Appearance
-        theme: 'white-yellow',
+        theme: 'gold-white',
         fontMode: 'normal',
         matrixMode: 'cyan',
 
@@ -2257,6 +2227,7 @@
         device: null,
         txNotifyChar: null,
         rxWriteChar: null,
+        preferNoResp: false,
         connected: false,
         connecting: false,
         reconnecting: false,
@@ -2266,19 +2237,13 @@
         rxBuffer: '',
         bleQueue: [],
         bleWriting: false,
-        lastPingTxAt: 0,
-        lastTxAt: 0,
+        txTagTimer: null,
+        lastPingSentAt: 0,
 
-        // Operational flags
-        demo: false,
+        // Operational State
         halted: false,
-        calibrating: false,
-        gyroStartAt: 0,
-        gyroTimer: null,
-
-        // Mode & Animation
         activeModeId: 0,
-        activeModeName: 'Auto Loop',
+        activeModeName: 'Normal Auto',
         lockedAnim: -1,
         autoAnimIdx: 0,
         lastAutoCycleAt: 0,
@@ -2288,35 +2253,33 @@
         lastFrameNow: performance.now(),
         lastTilePaintAt: 0,
 
-        // Telemetry & Compass
-        latestTemp: 26,
-        latestMic: 32,
-        latestSteps: 0,
-        demoSteps: 120,
-        demoHeading: 0,
-        compassCalibrated: false,
+        // Security & Siren State (3 Board Tones + 8 Mobile Tones)
+        boardTone: 2,
+        mobileTone: 0,
+        autoSiren: true,
+        armed: false,
+
+        // Sensors & Direction (Live 2s & Direction STRICTLY OFF BY DEFAULT)
+        live2s: false,
+        dirEnabled: false,
         compassHeading: -1,
         compassTargetDeg: 0,
         compassRenderDeg: 0,
-        live2s: false,
-        demoTimer: null,
-        pingTimer: null,
+        latestTemp: 26,
+        latestMic: 24,
+        latestSteps: 0,
 
-        // Switches & Sliders
-        ledPower: true,
+        // Controls & Sliders
+        ledDisplay: true,
         autoFlip: true,
-        boardSound: false,
-        phoneAuto: true,
-        haptics: true,
+        animAudio: false,
         brightness: 255,
         volume: 255,
         tempo: 5,
         slideSpeed: 6,
         textStyle: 'slide',
-        boardTone: 2,
-        alarmMode: 'piezo-blast',
-        alarmVol: 0.9,
-        armed: false,
+        haptics: true,
+        keepAlive: true,
 
         // Messenger & Looping Quick Messages
         activeQuickId: 0,
@@ -2328,11 +2291,11 @@
         flashIdx: 0,
         lastTextTick: 0,
 
-        // Keep Alive
-        keepAlive: true,
+        // Keep Alive Resources
         wakeLock: null,
-        keepAliveCtx: null,
-        keepAliveOsc: null,
+        kaAudioCtx: null,
+        kaOsc: null,
+        pingTimer: null,
 
         // Slider coalescing timers
         sliderTimers: {},
@@ -2341,10 +2304,8 @@
         // Cached HiDPI palettes
         ledOnRgb: [0, 0, 0],
         ledOffStyle: 'rgba(0,0,0,0.13)',
-        matrixBgHex: '#00E5FF',
-        matrixAccentHex: '#000000',
         compassPalette: {
-          ring: 'rgba(17,17,17,0.18)',
+          ring: 'rgba(17,17,17,0.20)',
           tick: 'rgba(17,17,17,0.34)',
           major: '#111111',
           label: '#111111',
@@ -2365,12 +2326,12 @@
         themeName: $('themeName'),
         alertBanner: $('alertBanner'),
         alertReason: $('alertReason'),
-        btnSilenceBanner: $('btnSilenceBanner'),
         btnDisarmBanner: $('btnDisarmBanner'),
-        demoPill: $('demoPill'),
+        btnSilenceBanner: $('btnSilenceBanner'),
         connPill: $('connPill'),
         connPillDot: $('connPillDot'),
         connPillText: $('connPillText'),
+        txTag: $('txTag'),
         btnConnect: $('btnConnect'),
         btnConnectLabel: $('btnConnectLabel'),
         statusDot: $('statusDot'),
@@ -2383,60 +2344,27 @@
         btnHeroNormal: $('btnHeroNormal'),
         btnHeroTemp: $('btnHeroTemp'),
         btnHeroStop: $('btnHeroStop'),
+        guardBadge: $('guardBadge'),
+        btnArmGuard: $('btnArmGuard'),
+        btnClapFinder: $('btnClapFinder'),
+        btnBoardSiren: $('btnBoardSiren'),
+        btnMobileSiren: $('btnMobileSiren'),
+        btnDisarmBoth: $('btnDisarmBoth'),
+        boardToneBadge: $('boardToneBadge'),
+        mobileToneBadge: $('mobileToneBadge'),
+        swAutoSiren: $('swAutoSiren'),
         btnGridExpand: $('btnGridExpand'),
         btnGridPlay: $('btnGridPlay'),
         animGrid: $('animGrid'),
         rngTempo: $('rngTempo'),
         badgeTempo: $('badgeTempo'),
         modeBadge: $('modeBadge'),
-        compassStatusBadge: $('compassStatusBadge'),
-        compassCanvas: $('compassCanvas'),
-        compassCardinal: $('compassCardinal'),
-        compassDeg: $('compassDeg'),
-        compassInter: $('compassInter'),
-        compassMeta: $('compassMeta'),
-        btnCalibrate: $('btnCalibrate'),
-        btnBoardCompass: $('btnBoardCompass'),
-        gyroOverlay: $('gyroOverlay'),
-        gyroCanvas: $('gyroCanvas'),
-        gyroStepText: $('gyroStepText'),
-        gyroCountdown: $('gyroCountdown'),
-        gyroProgressFill: $('gyroProgressFill'),
-        btnCancelGyro: $('btnCancelGyro'),
-        lastUpdated: $('lastUpdated'),
-        btnRefresh: $('btnRefresh'),
-        guardBadge: $('guardBadge'),
-        swLive2s: $('swLive2s'),
-        swKeepAlive: $('swKeepAlive'),
-        swDemo: $('swDemo'),
-        valTemp: $('valTemp'),
-        barTemp: $('barTemp'),
-        valLight: $('valLight'),
-        pctLight: $('pctLight'),
-        barLight: $('barLight'),
-        valMic: $('valMic'),
-        pctMic: $('pctMic'),
-        barMic: $('barMic'),
-        valSteps: $('valSteps'),
-        barSteps: $('barSteps'),
-        btnStepReset: $('btnStepReset'),
-        valVcc: $('valVcc'),
-        tagVcc: $('tagVcc'),
-        barVcc: $('barVcc'),
-        valCpu: $('valCpu'),
-        tagCpu: $('tagCpu'),
-        barCpu: $('barCpu'),
-        valRssi: $('valRssi'),
-        valSigPct: $('valSigPct'),
-        valRange: $('valRange'),
-        tagSigSrc: $('tagSigSrc'),
-        sigBars: $('sigBars'),
-        barSig: $('barSig'),
-        swPower: $('swPower'),
-        swGyro: $('swGyro'),
-        swSound: $('swSound'),
-        swPhoneAuto: $('swPhoneAuto'),
+        kaStatusBadge: $('kaStatusBadge'),
+        swDisplay: $('swDisplay'),
+        swFlip: $('swFlip'),
+        swAudio: $('swAudio'),
         swVibe: $('swVibe'),
+        swKeepAlive: $('swKeepAlive'),
         rngBrt: $('rngBrt'),
         badgeBrt: $('badgeBrt'),
         rngVol: $('rngVol'),
@@ -2447,25 +2375,48 @@
         btnVoice: $('btnVoice'),
         rngSpeed: $('rngSpeed'),
         badgeSpeed: $('badgeSpeed'),
-        btnArm: $('btnArm'),
-        btnBoardSiren: $('btnBoardSiren'),
-        btnClapFind: $('btnClapFind'),
-        btnDisarmAll: $('btnDisarmAll'),
-        alarmModeBadge: $('alarmModeBadge'),
-        rngAlarmVol: $('rngAlarmVol'),
-        badgeAlarmVol: $('badgeAlarmVol'),
-        btnTestAlarm: $('btnTestAlarm'),
-        btnSilence: $('btnSilence'),
+        compassBadge: $('compassBadge'),
+        dirSwitchRow: $('dirSwitchRow'),
+        swDirection: $('swDirection'),
+        compassBody: $('compassBody'),
+        compassCanvas: $('compassCanvas'),
+        compassCardinal: $('compassCardinal'),
+        compassDeg: $('compassDeg'),
+        compassInter: $('compassInter'),
+        compassMeta: $('compassMeta'),
+        btnReZero: $('btnReZero'),
+        btnBoardCompass: $('btnBoardCompass'),
+        hbBadge: $('hbBadge'),
+        hbDot: $('hbDot'),
+        hbText: $('hbText'),
+        btnRefresh: $('btnRefresh'),
+        btnResetSteps: $('btnResetSteps'),
+        swLive2s: $('swLive2s'),
+        valTemp: $('valTemp'),
+        barTemp: $('barTemp'),
+        valLight: $('valLight'),
+        pctLight: $('pctLight'),
+        barLight: $('barLight'),
+        valMic: $('valMic'),
+        pctMic: $('pctMic'),
+        barMic: $('barMic'),
+        valSteps: $('valSteps'),
+        barSteps: $('barSteps'),
+        valVcc: $('valVcc'),
+        tagVcc: $('tagVcc'),
+        barVcc: $('barVcc'),
+        valCpu: $('valCpu'),
+        tagCpu: $('tagCpu'),
+        barCpu: $('barCpu'),
         toastHost: $('toastHost')
       };
 
       const heroCtx = el.heroCanvas.getContext('2d');
       const compassCtx = el.compassCanvas.getContext('2d');
-      const gyroCtx = el.gyroCanvas.getContext('2d');
       const tileContexts = [];
 
       /* ========================================================================
-         SUPERSAMPLED 4K HiDPI CANVAS HELPER
+         4K HiDPI CANVAS SETUP & UTILITIES
          ======================================================================== */
       function setupHiDpi(canvas, ctx, cssW, cssH, maxDpr) {
         const dpr = Math.min(window.devicePixelRatio || 2, maxDpr || 4);
@@ -2477,17 +2428,17 @@
       function initCanvases() {
         setupHiDpi(el.heroCanvas, heroCtx, 280, 224, 4);
         setupHiDpi(el.compassCanvas, compassCtx, 136, 136, 4);
-        setupHiDpi(el.gyroCanvas, gyroCtx, 118, 118, 4);
       }
 
       function sleep(ms) {
         return new Promise((r) => setTimeout(r, ms));
       }
 
+      /* Synchronous Android haptic vibration inside gesture */
       function vibrateNow(pattern) {
         if (!state.haptics) return;
         if (typeof navigator !== 'undefined' && typeof navigator.vibrate === 'function') {
-          try { navigator.vibrate(pattern); } catch (e) {}
+          try { navigator.vibrate(pattern !== undefined ? pattern : 25); } catch (e) {}
         }
       }
 
@@ -2503,8 +2454,18 @@
         }, 1650);
       }
 
+      function flashTxTag(cmd) {
+        const shortCmd = cmd.length > 10 ? cmd.slice(0, 10) + '…' : cmd;
+        el.txTag.textContent = 'TX: ' + shortCmd;
+        el.txTag.classList.add('show');
+        if (state.txTagTimer) clearTimeout(state.txTagTimer);
+        state.txTagTimer = setTimeout(() => {
+          el.txTag.classList.remove('show');
+        }, 1000);
+      }
+
       /* ========================================================================
-         APPEARANCE ENGINE: 5 THEMES + NORMAL/NOTHING FONT + CYAN/NOTHING MATRIX
+         THEMES, LETTER STYLE & MATRIX COLOR PALETTES
          ======================================================================== */
       function parseHexRgb(hex) {
         const c = String(hex || '').replace('#', '').trim();
@@ -2520,12 +2481,10 @@
 
       function refreshPalettes() {
         const cs = getComputedStyle(document.documentElement);
-        state.matrixBgHex = cs.getPropertyValue('--matrix-bg').trim() || '#00E5FF';
         state.ledOnRgb = parseHexRgb(cs.getPropertyValue('--matrix-led-on').trim() || '#000000');
         state.ledOffStyle = cs.getPropertyValue('--matrix-led-off').trim() || 'rgba(0,0,0,0.13)';
-        state.matrixAccentHex = cs.getPropertyValue('--matrix-accent').trim() || '#000000';
         state.compassPalette = {
-          ring:  cs.getPropertyValue('--compass-ring').trim() || 'rgba(17,17,17,0.18)',
+          ring:  cs.getPropertyValue('--compass-ring').trim() || 'rgba(17,17,17,0.20)',
           tick:  cs.getPropertyValue('--compass-tick').trim() || 'rgba(17,17,17,0.34)',
           major: cs.getPropertyValue('--compass-major').trim() || '#111111',
           label: cs.getPropertyValue('--compass-label').trim() || '#111111',
@@ -2544,7 +2503,7 @@
         drawCompassDial();
         drawHeroBoard(performance.now());
         if (persist) {
-          try { localStorage.setItem('mb_kc_font_v6', f); } catch (e) {}
+          try { localStorage.setItem('mb_kc_font_v9', f); } catch (e) {}
         }
       }
 
@@ -2559,12 +2518,12 @@
         drawHeroBoard(performance.now());
         paintVisibleTiles(true);
         if (persist) {
-          try { localStorage.setItem('mb_kc_matrix_v6', m); } catch (e) {}
+          try { localStorage.setItem('mb_kc_matrix_v9', m); } catch (e) {}
         }
       }
 
       function applyTheme(key, isUserClick) {
-        const t = THEMES[key] ? key : 'white-yellow';
+        const t = THEMES[key] ? key : 'gold-white';
         state.theme = t;
         document.documentElement.setAttribute('data-theme', t);
         el.metaThemeColor.setAttribute('content', THEMES[t].bg);
@@ -2579,7 +2538,7 @@
           } else {
             applyMatrixStyle('cyan', true);
           }
-          try { localStorage.setItem('mb_kc_theme_v6', t); } catch (e) {}
+          try { localStorage.setItem('mb_kc_theme_v9', t); } catch (e) {}
         }
         refreshPalettes();
         drawHeroBoard(performance.now());
@@ -2588,7 +2547,344 @@
       }
 
       /* ========================================================================
-         PIXEL-IDENTICAL 5x5 BITMASK DECODER & 4K MICRO:BIT BOARD RENDERER
+         8-TONE WEB AUDIO MOBILE SIREN SYNTHESIZER + 0.5s PREVIEW ENGINE
+         ======================================================================== */
+      const PhoneSiren = {
+        ctx: null,
+        masterGain: null,
+        active: false,
+        previewing: false,
+        nodes: [],
+        loopTimer: null,
+        vibeTimer: null,
+        previewTimer: null,
+
+        ensureCtx() {
+          try {
+            const AC = window.AudioContext || window.webkitAudioContext;
+            if (!AC) return null;
+            if (!this.ctx) {
+              this.ctx = new AC();
+              this.masterGain = this.ctx.createGain();
+              this.masterGain.gain.value = 0.88;
+              this.masterGain.connect(this.ctx.destination);
+            }
+            if (this.ctx.state === 'suspended') {
+              this.ctx.resume().catch(() => {});
+            }
+            return this.ctx;
+          } catch (e) {
+            return null;
+          }
+        },
+
+        clearNodes() {
+          for (const n of this.nodes) {
+            try { if (typeof n.stop === 'function') n.stop(); } catch (e) {}
+            try { if (typeof n.disconnect === 'function') n.disconnect(); } catch (e) {}
+          }
+          this.nodes = [];
+        },
+
+        stopPreview() {
+          if (this.previewTimer) {
+            clearTimeout(this.previewTimer);
+            this.previewTimer = null;
+          }
+          if (this.previewing && !this.active) {
+            this.clearNodes();
+            this.previewing = false;
+          }
+        },
+
+        /* Synthesize one cycle of the chosen tone (0..7) and return cycle duration ms */
+        playToneCycle(toneIdx, isPreview) {
+          const ctx = this.ensureCtx();
+          if (!ctx) return 1000;
+          this.clearNodes();
+
+          const t = ctx.currentTime;
+          const dest = this.masterGain;
+          const level = isPreview ? 0.48 : 0.80;
+
+          switch (toneIdx) {
+            case 0: {
+              /* 1 · Air Raid: Sweeping sawtooth warble 380Hz–1150Hz */
+              const dur = isPreview ? 0.5 : 1.8;
+              const o1 = ctx.createOscillator();
+              const o2 = ctx.createOscillator();
+              const g = ctx.createGain();
+              o1.type = 'sawtooth';
+              o2.type = 'sawtooth';
+              g.gain.setValueAtTime(level * 0.52, t);
+              o1.frequency.setValueAtTime(380, t);
+              o1.frequency.exponentialRampToValueAtTime(1150, t + dur * 0.52);
+              o1.frequency.exponentialRampToValueAtTime(380, t + dur);
+              o2.frequency.setValueAtTime(389, t);
+              o2.frequency.exponentialRampToValueAtTime(1165, t + dur * 0.52);
+              o2.frequency.exponentialRampToValueAtTime(389, t + dur);
+              o1.connect(g); o2.connect(g); g.connect(dest);
+              o1.start(t); o2.start(t);
+              o1.stop(t + dur + 0.04); o2.stop(t + dur + 0.04);
+              this.nodes.push(o1, o2, g);
+              return 1800;
+            }
+            case 1: {
+              /* 2 · Police Yelp: Rapid aggressive 650Hz–1650Hz chirp */
+              const reps = isPreview ? 2 : 3;
+              const step = 0.26;
+              const o = ctx.createOscillator();
+              const g = ctx.createGain();
+              o.type = 'sawtooth';
+              g.gain.setValueAtTime(level * 0.72, t);
+              for (let i = 0; i < reps; i++) {
+                const s = t + i * step;
+                o.frequency.setValueAtTime(650, s);
+                o.frequency.exponentialRampToValueAtTime(1650, s + step * 0.5);
+                o.frequency.exponentialRampToValueAtTime(650, s + step);
+              }
+              o.connect(g); g.connect(dest);
+              o.start(t);
+              o.stop(t + reps * step + 0.04);
+              this.nodes.push(o, g);
+              return Math.round(reps * step * 1000);
+            }
+            case 2: {
+              /* 3 · Wail Siren: Long dramatic 450Hz–1400Hz wail */
+              const dur = isPreview ? 0.5 : 2.6;
+              const o1 = ctx.createOscillator();
+              const o2 = ctx.createOscillator();
+              const g = ctx.createGain();
+              o1.type = 'sawtooth';
+              o2.type = 'triangle';
+              g.gain.setValueAtTime(level * 0.60, t);
+              o1.frequency.setValueAtTime(450, t);
+              o1.frequency.exponentialRampToValueAtTime(1400, t + dur * 0.45);
+              o1.frequency.exponentialRampToValueAtTime(450, t + dur);
+              o2.frequency.setValueAtTime(900, t);
+              o2.frequency.exponentialRampToValueAtTime(2800, t + dur * 0.45);
+              o2.frequency.exponentialRampToValueAtTime(900, t + dur);
+              o1.connect(g); o2.connect(g); g.connect(dest);
+              o1.start(t); o2.start(t);
+              o1.stop(t + dur + 0.04); o2.stop(t + dur + 0.04);
+              this.nodes.push(o1, o2, g);
+              return 2600;
+            }
+            case 3: {
+              /* 4 · Tactical Horn: Harsh dual-oscillator detuned brass klaxon bursts */
+              const reps = isPreview ? 1 : 2;
+              const o1 = ctx.createOscillator();
+              const o2 = ctx.createOscillator();
+              const filt = ctx.createBiquadFilter();
+              const g = ctx.createGain();
+              o1.type = 'sawtooth';
+              o2.type = 'square';
+              o1.frequency.setValueAtTime(311, t);
+              o2.frequency.setValueAtTime(389, t);
+              filt.type = 'lowpass';
+              filt.frequency.setValueAtTime(1850, t);
+              filt.Q.setValueAtTime(3.2, t);
+              g.gain.setValueAtTime(0.001, t);
+              for (let i = 0; i < reps; i++) {
+                const s = t + i * 0.52;
+                g.gain.setValueAtTime(level * 0.85, s);
+                g.gain.setValueAtTime(level * 0.85, s + 0.34);
+                g.gain.setValueAtTime(0.001, s + 0.37);
+              }
+              o1.connect(filt); o2.connect(filt); filt.connect(g); g.connect(dest);
+              o1.start(t); o2.start(t);
+              o1.stop(t + reps * 0.52 + 0.04); o2.stop(t + reps * 0.52 + 0.04);
+              this.nodes.push(o1, o2, filt, g);
+              return 1040;
+            }
+            case 4: {
+              /* 5 · Panic Pulse: Piercing 2200Hz / 1700Hz rapid staccato */
+              const reps = isPreview ? 3 : 6;
+              const step = 0.16;
+              const o = ctx.createOscillator();
+              const g = ctx.createGain();
+              o.type = 'square';
+              g.gain.setValueAtTime(0.001, t);
+              for (let i = 0; i < reps; i++) {
+                const s = t + i * step;
+                o.frequency.setValueAtTime(i % 2 === 0 ? 2200 : 1700, s);
+                g.gain.setValueAtTime(level * 0.68, s);
+                g.gain.setValueAtTime(0.001, s + 0.10);
+              }
+              o.connect(g); g.connect(dest);
+              o.start(t);
+              o.stop(t + reps * step + 0.04);
+              this.nodes.push(o, g);
+              return Math.round(reps * step * 1000);
+            }
+            case 5: {
+              /* 6 · Sonar Alarm: Sharp 1480Hz resonant ping with decay pulse */
+              const reps = isPreview ? 1 : 2;
+              const step = 0.56;
+              const o1 = ctx.createOscillator();
+              const o2 = ctx.createOscillator();
+              const g = ctx.createGain();
+              o1.type = 'sine';
+              o2.type = 'triangle';
+              o1.frequency.setValueAtTime(1480, t);
+              o2.frequency.setValueAtTime(2960, t);
+              g.gain.setValueAtTime(0.001, t);
+              for (let i = 0; i < reps; i++) {
+                const s = t + i * step;
+                g.gain.setValueAtTime(0.001, s);
+                g.gain.linearRampToValueAtTime(level * 0.92, s + 0.012);
+                g.gain.exponentialRampToValueAtTime(0.002, s + 0.44);
+              }
+              o1.connect(g); o2.connect(g); g.connect(dest);
+              o1.start(t); o2.start(t);
+              o1.stop(t + reps * step + 0.04); o2.stop(t + reps * step + 0.04);
+              this.nodes.push(o1, o2, g);
+              return Math.round(reps * step * 1000);
+            }
+            case 6: {
+              /* 7 · Nuclear Klaxon: Heavy industrial low-mid square/sawtooth buzzer */
+              const reps = isPreview ? 1 : 2;
+              const step = 0.78;
+              const o1 = ctx.createOscillator();
+              const o2 = ctx.createOscillator();
+              const filt = ctx.createBiquadFilter();
+              const g = ctx.createGain();
+              o1.type = 'square';
+              o2.type = 'sawtooth';
+              o1.frequency.setValueAtTime(196, t);
+              o2.frequency.setValueAtTime(247, t);
+              filt.type = 'lowpass';
+              filt.frequency.setValueAtTime(1250, t);
+              g.gain.setValueAtTime(0.001, t);
+              for (let i = 0; i < reps; i++) {
+                const s = t + i * step;
+                g.gain.setValueAtTime(level * 0.85, s);
+                g.gain.setValueAtTime(level * 0.85, s + 0.50);
+                g.gain.setValueAtTime(0.001, s + 0.54);
+              }
+              o1.connect(filt); o2.connect(filt); filt.connect(g); g.connect(dest);
+              o1.start(t); o2.start(t);
+              o1.stop(t + reps * step + 0.04); o2.stop(t + reps * step + 0.04);
+              this.nodes.push(o1, o2, filt, g);
+              return Math.round(reps * step * 1000);
+            }
+            case 7:
+            default: {
+              /* 8 · Cyber Alert: High-tech descending 2400Hz -> 700Hz sweep pulse */
+              const reps = isPreview ? 2 : 3;
+              const step = 0.34;
+              const o = ctx.createOscillator();
+              const g = ctx.createGain();
+              o.type = 'sawtooth';
+              g.gain.setValueAtTime(0.001, t);
+              for (let i = 0; i < reps; i++) {
+                const s = t + i * step;
+                o.frequency.setValueAtTime(2400, s);
+                o.frequency.exponentialRampToValueAtTime(700, s + 0.25);
+                g.gain.setValueAtTime(level * 0.72, s);
+                g.gain.exponentialRampToValueAtTime(0.01, s + 0.27);
+              }
+              o.connect(g); g.connect(dest);
+              o.start(t);
+              o.stop(t + reps * step + 0.04);
+              this.nodes.push(o, g);
+              return Math.round(reps * step * 1000);
+            }
+          }
+        },
+
+        preview(toneIdx) {
+          if (this.active) return;
+          this.stopPreview();
+          this.previewing = true;
+          this.playToneCycle(toneIdx, true);
+          this.previewTimer = setTimeout(() => {
+            this.previewTimer = null;
+            if (!this.active) {
+              this.clearNodes();
+              this.previewing = false;
+            }
+          }, 500);
+        },
+
+        trigger(reason, force) {
+          if (reason) {
+            el.alertReason.textContent = reason;
+            el.alertBanner.classList.add('active');
+            setGuardUI('ALERT!', 'danger');
+          }
+          if (!force && !state.autoSiren) return;
+
+          this.stopPreview();
+          if (this.loopTimer) { clearInterval(this.loopTimer); this.loopTimer = null; }
+          if (this.vibeTimer) { clearInterval(this.vibeTimer); this.vibeTimer = null; }
+
+          this.active = true;
+          syncSirenButtonsUI();
+
+          const pat = [320, 100, 320, 100, 500, 120];
+          vibrateNow(pat);
+          this.vibeTimer = setInterval(() => {
+            if (this.active) vibrateNow(pat);
+          }, 1480);
+
+          const startLoop = () => {
+            if (!this.active) return;
+            const ms = this.playToneCycle(state.mobileTone, false);
+            if (this.loopTimer) clearInterval(this.loopTimer);
+            this.loopTimer = setInterval(() => {
+              if (!this.active) return;
+              this.playToneCycle(state.mobileTone, false);
+            }, ms);
+          };
+
+          startLoop();
+        },
+
+        switchLiveTone() {
+          if (!this.active) return;
+          if (this.loopTimer) { clearInterval(this.loopTimer); this.loopTimer = null; }
+          const ms = this.playToneCycle(state.mobileTone, false);
+          this.loopTimer = setInterval(() => {
+            if (!this.active) return;
+            this.playToneCycle(state.mobileTone, false);
+          }, ms);
+          syncSirenButtonsUI();
+        },
+
+        stop(hideBanner) {
+          this.stopPreview();
+          this.active = false;
+          if (this.loopTimer) { clearInterval(this.loopTimer); this.loopTimer = null; }
+          if (this.vibeTimer) { clearInterval(this.vibeTimer); this.vibeTimer = null; }
+          this.clearNodes();
+          if (typeof navigator !== 'undefined' && typeof navigator.vibrate === 'function') {
+            try { navigator.vibrate(0); } catch (e) {}
+          }
+          if (hideBanner) el.alertBanner.classList.remove('active');
+          syncSirenButtonsUI();
+        }
+      };
+
+      function syncSirenButtonsUI() {
+        el.btnMobileSiren.textContent = PhoneSiren.active ? 'Mobile Siren STOP' : 'Mobile Siren ON';
+        el.btnMobileSiren.classList.toggle('active', PhoneSiren.active);
+
+        document.querySelectorAll('[data-board-tone]').forEach((b) => {
+          b.classList.toggle('active', Number(b.dataset.boardTone) === state.boardTone);
+        });
+        el.boardToneBadge.textContent = BOARD_TONE_NAMES[state.boardTone] || BOARD_TONE_NAMES[2];
+
+        document.querySelectorAll('[data-mobile-tone]').forEach((b) => {
+          const isSel = Number(b.dataset.mobileTone) === state.mobileTone;
+          b.classList.toggle('active', isSel && !PhoneSiren.active);
+          b.classList.toggle('mobile-active-ring', isSel && PhoneSiren.active);
+        });
+        el.mobileToneBadge.textContent = MOBILE_TONE_NAMES[state.mobileTone] || MOBILE_TONE_NAMES[0];
+      }
+
+      /* ========================================================================
+         5x5 BITMASK DECODER & 4K HiDPI MICRO:BIT V2 PREVIEW RENDERER
          ======================================================================== */
       function bitAt(mask, x, y) {
         return ((mask >> ((4 - y) * 5 + (4 - x))) & 1) === 1;
@@ -2679,11 +2975,7 @@
 
       function getModePreviewMask(modeId, now) {
         if (modeId === 4 || modeId === 5) {
-          // Mic Bars / Mic Fill
-          const lvl = state.demo
-            ? (45 + Math.round(Math.sin(now * 0.008) * 35 + Math.cos(now * 0.017) * 25 + 60))
-            : state.latestMic;
-          const rowsLit = Math.min(5, Math.ceil((lvl / 255) * 5));
+          const rowsLit = Math.min(5, Math.max(1, Math.ceil((state.latestMic / 255) * 5)));
           let m = 0;
           for (let r = 0; r < rowsLit; r++) {
             const y = 4 - r;
@@ -2692,7 +2984,6 @@
           return m;
         }
         if (modeId === 6) {
-          // Waterfall
           const shift = Math.floor(now / Math.max(70, tempoCycleMs() * 0.25)) % 5;
           let m = 0;
           const off = [0, 2, 4, 1, 3];
@@ -2709,27 +3000,27 @@
           return glyphRowsToMask(FONT_5X5[d] || FONT_5X5['0']);
         }
         if (modeId === 9) return (Math.floor(now / 260) % 2 === 0) ? 4674698 : 22483281;
-        if (modeId === 10) return 6992550;
+        if (modeId === 10) return 6994598; /* Fixed BT Beacon with center pixel lit */
         if (modeId === 11) {
-          const ch = state.compassHeading >= 0 ? headingToCardinal(state.compassHeading).charAt(0) : 'N';
+          const ch = (state.dirEnabled && state.compassHeading >= 0)
+            ? headingToCardinal(state.compassHeading).charAt(0)
+            : 'N';
           return glyphRowsToMask(FONT_5X5[ch] || FONT_5X5['N']);
         }
         return -1;
       }
 
-      /* Draws the complete 4K HiDPI micro:bit V2 face: bezel, touch logo, A/B buttons, pins & 5x5 matrix */
       function drawHeroBoard(now) {
         const W = 280, H = 224;
         const isNothingMatrix = state.matrixMode === 'nothing-bw';
         const bg = isNothingMatrix ? '#000000' : '#00E5FF';
-        const borderCol = isNothingMatrix ? '#333333' : '#000000';
+        const borderCol = isNothingMatrix ? '#3B3B3F' : '#000000';
         const ink = isNothingMatrix ? '#FFFFFF' : '#000000';
         const logoCol = isNothingMatrix ? '#D71921' : '#000000';
         const btnBg = isNothingMatrix ? 'rgba(255,255,255,0.09)' : 'rgba(0,0,0,0.09)';
 
         heroCtx.clearRect(0, 0, W, H);
 
-        // Board body
         roundRectPath(heroCtx, 2, 2, W - 4, H - 4, 20);
         heroCtx.fillStyle = bg;
         heroCtx.fill();
@@ -2737,7 +3028,7 @@
         heroCtx.strokeStyle = borderCol;
         heroCtx.stroke();
 
-        // Top touch logo pill
+        // Top touch logo
         roundRectPath(heroCtx, W / 2 - 22, 14, 44, 13, 6.5);
         heroCtx.fillStyle = logoCol;
         heroCtx.fill();
@@ -2747,11 +3038,10 @@
         heroCtx.arc(W / 2 + 8, 20.5, 2.3, 0, Math.PI * 2);
         heroCtx.fill();
 
-        // Tactile A & B buttons
-        const btnFont = state.fontMode === 'nothing'
+        // Hardware A & B buttons
+        heroCtx.font = state.fontMode === 'nothing'
           ? '900 11px ui-monospace, Menlo, Consolas, monospace'
           : '900 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
-        heroCtx.font = btnFont;
         heroCtx.textAlign = 'center';
         heroCtx.textBaseline = 'middle';
 
@@ -2775,7 +3065,7 @@
         drawHwBtn(32, 112, 'A');
         drawHwBtn(W - 32, 112, 'B');
 
-        // Bottom edge connector pins (0, 1, 2, 3V, GND + notch grooves)
+        // Edge connector pins
         const pinLabels = ['0', '1', '2', '3V', 'GND'];
         const pinXs = [44, 92, 140, 188, 236];
         for (let i = 0; i < 5; i++) {
@@ -2798,30 +3088,14 @@
           heroCtx.fillText(pinLabels[i], px, H - 29);
         }
 
-        // 5x5 LED matrix area
+        // 5x5 LED matrix
         const mSize = 136;
         const mx = (W - mSize) / 2;
         const my = 42;
-        const bScale = (!state.ledPower || state.halted) ? 0 : (state.brightness / 255);
+        const bScale = (!state.ledDisplay || state.halted) ? 0 : (state.brightness / 255);
 
         if (bScale <= 0.01) {
           drawDotsInRect(heroCtx, mx, my, mSize, 0, 0, 0, 0, true);
-          return;
-        }
-
-        if (state.calibrating) {
-          // Animated single spinning dot around outer ring during manual calibration
-          const ring = [
-            [0,0],[1,0],[2,0],[3,0],[4,0],[4,1],[4,2],[4,3],[4,4],
-            [3,4],[2,4],[1,4],[0,4],[0,3],[0,2],[0,1]
-          ];
-          const step = Math.floor(now / 70) % ring.length;
-          let cm = 1 << ((4 - 2) * 5 + (4 - 2)); // center dot
-          for (let k = 0; k < 3; k++) {
-            const [rx, ry] = ring[(step - k + ring.length) % ring.length];
-            cm |= (1 << ((4 - ry) * 5 + (4 - rx)));
-          }
-          drawDotsInRect(heroCtx, mx, my, mSize, cm, cm, 0, bScale, true);
           return;
         }
 
@@ -2865,7 +3139,7 @@
       }
 
       /* ========================================================================
-         4K LIVE COMPASS DIAL + GYRO CALIBRATION 360° RING
+         4K HiDPI 120FPS COMPASS DIAL & MANUAL DIRECTION SENSOR
          ======================================================================== */
       function drawCompassDial() {
         const size = 136, cx = size / 2, cy = size / 2, R = 60;
@@ -2873,14 +3147,12 @@
 
         compassCtx.clearRect(0, 0, size, size);
 
-        // Outer hairline ring
         compassCtx.beginPath();
         compassCtx.arc(cx, cy, R, 0, Math.PI * 2);
         compassCtx.strokeStyle = p.ring;
         compassCtx.lineWidth = 1.3;
         compassCtx.stroke();
 
-        // 72 precision ticks (every 5°)
         for (let i = 0; i < 72; i++) {
           const deg = i * 5;
           const rad = ((deg - 90) * Math.PI) / 180;
@@ -2895,7 +3167,6 @@
           compassCtx.stroke();
         }
 
-        // Cardinal labels N / E / S / W
         compassCtx.font = state.fontMode === 'nothing'
           ? '900 10.5px ui-monospace, Menlo, Consolas, monospace'
           : '900 10.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
@@ -2913,10 +3184,10 @@
           compassCtx.fillText(c.t, c.x, c.y);
         }
 
-        // Needle
+        const activeNeedle = state.dirEnabled && state.compassHeading >= 0;
         compassCtx.save();
         compassCtx.translate(cx, cy);
-        compassCtx.globalAlpha = state.compassHeading >= 0 ? 1 : 0.32;
+        compassCtx.globalAlpha = activeNeedle ? 1 : 0.28;
         compassCtx.rotate((state.compassRenderDeg * Math.PI) / 180);
 
         compassCtx.beginPath();
@@ -2947,141 +3218,60 @@
         compassCtx.restore();
       }
 
-      function drawGyroRing(now, progress) {
-        const size = 118, cx = 59, cy = 59;
-        const p = state.compassPalette;
-        gyroCtx.clearRect(0, 0, size, size);
+      function syncDirectionUI() {
+        el.swDirection.checked = state.dirEnabled;
+        el.dirSwitchRow.classList.toggle('active', state.dirEnabled);
+        el.compassBody.classList.toggle('idle', !state.dirEnabled);
+        el.btnReZero.classList.toggle('is-disabled', !state.dirEnabled);
+        el.btnBoardCompass.classList.toggle('is-disabled', !state.dirEnabled);
 
-        // Outer static track
-        gyroCtx.beginPath();
-        gyroCtx.arc(cx, cy, 48, 0, Math.PI * 2);
-        gyroCtx.strokeStyle = p.ring;
-        gyroCtx.lineWidth = 5;
-        gyroCtx.stroke();
-
-        // Active 360-degree sweep progress arc
-        const startA = -Math.PI / 2;
-        const endA = startA + Math.max(0.04, progress) * Math.PI * 2;
-        gyroCtx.beginPath();
-        gyroCtx.arc(cx, cy, 48, startA, endA);
-        gyroCtx.strokeStyle = p.north;
-        gyroCtx.lineWidth = 5.5;
-        gyroCtx.lineCap = 'round';
-        gyroCtx.stroke();
-
-        // Inner spinning gimbal ellipse
-        const spin = (now * 0.0038) % (Math.PI * 2);
-        gyroCtx.save();
-        gyroCtx.translate(cx, cy);
-        gyroCtx.rotate(spin);
-        gyroCtx.beginPath();
-        gyroCtx.ellipse(0, 0, 31, 14, 0, 0, Math.PI * 2);
-        gyroCtx.strokeStyle = p.major;
-        gyroCtx.lineWidth = 1.8;
-        gyroCtx.stroke();
-
-        gyroCtx.rotate(Math.PI / 2);
-        gyroCtx.beginPath();
-        gyroCtx.ellipse(0, 0, 31, 14, 0, 0, Math.PI * 2);
-        gyroCtx.strokeStyle = p.tick;
-        gyroCtx.lineWidth = 1.4;
-        gyroCtx.stroke();
-
-        // Orbiting dot
-        gyroCtx.beginPath();
-        gyroCtx.arc(31, 0, 4.2, 0, Math.PI * 2);
-        gyroCtx.fillStyle = p.north;
-        gyroCtx.fill();
-        gyroCtx.restore();
-
-        // Center degree percentage
-        gyroCtx.font = '900 13px ui-monospace, Menlo, Consolas, monospace';
-        gyroCtx.fillStyle = p.major;
-        gyroCtx.textAlign = 'center';
-        gyroCtx.textBaseline = 'middle';
-        gyroCtx.fillText(Math.round(progress * 100) + '%', cx, cy);
-      }
-
-      function updateCompassReading(rawHeading) {
-        const n = Number(rawHeading);
-        if (!Number.isFinite(n)) return;
-
-        if (n < 0) {
+        if (!state.dirEnabled) {
           state.compassHeading = -1;
-          state.compassCalibrated = false;
-          el.compassCardinal.textContent = 'UNCALIBRATED';
-          el.compassCardinal.classList.add('uncal');
+          el.compassBadge.textContent = 'OFF';
+          el.compassBadge.className = 'badge';
+          el.compassCardinal.textContent = 'OFF';
+          el.compassCardinal.classList.add('off-state');
           el.compassDeg.textContent = '---°';
           el.compassInter.textContent = '--';
-          el.compassStatusBadge.textContent = 'Tap Calibrate';
-          el.compassStatusBadge.className = 'badge warn';
-          el.compassMeta.textContent = 'Compass needs calibration. Tap Calibrate Compass below.';
+          el.compassMeta.textContent = 'Direction is OFF — switch ON when needed.';
           drawCompassDial();
+        } else {
+          el.compassBadge.textContent = 'ACTIVE';
+          el.compassBadge.className = 'badge ok';
+          if (state.compassHeading < 0) {
+            el.compassCardinal.textContent = 'ROTATE';
+            el.compassCardinal.classList.remove('off-state');
+            el.compassDeg.textContent = '---°';
+            el.compassInter.textContent = '--';
+            el.compassMeta.textContent = 'Rotate keychain smoothly to auto-zero, then tap Refresh Now.';
+          }
+          drawCompassDial();
+        }
+      }
+
+      function updateCompassHeading(rawHeading) {
+        if (!state.dirEnabled) return;
+        const n = Number(rawHeading);
+        if (!Number.isFinite(n) || n < 0) {
+          state.compassHeading = -1;
+          syncDirectionUI();
           return;
         }
-
         const deg = ((Math.round(n) % 360) + 360) % 360;
         state.compassHeading = deg;
-        state.compassCalibrated = true;
         state.compassTargetDeg = deg;
-
         const card = headingToCardinal(deg);
         const inter = headingToInter(deg);
+
         el.compassCardinal.textContent = card;
-        el.compassCardinal.classList.remove('uncal');
+        el.compassCardinal.classList.remove('off-state');
         el.compassDeg.textContent = String(deg).padStart(3, '0') + '°';
         el.compassInter.textContent = inter;
-        el.compassStatusBadge.textContent = 'Calibrated';
-        el.compassStatusBadge.className = 'badge ok';
-        el.compassMeta.textContent = state.demo
-          ? `Simulated compass • ${card} (${inter})`
-          : `Live magnetometer • ${card} (${inter})`;
-      }
-
-      function startGyroCalibration(sendCommand) {
-        if (state.gyroTimer) { clearTimeout(state.gyroTimer); state.gyroTimer = null; }
-        state.calibrating = true;
-        state.gyroStartAt = performance.now();
-        el.gyroOverlay.classList.add('active');
-        el.gyroStepText.textContent = 'Calibrating Magnetometer...';
-        el.gyroCountdown.textContent = '4.0s';
-        el.gyroProgressFill.style.transform = 'scaleX(0)';
-        syncConnectionUI();
-
-        if (sendCommand) {
-          enqueueBle('K:1', null);
-        }
-
-        state.gyroTimer = setTimeout(() => {
-          finishGyroCalibration(true);
-        }, 4200);
-      }
-
-      function finishGyroCalibration(requestStat) {
-        if (!state.calibrating) return;
-        if (state.gyroTimer) { clearTimeout(state.gyroTimer); state.gyroTimer = null; }
-        state.calibrating = false;
-        state.compassCalibrated = true;
-        el.gyroOverlay.classList.remove('active');
-        el.compassStatusBadge.textContent = 'Calibrated';
-        el.compassStatusBadge.className = 'badge ok';
-        syncConnectionUI();
-        vibrateNow([22, 35, 22]);
-        showToast('Compass Calibrated');
-        if (requestStat) {
-          enqueueBle('S:1', 'S');
-        }
-      }
-
-      function cancelGyroCalibration() {
-        if (state.gyroTimer) { clearTimeout(state.gyroTimer); state.gyroTimer = null; }
-        state.calibrating = false;
-        el.gyroOverlay.classList.remove('active');
-        syncConnectionUI();
+        el.compassMeta.textContent = `Live Heading • ${card} (${inter})`;
       }
 
       /* ========================================================================
-         64-ICON GRID BUILDER & SMART RENDERER
+         64-ICON ANIMATION GRID BUILDER
          ======================================================================== */
       function buildAnimGrid() {
         const frag = document.createDocumentFragment();
@@ -3090,7 +3280,7 @@
           btn.type = 'button';
           btn.className = 'led-tile';
           btn.dataset.animIdx = String(i);
-          btn.setAttribute('aria-label', 'LED Animation Pattern');
+          btn.setAttribute('aria-label', 'LED Animation ' + (i + 1));
 
           const cvs = document.createElement('canvas');
           const ctx = cvs.getContext('2d');
@@ -3099,7 +3289,7 @@
           tileContexts.push(ctx);
 
           btn.addEventListener('click', () => {
-            vibrateNow(18);
+            vibrateNow(25);
             onTileTap(i);
           });
           frag.appendChild(btn);
@@ -3129,21 +3319,19 @@
       function onTileTap(idx) {
         unlockKeepAliveAudio();
         if (state.lockedAnim === idx) {
-          // Unlock back to Auto Loop -> A:0
           clearQuickMsgState(false);
           clearTextPreview();
           state.halted = false;
           state.lockedAnim = -1;
           state.activeModeId = 0;
-          state.activeModeName = 'Auto Loop';
+          state.activeModeName = MODE_NAMES[0];
           highlightLockedTile();
           highlightModeButton(0);
-          el.modeBadge.textContent = 'Auto Loop';
+          el.modeBadge.textContent = MODE_NAMES[0];
           el.modeBadge.className = 'badge accent';
-          setHeroStatus('Auto Loop', false);
-          syncConnectionUI();
-          enqueueBle('A:0', null);
-          showToast('Auto Loop Resumed');
+          setHeroStatus(MODE_NAMES[0], false);
+          enqueueBle('A:0');
+          showToast('Auto Loop Unlocked');
           return;
         }
         clearQuickMsgState(false);
@@ -3151,19 +3339,18 @@
         state.halted = false;
         state.lockedAnim = idx;
         state.activeModeId = 0;
-        state.activeModeName = `Icon #${idx + 1} Locked`;
+        state.activeModeName = 'Icon #' + (idx + 1);
         highlightLockedTile();
         highlightModeButton(-1);
-        el.modeBadge.textContent = `Icon #${idx + 1}`;
+        el.modeBadge.textContent = 'Icon #' + (idx + 1);
         el.modeBadge.className = 'badge accent';
-        setHeroStatus(`Icon #${idx + 1} Locked`, false);
-        syncConnectionUI();
+        setHeroStatus('Icon #' + (idx + 1), false);
         drawHeroBoard(performance.now());
-        enqueueBle('A:' + (idx + 1), null);
+        enqueueBle('A:' + (idx + 1));
       }
 
       /* ========================================================================
-         HERO STATUS, MODES, TEXT PREVIEW & QUICK MESSAGES
+         MODES, TEXT PREVIEW, QUICK MESSAGES & MASTER ACTIONS
          ======================================================================== */
       function setHeroStatus(label, isStopped) {
         el.nowPlayingName.textContent = label;
@@ -3175,13 +3362,13 @@
         document.querySelectorAll('[data-mode-id]').forEach((b) => {
           b.classList.toggle('active', Number(b.dataset.modeId) === modeId);
         });
+        el.btnArmGuard.classList.toggle('active', modeId === 9);
+        el.btnClapFinder.classList.toggle('active', modeId === 7);
       }
 
-      function setArmedUI(armed) {
-        state.armed = !!armed;
-        el.guardBadge.textContent = armed ? 'Armed' : 'Standby';
-        el.guardBadge.className = armed ? 'badge danger' : 'badge';
-        el.btnArm.classList.toggle('active', armed);
+      function setGuardUI(status, cls) {
+        el.guardBadge.textContent = status;
+        el.guardBadge.className = 'badge' + (cls ? ' ' + cls : '');
       }
 
       function clearTextPreview() {
@@ -3199,7 +3386,7 @@
           const tag = btn.querySelector('.qm-tag');
           if (tag) tag.textContent = 'Loop';
         });
-        if (sendOffCmd && had) enqueueBle('Q:0', null);
+        if (sendOffCmd && had) enqueueBle('Q:0');
       }
 
       function startHeroTextPreview(rawText, loop, statusLabel) {
@@ -3245,33 +3432,36 @@
       }
 
       function activateDisplayMode(modeId, sendCmdFlag) {
+        if (modeId === 11 && !state.dirEnabled) {
+          showToast('Turn Direction Sensor ON first');
+          return;
+        }
         clearQuickMsgState(false);
         clearTextPreview();
-        cancelGyroCalibration();
         state.halted = false;
         state.lockedAnim = -1;
         state.activeModeId = modeId;
-        state.activeModeName = MODE_NAMES[modeId] || 'Auto Loop';
+        state.activeModeName = MODE_NAMES[modeId] || MODE_NAMES[0];
+        state.armed = (modeId === 9);
         highlightLockedTile();
         highlightModeButton(modeId);
-        setArmedUI(modeId === 9);
         el.modeBadge.textContent = state.activeModeName;
         el.modeBadge.className = 'badge accent';
-        setHeroStatus(state.activeModeName === 'Board Compass' ? 'Compass' : state.activeModeName, false);
+        setHeroStatus(state.activeModeName, false);
+        setGuardUI(modeId === 9 ? 'Armed' : (modeId === 7 ? 'Clap Active' : 'Standby'), modeId === 9 ? 'danger' : '');
         syncConnectionUI();
         drawHeroBoard(performance.now());
-        if (sendCmdFlag) enqueueBle('M:' + modeId, null);
+        if (sendCmdFlag) enqueueBle('M:' + modeId);
       }
 
       function triggerNormal() {
-        MobileAlarm.stop(true);
+        PhoneSiren.stop(true);
         activateDisplayMode(0, true);
         showToast('Normal Auto Loop');
       }
 
       function triggerShowTemp() {
         clearQuickMsgState(false);
-        cancelGyroCalibration();
         state.halted = false;
         state.lockedAnim = -1;
         highlightLockedTile();
@@ -3281,25 +3471,25 @@
         el.modeBadge.className = 'badge accent';
         startHeroTextPreview(txt, false, `Temp ${txt}`);
         syncConnectionUI();
-        enqueueBle('T:0', null);
-        showToast(`Show Temp (${txt})`);
+        enqueueBle('T:0');
+        showToast('Showing Temperature');
       }
 
+      /* PRIORITY STOP ALL: clears queue & fires X:0 immediately */
       function triggerStopAll() {
-        // Clear ALL pending queued BLE commands & slider timers so X:0 fires instantaneously!
         clearAllPendingBle();
-        MobileAlarm.stop(true);
-        cancelGyroCalibration();
+        PhoneSiren.stop(true);
         clearQuickMsgState(false);
         clearTextPreview();
         state.halted = true;
+        state.armed = false;
         state.lockedAnim = -1;
         highlightLockedTile();
         highlightModeButton(-1);
-        setArmedUI(false);
         el.modeBadge.textContent = 'STOPPED';
         el.modeBadge.className = 'badge danger';
-        setHeroStatus('Halted', true);
+        setGuardUI('Stopped', '');
+        setHeroStatus('STOPPED', true);
         syncConnectionUI();
         drawHeroBoard(performance.now());
         paintVisibleTiles(false);
@@ -3307,8 +3497,31 @@
         showToast('STOP ALL Sent');
       }
 
+      /* PRIORITY DISARM BOTH: silences phone + vibration, clears queue, sends priority R:0 */
+      function triggerDisarmBoth() {
+        clearAllPendingBle();
+        PhoneSiren.stop(true);
+        clearQuickMsgState(false);
+        clearTextPreview();
+        state.halted = false;
+        state.armed = false;
+        state.lockedAnim = -1;
+        state.activeModeId = 0;
+        state.activeModeName = MODE_NAMES[0];
+        highlightLockedTile();
+        highlightModeButton(0);
+        el.modeBadge.textContent = MODE_NAMES[0];
+        el.modeBadge.className = 'badge accent';
+        setGuardUI('Disarmed', 'ok');
+        setHeroStatus(MODE_NAMES[0], false);
+        syncConnectionUI();
+        drawHeroBoard(performance.now());
+        enqueueBle('R:0', null, true);
+        showToast('Disarmed Phone & micro:bit');
+      }
+
       /* ========================================================================
-         120FPS UNIFIED RENDER LOOP (BARS + COMPASS + GYRO + MATRIX)
+         120FPS UNIFIED ANIMATION LOOP
          ======================================================================== */
       const bars = {
         temp:  { el: el.barTemp,  cur: 0, target: 0 },
@@ -3316,8 +3529,7 @@
         mic:   { el: el.barMic,   cur: 0, target: 0 },
         steps: { el: el.barSteps, cur: 0, target: 0 },
         vcc:   { el: el.barVcc,   cur: 0, target: 0 },
-        cpu:   { el: el.barCpu,   cur: 0, target: 0 },
-        sig:   { el: el.barSig,   cur: 0, target: 0 }
+        cpu:   { el: el.barCpu,   cur: 0, target: 0 }
       };
 
       function setBarTarget(key, frac) {
@@ -3330,7 +3542,6 @@
         state.lastFrameNow = now;
         const dtFactor = Math.min(1, dt / 16.6667);
 
-        // 1. 120fps GPU scaleX bars
         for (const k in bars) {
           const b = bars[k];
           const diff = b.target - b.cur;
@@ -3343,24 +3554,14 @@
           }
         }
 
-        // 2. 120fps shortest-angle spring compass needle
-        const angleDiff = ((state.compassTargetDeg - state.compassRenderDeg + 540) % 360) - 180;
-        if (Math.abs(angleDiff) > 0.08) {
-          state.compassRenderDeg = (state.compassRenderDeg + angleDiff * (0.15 * dtFactor) + 360) % 360;
-          drawCompassDial();
+        if (state.dirEnabled && state.compassHeading >= 0) {
+          const angleDiff = ((state.compassTargetDeg - state.compassRenderDeg + 540) % 360) - 180;
+          if (Math.abs(angleDiff) > 0.08) {
+            state.compassRenderDeg = (state.compassRenderDeg + angleDiff * (0.16 * dtFactor) + 360) % 360;
+            drawCompassDial();
+          }
         }
 
-        // 3. Manual Gyro Calibration animation & 4.0s countdown
-        if (state.calibrating) {
-          const elapsed = now - state.gyroStartAt;
-          const frac = Math.min(1, elapsed / 4000);
-          const rem = Math.max(0, (4000 - elapsed) / 1000);
-          el.gyroCountdown.textContent = rem.toFixed(1) + 's';
-          el.gyroProgressFill.style.transform = `scaleX(${frac.toFixed(4)})`;
-          drawGyroRing(now, frac);
-        }
-
-        // 4. Matrix morphing, auto-cycling & text playback
         if (!state.halted) {
           const cycle = tempoCycleMs();
           state.morphPhase = (state.morphPhase + dt / cycle) % 1;
@@ -3380,7 +3581,7 @@
               if (state.textLoop) state.scrollPos = 0;
               else {
                 state.scrollCols = null;
-                setHeroStatus(state.lockedAnim >= 0 ? `Icon #${state.lockedAnim + 1} Locked` : state.activeModeName, false);
+                setHeroStatus(state.lockedAnim >= 0 ? ('Icon #' + (state.lockedAnim + 1)) : state.activeModeName, false);
               }
             }
           } else if (state.flashMasks && now - state.lastTextTick >= Math.max(90, slideStepMs() * 2.1)) {
@@ -3390,7 +3591,7 @@
               if (state.textLoop) state.flashIdx = 0;
               else {
                 state.flashMasks = null;
-                setHeroStatus(state.lockedAnim >= 0 ? `Icon #${state.lockedAnim + 1} Locked` : state.activeModeName, false);
+                setHeroStatus(state.lockedAnim >= 0 ? ('Icon #' + (state.lockedAnim + 1)) : state.activeModeName, false);
               }
             }
           }
@@ -3407,185 +3608,7 @@
       }
 
       /* ========================================================================
-         8-MODE WEB AUDIO MOBILE ALARM ENGINE (100% OFFLINE SYNTHESIS)
-         Piezo Blast, Air Raid, Police Hi-Lo, Tactical Pulse,
-         Laser Sweep, Foghorn, Sonar Ping, Hyper Strobe
-         ======================================================================== */
-      const MobileAlarm = {
-        ctx: null,
-        compressor: null,
-        masterGain: null,
-        active: false,
-        nodes: [],
-        loopTimer: null,
-        vibeTimer: null,
-
-        ensureCtx() {
-          try {
-            const AC = window.AudioContext || window.webkitAudioContext;
-            if (!AC) return null;
-            if (!this.ctx) {
-              this.ctx = new AC();
-              this.compressor = this.ctx.createDynamicsCompressor();
-              this.compressor.threshold.value = -12;
-              this.compressor.knee.value = 18;
-              this.compressor.ratio.value = 8;
-              this.masterGain = this.ctx.createGain();
-              this.masterGain.gain.value = state.alarmVol;
-              this.compressor.connect(this.masterGain);
-              this.masterGain.connect(this.ctx.destination);
-            }
-            if (this.ctx.state === 'suspended') this.ctx.resume().catch(() => {});
-            this.masterGain.gain.setTargetAtTime(state.alarmVol, this.ctx.currentTime, 0.03);
-            return this.ctx;
-          } catch (e) { return null; }
-        },
-
-        setVolume(v) {
-          state.alarmVol = Math.max(0.05, Math.min(1, v));
-          if (this.masterGain && this.ctx) {
-            this.masterGain.gain.setTargetAtTime(state.alarmVol, this.ctx.currentTime, 0.03);
-          }
-        },
-
-        clearNodes() {
-          for (const n of this.nodes) {
-            try { if (n.stop) n.stop(); } catch (e) {}
-            try { if (n.disconnect) n.disconnect(); } catch (e) {}
-          }
-          this.nodes = [];
-        },
-
-        trigger(reason, force) {
-          el.alertReason.textContent = reason || 'Security Alert';
-          el.alertBanner.classList.add('active');
-          if (!force && !state.phoneAuto) return;
-          if (this.active) this.stop(false);
-
-          const ctx = this.ensureCtx();
-          this.active = true;
-
-          const pat = [300, 110, 300, 110, 480, 140];
-          vibrateNow(pat);
-          this.vibeTimer = setInterval(() => {
-            if (this.active) vibrateNow(pat);
-          }, 1500);
-
-          if (!ctx) return;
-          const mode = state.alarmMode;
-          const dest = this.compressor;
-
-          const runCycle = () => {
-            if (!this.active) return;
-            this.clearNodes();
-            const t = ctx.currentTime;
-
-            if (mode === 'piezo-blast') {
-              const o = ctx.createOscillator(), g = ctx.createGain();
-              o.type = 'square'; o.frequency.setValueAtTime(3400, t);
-              g.gain.setValueAtTime(0.001, t);
-              for (let i = 0; i < 4; i++) {
-                g.gain.setValueAtTime(0.76, t + i * 0.22);
-                g.gain.setValueAtTime(0.001, t + i * 0.22 + 0.13);
-              }
-              o.connect(g); g.connect(dest); o.start(t);
-              this.nodes.push(o, g);
-            } else if (mode === 'air-raid') {
-              const o1 = ctx.createOscillator(), o2 = ctx.createOscillator(), g = ctx.createGain();
-              o1.type = 'sawtooth'; o2.type = 'triangle';
-              g.gain.setValueAtTime(0.68, t);
-              o1.frequency.setValueAtTime(420, t);
-              o1.frequency.exponentialRampToValueAtTime(1180, t + 1.1);
-              o1.frequency.exponentialRampToValueAtTime(420, t + 2.2);
-              o2.frequency.setValueAtTime(426, t);
-              o2.frequency.exponentialRampToValueAtTime(1188, t + 1.1);
-              o2.frequency.exponentialRampToValueAtTime(426, t + 2.2);
-              o1.connect(g); o2.connect(g); g.connect(dest);
-              o1.start(t); o2.start(t);
-              this.nodes.push(o1, o2, g);
-            } else if (mode === 'police-hilo') {
-              const o = ctx.createOscillator(), g = ctx.createGain();
-              o.type = 'sawtooth'; g.gain.setValueAtTime(0.75, t);
-              for (let i = 0; i < 2; i++) {
-                const s = t + i * 0.5;
-                o.frequency.setValueAtTime(760, s);
-                o.frequency.setValueAtTime(1040, s + 0.25);
-              }
-              o.connect(g); g.connect(dest); o.start(t);
-              this.nodes.push(o, g);
-            } else if (mode === 'tactical-pulse') {
-              const o = ctx.createOscillator(), g = ctx.createGain();
-              o.type = 'triangle'; o.frequency.setValueAtTime(2280, t);
-              for (let i = 0; i < 5; i++) {
-                g.gain.setValueAtTime(0.86, t + i * 0.19);
-                g.gain.setValueAtTime(0.001, t + i * 0.19 + 0.085);
-              }
-              o.connect(g); g.connect(dest); o.start(t);
-              this.nodes.push(o, g);
-            } else if (mode === 'laser-sweep') {
-              const o = ctx.createOscillator(), g = ctx.createGain();
-              o.type = 'sawtooth';
-              for (let i = 0; i < 3; i++) {
-                const s = t + i * 0.30;
-                o.frequency.setValueAtTime(2800, s);
-                o.frequency.exponentialRampToValueAtTime(340, s + 0.26);
-                g.gain.setValueAtTime(0.74, s);
-                g.gain.exponentialRampToValueAtTime(0.01, s + 0.27);
-              }
-              o.connect(g); g.connect(dest); o.start(t);
-              this.nodes.push(o, g);
-            } else if (mode === 'foghorn') {
-              const o1 = ctx.createOscillator(), o2 = ctx.createOscillator(), g = ctx.createGain();
-              o1.type = 'sawtooth'; o2.type = 'square';
-              o1.frequency.setValueAtTime(130, t);
-              o2.frequency.setValueAtTime(196, t);
-              g.gain.setValueAtTime(0.82, t);
-              g.gain.setValueAtTime(0.001, t + 0.72);
-              o1.connect(g); o2.connect(g); g.connect(dest);
-              o1.start(t); o2.start(t);
-              this.nodes.push(o1, o2, g);
-            } else if (mode === 'sonar-ping') {
-              const o = ctx.createOscillator(), g = ctx.createGain();
-              o.type = 'sine'; o.frequency.setValueAtTime(1680, t);
-              g.gain.setValueAtTime(0.95, t);
-              g.gain.exponentialRampToValueAtTime(0.001, t + 0.86);
-              o.connect(g); g.connect(dest); o.start(t);
-              this.nodes.push(o, g);
-            } else {
-              // hyper-strobe
-              const o1 = ctx.createOscillator(), o2 = ctx.createOscillator(), g = ctx.createGain();
-              o1.type = 'square'; o2.type = 'sawtooth';
-              o1.frequency.setValueAtTime(1950, t); o2.frequency.setValueAtTime(2920, t);
-              g.gain.setValueAtTime(0.001, t);
-              for (let i = 0; i < 8; i++) {
-                g.gain.setValueAtTime(0.75, t + i * 0.11);
-                g.gain.setValueAtTime(0.001, t + i * 0.11 + 0.055);
-              }
-              o1.connect(g); o2.connect(g); g.connect(dest);
-              o1.start(t); o2.start(t);
-              this.nodes.push(o1, o2, g);
-            }
-          };
-
-          const cycleMs = mode === 'air-raid' ? 2240 : (mode === 'foghorn' ? 1050 : 960);
-          runCycle();
-          this.loopTimer = setInterval(runCycle, cycleMs);
-        },
-
-        stop(hideBanner) {
-          this.active = false;
-          if (this.loopTimer) { clearInterval(this.loopTimer); this.loopTimer = null; }
-          if (this.vibeTimer) { clearInterval(this.vibeTimer); this.vibeTimer = null; }
-          this.clearNodes();
-          if (typeof navigator !== 'undefined' && typeof navigator.vibrate === 'function') {
-            try { navigator.vibrate(0); } catch (e) {}
-          }
-          if (hideBanner) el.alertBanner.classList.remove('active');
-        }
-      };
-
-      /* ========================================================================
-         KEEP ALIVE (WAKE LOCK + SILENT AUDIO HEARTBEAT + 12s I:0 PING + RECONNECT)
+         KEEP ALIVE ENGINE (WAKE LOCK + SILENT AUDIO + 10s K:1 PING + RECONNECT)
          ======================================================================== */
       async function acquireWakeLock() {
         if (!state.keepAlive || !('wakeLock' in navigator)) return;
@@ -3605,7 +3628,7 @@
         try {
           const AC = window.AudioContext || window.webkitAudioContext;
           if (!AC) return;
-          if (!state.keepAliveCtx) {
+          if (!state.kaAudioCtx) {
             const ctx = new AC();
             const osc = ctx.createOscillator();
             const gain = ctx.createGain();
@@ -3615,10 +3638,10 @@
             osc.connect(gain);
             gain.connect(ctx.destination);
             osc.start();
-            state.keepAliveCtx = ctx;
-            state.keepAliveOsc = osc;
-          } else if (state.keepAliveCtx.state === 'suspended') {
-            state.keepAliveCtx.resume().catch(() => {});
+            state.kaAudioCtx = ctx;
+            state.kaOsc = osc;
+          } else if (state.kaAudioCtx.state === 'suspended') {
+            state.kaAudioCtx.resume().catch(() => {});
           }
         } catch (e) {}
       }
@@ -3626,6 +3649,9 @@
       async function setKeepAlive(enabled, notify) {
         state.keepAlive = !!enabled;
         el.swKeepAlive.checked = state.keepAlive;
+        el.kaStatusBadge.textContent = state.keepAlive ? 'Keep Alive ON' : 'Keep Alive OFF';
+        el.kaStatusBadge.className = state.keepAlive ? 'badge ok' : 'badge';
+
         if (state.pingTimer) { clearInterval(state.pingTimer); state.pingTimer = null; }
 
         if (state.keepAlive) {
@@ -3633,23 +3659,23 @@
           unlockKeepAliveAudio();
           state.pingTimer = setInterval(() => {
             if (state.keepAlive && state.connected) {
-              state.lastPingTxAt = Date.now();
-              enqueueBle('I:0', 'I');
+              state.lastPingSentAt = Date.now();
+              enqueueBle('K:1', 'K');
             }
-          }, 12000);
+          }, 10000);
           if (notify) showToast('Keep Alive ON');
         } else {
           if (state.wakeLock) {
             try { await state.wakeLock.release(); } catch (e) {}
             state.wakeLock = null;
           }
-          if (state.keepAliveOsc) {
-            try { state.keepAliveOsc.stop(); state.keepAliveOsc.disconnect(); } catch (e) {}
-            state.keepAliveOsc = null;
+          if (state.kaOsc) {
+            try { state.kaOsc.stop(); state.kaOsc.disconnect(); } catch (e) {}
+            state.kaOsc = null;
           }
-          if (state.keepAliveCtx) {
-            try { await state.keepAliveCtx.close(); } catch (e) {}
-            state.keepAliveCtx = null;
+          if (state.kaAudioCtx) {
+            try { await state.kaAudioCtx.close(); } catch (e) {}
+            state.kaAudioCtx = null;
           }
           if (notify) showToast('Keep Alive OFF');
         }
@@ -3666,10 +3692,7 @@
       });
 
       /* ========================================================================
-         ZERO-SAFE TELEMETRY UPDATERS & STRICT INCOMING PROTOCOL PARSER
-         S:<temp>,<light>,<mic>,<steps>
-         P:<vcc_mv>,<cpu_mv>,<heading>
-         CAL:START | CAL:OK | ALERT:... | OK
+         ZERO-SAFE TELEMETRY PARSER (S:, P:, ALERT:, DISARMED, PONG)
          ======================================================================== */
       function updateTemp(val) {
         const n = Number(val);
@@ -3717,73 +3740,54 @@
         setBarTarget('vcc', pct / 100);
       }
 
-      function updateCpuV(val) {
+      function updateCpu(val) {
         const n = Number(val);
         if (!Number.isFinite(n)) return;
-        const v = n > 20 ? n / 1000 : n;
-        el.valCpu.innerHTML = `${v.toFixed(4)}<span class="metric-unit">V</span>`;
-        el.tagCpu.textContent = v >= 1.72 ? 'STABLE' : 'LOW';
-        setBarTarget('cpu', Math.max(0, Math.min(1, (v - 1.5) / 1.8)));
+        if (n >= 5) {
+          el.valCpu.innerHTML = `${n.toFixed(1)}<span class="metric-unit">MHz</span>`;
+          el.tagCpu.textContent = n >= 16 ? 'NOMINAL' : 'LOW';
+          setBarTarget('cpu', Math.max(0, Math.min(1, n / 64)));
+        } else {
+          el.valCpu.innerHTML = `${n.toFixed(4)}<span class="metric-unit">MHz</span>`;
+          el.tagCpu.textContent = n >= 1.72 ? 'STABLE' : 'LOW';
+          setBarTarget('cpu', Math.max(0, Math.min(1, n / 2.2)));
+        }
       }
 
-      function updateSignal(rssiDbm, srcLabel) {
-        const n = Number(rssiDbm);
-        if (!Number.isFinite(n)) return;
-        const rssi = Math.max(-100, Math.min(-30, Math.round(n)));
-        const pct = Math.max(0, Math.min(100, Math.round(((rssi + 100) / 60) * 100)));
-        const dist = Math.pow(10, (-54 - rssi) / 22);
-        el.valRssi.innerHTML = `${rssi}<span class="metric-unit">dBm</span>`;
-        el.valSigPct.textContent = `${pct}%`;
-        el.valRange.textContent = dist < 0.3 ? '<0.3 m' : `~${dist.toFixed(1)} m`;
-        el.tagSigSrc.textContent = srcLabel || 'Live';
-        setBarTarget('sig', pct / 100);
-        const lit = Math.ceil(pct / 20);
-        el.sigBars.querySelectorAll('.sig-bar').forEach((b, i) => b.classList.toggle('lit', i < lit));
-      }
-
-      function updateSignalFromRtt(rttMs) {
-        const clamped = Math.max(10, Math.min(420, rttMs));
-        const estRssi = Math.round(-42 - ((clamped - 10) / 410) * 48);
-        updateSignal(estRssi, `${Math.round(clamped)} ms RTT`);
+      function pulseHeartbeat(label) {
+        el.hbText.textContent = label;
+        el.hbBadge.className = 'badge ok';
+        el.hbDot.classList.add('beat');
+        setTimeout(() => el.hbDot.classList.remove('beat'), 220);
       }
 
       function parseIncomingLine(raw) {
         const line = String(raw || '').trim();
         if (!line) return;
-        const now = Date.now();
-        el.lastUpdated.textContent = 'Live';
-
         const upper = line.toUpperCase();
 
-        // 1. Calibration events
-        if (upper === 'CAL:START') {
-          if (!state.calibrating) startGyroCalibration(false);
-          return;
-        }
-        if (upper === 'CAL:OK') {
-          finishGyroCalibration(true);
+        if (upper === 'PONG' || upper === 'OK') {
+          const rtt = state.lastPingSentAt > 0 ? Math.max(1, Date.now() - state.lastPingSentAt) : 0;
+          state.lastPingSentAt = 0;
+          const stamp = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+          pulseHeartbeat(rtt > 0 && rtt < 5000 ? `PONG ${rtt}ms` : `PONG ${stamp}`);
           return;
         }
 
-        // 2. Security alerts -> fire Mobile Alarm Engine + vibration
+        if (upper === 'DISARMED' || upper.startsWith('DISARMED:')) {
+          PhoneSiren.stop(true);
+          state.armed = false;
+          setGuardUI('Disarmed', 'ok');
+          showToast('Disarmed by micro:bit');
+          return;
+        }
+
         if (upper.startsWith('ALERT:')) {
-          const detail = line.slice(6).trim() || 'Security Alert';
-          MobileAlarm.trigger(detail, false);
+          const detail = line.slice(6).trim() || 'SECURITY ALERT';
+          PhoneSiren.trigger(detail, false);
           return;
         }
 
-        // 3. Keep-Alive RTT acknowledgement
-        if (upper === 'OK' || upper === 'PONG') {
-          if (state.lastPingTxAt > 0) {
-            updateSignalFromRtt(now - state.lastPingTxAt);
-            state.lastPingTxAt = 0;
-          } else if (state.lastTxAt > 0 && now - state.lastTxAt < 1500) {
-            updateSignalFromRtt(now - state.lastTxAt);
-          }
-          return;
-        }
-
-        // 4. S:<temp>,<light>,<mic>,<steps>
         if (upper.startsWith('S:')) {
           const parts = line.slice(2).split(',');
           if (parts.length >= 4) {
@@ -3791,45 +3795,36 @@
             updateLight(Number(parts[1]));
             updateMic(Number(parts[2]));
             updateSteps(Number(parts[3]));
-            if (state.lastTxAt > 0 && now - state.lastTxAt < 1500 && !state.demo) {
-              updateSignalFromRtt(now - state.lastTxAt);
-            }
+            pulseHeartbeat('Synced');
           }
           return;
         }
 
-        // 5. P:<vcc_mv>,<cpu_mv>,<heading>
         if (upper.startsWith('P:')) {
           const parts = line.slice(2).split(',');
           if (parts.length >= 3) {
             updateVcc(Number(parts[0]));
-            updateCpuV(Number(parts[1]));
-            updateCompassReading(Number(parts[2]));
+            updateCpu(Number(parts[1]));
+            const h = Number(parts[2]);
+            if (Number.isFinite(h) && h >= 0 && state.dirEnabled) {
+              updateCompassHeading(h);
+            }
           }
           return;
         }
       }
 
       /* ========================================================================
-         ULTRA-FAST ZERO-LAG WEB BLUETOOTH UART ENGINE
+         SERIALIZED WEB BLUETOOTH UART ENGINE (18-BYTE CHUNKS + COALESCING)
          ======================================================================== */
       function syncConnectionUI() {
         el.statusDot.className = 'status-dot';
         el.btnConnect.classList.remove('connected');
-        el.demoPill.style.display = state.demo ? 'inline-flex' : 'none';
 
-        if (state.calibrating) {
-          el.connPill.className = 'badge warn';
-          el.connPillDot.className = 'dot warn';
-          el.connPillText.textContent = 'Calibrating';
-        } else if (state.halted) {
+        if (state.halted) {
           el.connPill.className = 'badge danger';
           el.connPillDot.className = 'dot danger';
-          el.connPillText.textContent = 'Halted';
-        } else if (state.demo) {
-          el.connPill.className = 'badge ok';
-          el.connPillDot.className = 'dot ok';
-          el.connPillText.textContent = 'Connected';
+          el.connPillText.textContent = state.connected ? 'Connected · Halted' : 'Halted';
         } else if (state.reconnecting) {
           el.connPill.className = 'badge warn';
           el.connPillDot.className = 'dot warn';
@@ -3873,10 +3868,10 @@
           chars.find((c) => c.properties.notify || c.properties.indicate);
 
         const rxWrite =
-          chars.find((c) => c.uuid === UART_RX_WRITE && (c.properties.writeWithoutResponse || c.properties.write)) ||
-          chars.find((c) => c.properties.writeWithoutResponse || c.properties.write);
+          chars.find((c) => c.uuid === UART_RX_WRITE && (c.properties.write || c.properties.writeWithoutResponse)) ||
+          chars.find((c) => c.properties.write || c.properties.writeWithoutResponse);
 
-        if (!txNotify || !rxWrite) throw new Error('UART characteristics unavailable');
+        if (!txNotify || !rxWrite) throw new Error('UART characteristics not found');
 
         if (state.txNotifyChar) {
           try { state.txNotifyChar.removeEventListener('characteristicvaluechanged', onUartNotify); } catch (e) {}
@@ -3884,12 +3879,14 @@
 
         state.txNotifyChar = txNotify;
         state.rxWriteChar = rxWrite;
+        state.preferNoResp = !rxWrite.properties.write && !!rxWrite.properties.writeWithoutResponse;
+
         await state.txNotifyChar.startNotifications();
         state.txNotifyChar.addEventListener('characteristicvaluechanged', onUartNotify);
       }
 
       async function connectBLE(scanAll) {
-        MobileAlarm.ensureCtx();
+        PhoneSiren.ensureCtx();
         unlockKeepAliveAudio();
         if (state.keepAlive) acquireWakeLock();
 
@@ -3897,13 +3894,12 @@
           showToast('Use Android Chrome for Web Bluetooth');
           return;
         }
-        if (state.demo) stopDemoMode();
 
         if (state.reconnecting) {
           cancelAutoReconnect();
           state.manualDisconnect = true;
           syncConnectionUI();
-          showToast('Reconnect cancelled');
+          showToast('Auto-reconnect stopped');
           return;
         }
 
@@ -3937,17 +3933,17 @@
           state.reconnectAttempts = 0;
           state.rxBuffer = '';
 
-          // Ensure Live 2s Updates starts strictly OFF on connect
+          // Strictly OFF on connect
           state.live2s = false;
           el.swLive2s.checked = false;
 
           syncConnectionUI();
-          showToast('Connected');
+          showToast('Connected to micro:bit');
 
-          // Sync live stream OFF and fetch single initial sensor snapshot (never auto-calibrates compass)
           setTimeout(() => {
             if (state.connected) {
               enqueueBle('L:0', 'L');
+              enqueueBle('N:' + state.boardTone, 'N');
               enqueueBle('S:1', 'S');
             }
           }, 220);
@@ -3972,10 +3968,10 @@
 
       function scheduleAutoReconnect() {
         if (state.manualDisconnect || !state.keepAlive || !state.device || state.connected) return;
-        if (state.reconnectAttempts >= 20) {
+        if (state.reconnectAttempts >= 25) {
           state.reconnecting = false;
           syncConnectionUI();
-          showToast('Auto-reconnect timed out');
+          showToast('Reconnect paused — tap Connect');
           return;
         }
         state.reconnecting = true;
@@ -4000,6 +3996,7 @@
             setTimeout(() => {
               if (state.connected) {
                 enqueueBle(state.live2s ? 'L:1' : 'L:0', 'L');
+                enqueueBle(state.dirEnabled ? 'I:1' : 'I:0', 'I');
                 enqueueBle('S:1', 'S');
               }
             }, 220);
@@ -4013,8 +4010,8 @@
         state.manualDisconnect = true;
         cancelAutoReconnect();
         clearAllPendingBle();
-        cancelGyroCalibration();
-        setArmedUI(false);
+        state.armed = false;
+        setGuardUI('Standby', '');
         try {
           if (state.txNotifyChar) state.txNotifyChar.removeEventListener('characteristicvaluechanged', onUartNotify);
           if (state.device && state.device.gatt && state.device.gatt.connected) state.device.gatt.disconnect();
@@ -4033,8 +4030,8 @@
         state.rxWriteChar = null;
         clearAllPendingBle();
 
-        if (wasArmed && state.phoneAuto && !state.manualDisconnect) {
-          MobileAlarm.trigger('Link Lost While Armed', false);
+        if (wasArmed && state.autoSiren && !state.manualDisconnect) {
+          PhoneSiren.trigger('LINK LOST WHILE ARMED', false);
         }
 
         if (!state.manualDisconnect && state.keepAlive && state.device) {
@@ -4070,11 +4067,6 @@
       function enqueueBle(rawCmd, coalesceKey, priorityFront) {
         const cmd = String(rawCmd || '').trim();
         if (!cmd) return;
-
-        if (state.demo) {
-          handleDemoCmd(cmd);
-          return;
-        }
         if (!state.connected || !state.rxWriteChar) return;
 
         if (coalesceKey) {
@@ -4093,16 +4085,49 @@
         drainBleQueue();
       }
 
-      async function writeChunk(chunk) {
-        const canNoResp = !!(state.rxWriteChar.properties.writeWithoutResponse &&
-          typeof state.rxWriteChar.writeValueWithoutResponse === 'function');
-        for (let attempt = 0; attempt < 2; attempt++) {
-          try {
-            if (canNoResp) await state.rxWriteChar.writeValueWithoutResponse(chunk);
-            else await state.rxWriteChar.writeValue(chunk);
+      async function writeSingleChunk(chunk) {
+        const rx = state.rxWriteChar;
+        if (!rx) return false;
+        const p = rx.properties || {};
+
+        const tryWrite = async () => {
+          if (state.preferNoResp && p.writeWithoutResponse && typeof rx.writeValueWithoutResponse === 'function') {
+            await rx.writeValueWithoutResponse(chunk);
             return true;
+          }
+          if (p.write && typeof rx.writeValueWithResponse === 'function') {
+            try {
+              await rx.writeValueWithResponse(chunk);
+              return true;
+            } catch (e) {
+              if (p.writeWithoutResponse && typeof rx.writeValueWithoutResponse === 'function') {
+                state.preferNoResp = true;
+                await rx.writeValueWithoutResponse(chunk);
+                return true;
+              }
+              if (typeof rx.writeValue === 'function') {
+                await rx.writeValue(chunk);
+                return true;
+              }
+              throw e;
+            }
+          }
+          if (p.writeWithoutResponse && typeof rx.writeValueWithoutResponse === 'function') {
+            await rx.writeValueWithoutResponse(chunk);
+            return true;
+          }
+          if (typeof rx.writeValue === 'function') {
+            await rx.writeValue(chunk);
+            return true;
+          }
+          return false;
+        };
+
+        for (let tries = 0; tries < 2; tries++) {
+          try {
+            return await tryWrite();
           } catch (e) {
-            if (attempt === 0) await sleep(28);
+            if (tries === 0) await sleep(26);
             else return false;
           }
         }
@@ -4116,16 +4141,21 @@
         while (state.bleQueue.length && state.connected && state.rxWriteChar) {
           const item = state.bleQueue.shift();
           const payload = encoder.encode(item.cmd + '\n');
-          state.lastTxAt = Date.now();
           let ok = true;
-          for (let i = 0; i < payload.length; i += BLE_CHUNK_BYTES) {
-            const slice = payload.slice(i, i + BLE_CHUNK_BYTES);
-            ok = await writeChunk(slice);
+
+          for (let i = 0; i < payload.length; i += BLE_CHUNK_SIZE) {
+            const chunk = payload.slice(i, i + BLE_CHUNK_SIZE);
+            ok = await writeSingleChunk(chunk);
             if (!ok) break;
-            if (i + BLE_CHUNK_BYTES < payload.length) await sleep(BLE_INTER_MS);
+            if (i + BLE_CHUNK_SIZE < payload.length) await sleep(12);
           }
-          if (!ok) break;
-          await sleep(BLE_INTER_MS);
+
+          if (ok) {
+            flashTxTag(item.cmd);
+          } else {
+            break;
+          }
+          await sleep(10);
         }
 
         state.bleWriting = false;
@@ -4134,7 +4164,6 @@
         }
       }
 
-      /* Coalesced zero-lag slider sender (B, V, P, W) */
       function sendSlider(key, val, flushNow) {
         state.sliderPending[key] = val;
         if (flushNow) {
@@ -4155,67 +4184,12 @@
               delete state.sliderPending[key];
               enqueueBle(`${key}:${v}`, key);
             }
-          }, 42);
+          }, 45);
         }
       }
 
       /* ========================================================================
-         DEMO MODE SIMULATION
-         ======================================================================== */
-      function emitDemoSnapshot() {
-        const temp = 24 + Math.floor(Math.random() * 7);
-        const light = Math.random() < 0.16 ? 0 : (40 + Math.floor(Math.random() * 215));
-        const mic = Math.random() < 0.16 ? 0 : (10 + Math.floor(Math.random() * 190));
-        state.demoSteps += Math.floor(Math.random() * 3) + 1;
-        state.demoHeading = (state.demoHeading + 32 + Math.floor(Math.random() * 44)) % 360;
-        const vccMv = 3278 + Math.floor(Math.random() * 22);
-        const cpuMv = 1797 + Math.floor(Math.random() * 6);
-        parseIncomingLine(`S:${temp},${light},${mic},${state.demoSteps}`);
-        parseIncomingLine(`P:${vccMv},${cpuMv},${state.compassCalibrated ? state.demoHeading : -1}`);
-        updateSignal(-45 - Math.floor(Math.random() * 18), 'Demo Link');
-      }
-
-      function startDemoMode() {
-        if (state.connected) disconnectBLE();
-        cancelAutoReconnect();
-        state.demo = true;
-        el.swDemo.checked = true;
-        syncConnectionUI();
-        showToast('Demo Mode ON');
-        emitDemoSnapshot();
-        if (state.demoTimer) clearInterval(state.demoTimer);
-        state.demoTimer = setInterval(() => {
-          if (state.demo && state.live2s) emitDemoSnapshot();
-        }, 2000);
-      }
-
-      function stopDemoMode() {
-        state.demo = false;
-        el.swDemo.checked = false;
-        if (state.demoTimer) { clearInterval(state.demoTimer); state.demoTimer = null; }
-        MobileAlarm.stop(true);
-        setArmedUI(false);
-        syncConnectionUI();
-      }
-
-      function handleDemoCmd(cmd) {
-        setTimeout(() => {
-          if (cmd === 'S:1') emitDemoSnapshot();
-          else if (cmd === 'Z:0') { state.demoSteps = 0; parseIncomingLine(`S:${state.latestTemp},0,${state.latestMic},0`); }
-          else if (cmd === 'I:0') parseIncomingLine('OK');
-          else if (cmd === 'R:1') parseIncomingLine('ALERT:Board Siren Triggered');
-          else if (cmd === 'K:1') {
-            parseIncomingLine('CAL:START');
-            setTimeout(() => {
-              state.compassCalibrated = true;
-              parseIncomingLine('CAL:OK');
-            }, 3900);
-          }
-        }, 20);
-      }
-
-      /* ========================================================================
-         VOICE DICTATION (AUTO-UPPERCASE + INSTANT G:<TEXT> SEND)
+         VOICE DICTATION (UPPERCASE -> G:<TEXT>)
          ======================================================================== */
       let recognition = null;
       let listening = false;
@@ -4223,7 +4197,7 @@
       function startVoiceDictation() {
         const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
         if (!SR) {
-          showToast('Voice dictation unavailable on this browser');
+          showToast('Voice dictation not supported here');
           return;
         }
         if (listening && recognition) {
@@ -4248,7 +4222,7 @@
               el.textInput.value = upper;
               clearQuickMsgState(false);
               startHeroTextPreview(upper, false, upper);
-              enqueueBle('G:' + upper, null);
+              enqueueBle('G:' + upper);
               showToast('Sent: ' + upper);
             }
           };
@@ -4294,59 +4268,132 @@
       }
 
       /* ========================================================================
-         EVENT BINDINGS (100% EXACT 1-TO-1 PROTOCOL MAPPING)
+         EVENT BINDINGS (EXACT 1-TO-1 PROTOCOL + SYNCHRONOUS HAPTICS)
          ======================================================================== */
       function bindEvents() {
         document.addEventListener('click', () => {
           if (state.keepAlive) unlockKeepAliveAudio();
         }, { once: true, passive: true });
 
-        // 5 Themes
+        // 5 Luxury Themes
         document.querySelectorAll('[data-set-theme]').forEach((b) => {
           b.addEventListener('click', () => {
-            vibrateNow(16);
+            vibrateNow(25);
             applyTheme(b.dataset.setTheme, true);
           });
         });
 
-        // Letter Style Toggle (Normal vs Nothing)
+        // Letter Style Toggle
         document.querySelectorAll('[data-set-font]').forEach((b) => {
           b.addEventListener('click', () => {
-            vibrateNow(16);
+            vibrateNow(25);
             applyFont(b.dataset.setFont, true);
           });
         });
 
-        // Matrix Style Toggle (Cyan vs Nothing B&W)
+        // LED Matrix Style Toggle
         document.querySelectorAll('[data-set-matrix]').forEach((b) => {
           b.addEventListener('click', () => {
-            vibrateNow(16);
+            vibrateNow(25);
             applyMatrixStyle(b.dataset.setMatrix, true);
           });
         });
 
-        // Hero Connection Bar
-        el.btnConnect.addEventListener('click', () => { vibrateNow(18); connectBLE(false); });
-        el.btnScanAll.addEventListener('click', () => { vibrateNow(18); connectBLE(true); });
-        el.btnFullscreen.addEventListener('click', () => { vibrateNow(16); toggleFullscreen(); });
+        // Connection Controls
+        el.btnConnect.addEventListener('click', () => { vibrateNow(25); connectBLE(false); });
+        el.btnScanAll.addEventListener('click', () => { vibrateNow(25); connectBLE(true); });
+        el.btnFullscreen.addEventListener('click', () => { vibrateNow(25); toggleFullscreen(); });
 
-        // Hero Quick Action Buttons
-        el.btnHeroNormal.addEventListener('click', () => { vibrateNow([18, 28, 18]); triggerNormal(); });
-        el.btnHeroTemp.addEventListener('click', () => { vibrateNow([18, 28, 18]); triggerShowTemp(); });
+        // Hero Quick Actions
+        el.btnHeroNormal.addEventListener('click', () => { vibrateNow(25); triggerNormal(); });
+        el.btnHeroTemp.addEventListener('click', () => { vibrateNow(25); triggerShowTemp(); });
         el.btnHeroStop.addEventListener('click', () => { vibrateNow([30, 35, 30]); triggerStopAll(); });
 
-        // Alert Banner Buttons
-        el.btnSilenceBanner.addEventListener('click', () => { vibrateNow(16); MobileAlarm.stop(true); });
-        el.btnDisarmBanner.addEventListener('click', () => {
-          vibrateNow([20, 30, 20]);
-          MobileAlarm.stop(true);
-          setArmedUI(false);
-          enqueueBle('R:0', null);
+        // Sticky Alert Banner Actions
+        el.btnDisarmBanner.addEventListener('click', () => { vibrateNow([25, 30, 25]); triggerDisarmBoth(); });
+        el.btnSilenceBanner.addEventListener('click', () => { vibrateNow(25); PhoneSiren.stop(true); });
+
+        // SECURITY & SIREN SYSTEM — Master Action Buttons
+        el.btnArmGuard.addEventListener('click', () => {
+          vibrateNow(25);
+          activateDisplayMode(9, true);
+          showToast('Theft Guard Armed');
         });
 
-        // 64-Icon Grid Expand & Play/Pause
+        el.btnClapFinder.addEventListener('click', () => {
+          vibrateNow(25);
+          activateDisplayMode(7, true);
+          showToast('Clap Finder Active');
+        });
+
+        el.btnBoardSiren.addEventListener('click', () => {
+          vibrateNow([28, 30, 28]);
+          clearQuickMsgState(false);
+          clearTextPreview();
+          state.halted = false;
+          setGuardUI('Board Siren', 'danger');
+          setHeroStatus('Board Siren', true);
+          enqueueBle('R:1');
+          showToast('Board Siren ON');
+        });
+
+        el.btnMobileSiren.addEventListener('click', () => {
+          vibrateNow(25);
+          if (PhoneSiren.active) {
+            PhoneSiren.stop(true);
+            setGuardUI(state.armed ? 'Armed' : 'Standby', state.armed ? 'danger' : '');
+            showToast('Mobile Siren Stopped');
+          } else {
+            PhoneSiren.trigger(MOBILE_TONE_NAMES[state.mobileTone], true);
+            showToast('Mobile Siren ON');
+          }
+        });
+
+        el.btnDisarmBoth.addEventListener('click', () => {
+          vibrateNow([30, 35, 30]);
+          triggerDisarmBoth();
+        });
+
+        // 3 BOARD SIREN TONES (N:0, N:1, N:2)
+        document.querySelectorAll('[data-board-tone]').forEach((b) => {
+          b.addEventListener('click', () => {
+            vibrateNow(25);
+            state.boardTone = Number(b.dataset.boardTone);
+            try { localStorage.setItem('mb_kc_btone_v9', String(state.boardTone)); } catch (e) {}
+            syncSirenButtonsUI();
+            enqueueBle('N:' + state.boardTone, 'N');
+            showToast('Board Tone: ' + BOARD_TONE_NAMES[state.boardTone]);
+          });
+        });
+
+        // 8 MOBILE SIREN TONES (0.5s preview if off, or live switch if active)
+        document.querySelectorAll('[data-mobile-tone]').forEach((b) => {
+          b.addEventListener('click', () => {
+            vibrateNow(25);
+            state.mobileTone = Number(b.dataset.mobileTone);
+            try { localStorage.setItem('mb_kc_mtone_v9', String(state.mobileTone)); } catch (e) {}
+            syncSirenButtonsUI();
+            if (PhoneSiren.active) {
+              el.alertReason.textContent = MOBILE_TONE_NAMES[state.mobileTone];
+              PhoneSiren.switchLiveTone();
+            } else {
+              PhoneSiren.preview(state.mobileTone);
+            }
+            showToast('Mobile Tone: ' + MOBILE_TONE_NAMES[state.mobileTone]);
+          });
+        });
+
+        // Auto Mobile Siren Switch
+        el.swAutoSiren.addEventListener('change', () => {
+          vibrateNow(25);
+          state.autoSiren = el.swAutoSiren.checked;
+          if (!state.autoSiren) PhoneSiren.stop(true);
+          showToast(state.autoSiren ? 'Auto Mobile Siren ON' : 'Auto Mobile Siren OFF');
+        });
+
+        // 64-Icon Grid Controls
         el.btnGridExpand.addEventListener('click', () => {
-          vibrateNow(16);
+          vibrateNow(25);
           state.gridExpanded = !state.gridExpanded;
           el.animGrid.classList.toggle('expanded', state.gridExpanded);
           el.btnGridExpand.textContent = state.gridExpanded ? 'Collapse' : 'Expand';
@@ -4354,18 +4401,18 @@
         });
 
         el.btnGridPlay.addEventListener('click', () => {
-          vibrateNow(16);
+          vibrateNow(25);
           state.animateGrid = !state.animateGrid;
           el.btnGridPlay.textContent = state.animateGrid ? 'Pause' : 'Play';
           el.btnGridPlay.classList.toggle('accent', state.animateGrid);
           paintVisibleTiles(false);
         });
 
-        // Animation Tempo Slider (1..10 -> P:<val>)
+        // Animation Tempo Slider (P:1..10)
         let lastTempoNotch = state.tempo;
         el.rngTempo.addEventListener('input', () => {
           const v = parseInt(el.rngTempo.value, 10);
-          if (v !== lastTempoNotch) { lastTempoNotch = v; vibrateNow(10); }
+          if (v !== lastTempoNotch) { lastTempoNotch = v; vibrateNow(12); }
           state.tempo = v;
           el.badgeTempo.textContent = `${v} · ${TEMPO_LABELS[v] || 'Normal'}`;
           sendSlider('P', v, false);
@@ -4376,107 +4423,57 @@
           sendSlider('P', v, true);
         });
 
-        // 12 Exact Display Modes (M:0 .. M:11)
+        // 12 Display Modes (M:0 .. M:11)
         document.querySelectorAll('[data-mode-id]').forEach((b) => {
           b.addEventListener('click', () => {
-            vibrateNow([18, 25, 18]);
+            vibrateNow(25);
             activateDisplayMode(Number(b.dataset.modeId), true);
           });
         });
 
-        // Compass Card: Manual Calibrate (K:1) + Board Compass (M:11) + Cancel Gyro
-        el.btnCalibrate.addEventListener('click', () => {
-          vibrateNow([22, 32, 22]);
-          startGyroCalibration(true);
-        });
-
-        el.btnBoardCompass.addEventListener('click', () => {
-          vibrateNow([18, 25, 18]);
-          activateDisplayMode(11, true);
-          enqueueBle('S:1', 'S');
-          showToast('Board Compass Active');
-        });
-
-        el.btnCancelGyro.addEventListener('click', () => {
-          vibrateNow(16);
-          cancelGyroCalibration();
-        });
-
-        // Live Sensors Section
-        el.btnRefresh.addEventListener('click', () => {
-          vibrateNow(16);
-          enqueueBle('S:1', 'S');
-          showToast('Refreshing sensors...');
-        });
-
-        el.swLive2s.addEventListener('change', () => {
-          vibrateNow(16);
-          state.live2s = el.swLive2s.checked;
-          enqueueBle(state.live2s ? 'L:1' : 'L:0', 'L');
-          showToast(state.live2s ? 'Live 2s Updates ON' : 'Live 2s Updates OFF');
-        });
-
-        el.swKeepAlive.addEventListener('change', () => {
-          vibrateNow(16);
-          setKeepAlive(el.swKeepAlive.checked, true);
-        });
-
-        el.swDemo.addEventListener('change', () => {
-          vibrateNow([18, 25, 18]);
-          if (el.swDemo.checked) startDemoMode();
-          else stopDemoMode();
-        });
-
-        el.btnStepReset.addEventListener('click', () => {
-          vibrateNow(16);
-          state.demoSteps = 0;
-          updateSteps(0);
-          enqueueBle('Z:0', null);
-          showToast('Steps Reset');
-        });
-
-        // Controls & Switches Section
-        el.swPower.addEventListener('change', () => {
-          vibrateNow(16);
-          state.ledPower = el.swPower.checked;
+        // Hardware Switches & Sliders (D, F, O, Vibe, Keep Alive, B, V)
+        el.swDisplay.addEventListener('change', () => {
+          vibrateNow(25);
+          state.ledDisplay = el.swDisplay.checked;
           drawHeroBoard(performance.now());
-          enqueueBle(state.ledPower ? 'D:1' : 'D:0', 'D');
+          enqueueBle(state.ledDisplay ? 'D:1' : 'D:0', 'D');
+          showToast(state.ledDisplay ? 'LED Display ON' : 'LED Display OFF');
         });
 
-        el.swGyro.addEventListener('change', () => {
-          vibrateNow(16);
-          state.autoFlip = el.swGyro.checked;
+        el.swFlip.addEventListener('change', () => {
+          vibrateNow(25);
+          state.autoFlip = el.swFlip.checked;
           enqueueBle(state.autoFlip ? 'F:1' : 'F:0', 'F');
+          showToast(state.autoFlip ? 'Auto-Tilt Flip ON' : 'Auto-Tilt Flip OFF');
         });
 
-        el.swSound.addEventListener('change', () => {
-          vibrateNow(16);
-          state.boardSound = el.swSound.checked;
-          enqueueBle(state.boardSound ? 'O:1' : 'O:0', 'O');
-        });
-
-        el.swPhoneAuto.addEventListener('change', () => {
-          vibrateNow(16);
-          state.phoneAuto = el.swPhoneAuto.checked;
-          if (!state.phoneAuto) MobileAlarm.stop(true);
+        el.swAudio.addEventListener('change', () => {
+          vibrateNow(25);
+          state.animAudio = el.swAudio.checked;
+          enqueueBle(state.animAudio ? 'O:1' : 'O:0', 'O');
+          showToast(state.animAudio ? 'Animation Audio ON' : 'Animation Audio OFF');
         });
 
         el.swVibe.addEventListener('change', () => {
           state.haptics = el.swVibe.checked;
           if (state.haptics) {
-            vibrateNow([22, 35, 22]);
+            vibrateNow([25, 35, 25]);
             showToast('Phone Vibration ON');
           } else {
             showToast('Phone Vibration OFF');
           }
         });
 
-        // LED Brightness Slider (0..255 -> B:<val>)
+        el.swKeepAlive.addEventListener('change', () => {
+          vibrateNow(25);
+          setKeepAlive(el.swKeepAlive.checked, true);
+        });
+
         let lastBrtNotch = Math.floor(state.brightness / 16);
         el.rngBrt.addEventListener('input', () => {
           const v = parseInt(el.rngBrt.value, 10);
           const notch = Math.floor(v / 16);
-          if (notch !== lastBrtNotch) { lastBrtNotch = notch; vibrateNow(10); }
+          if (notch !== lastBrtNotch) { lastBrtNotch = notch; vibrateNow(12); }
           state.brightness = v;
           el.badgeBrt.textContent = v;
           drawHeroBoard(performance.now());
@@ -4488,12 +4485,11 @@
           sendSlider('B', v, true);
         });
 
-        // Speaker Volume Slider (0..255 -> V:<val>)
         let lastVolNotch = Math.floor(state.volume / 16);
         el.rngVol.addEventListener('input', () => {
           const v = parseInt(el.rngVol.value, 10);
           const notch = Math.floor(v / 16);
-          if (notch !== lastVolNotch) { lastVolNotch = notch; vibrateNow(10); }
+          if (notch !== lastVolNotch) { lastVolNotch = notch; vibrateNow(12); }
           state.volume = v;
           el.badgeVol.textContent = v;
           sendSlider('V', v, false);
@@ -4504,7 +4500,7 @@
           sendSlider('V', v, true);
         });
 
-        // Messenger: Force UPPERCASE live while typing
+        // Messenger & Voice (G, C, W, Q)
         el.textInput.addEventListener('input', () => {
           const pos = el.textInput.selectionStart;
           const up = el.textInput.value.toUpperCase();
@@ -4514,24 +4510,23 @@
           }
         });
 
-        el.btnVoice.addEventListener('click', () => { vibrateNow(16); startVoiceDictation(); });
+        el.btnVoice.addEventListener('click', () => { vibrateNow(25); startVoiceDictation(); });
 
         el.textForm.addEventListener('submit', (e) => {
           e.preventDefault();
           const upper = el.textInput.value.trim().toUpperCase();
           if (!upper) return;
-          vibrateNow([18, 28, 18]);
+          vibrateNow(25);
           clearQuickMsgState(false);
           startHeroTextPreview(upper, false, upper);
-          enqueueBle('G:' + upper, null);
+          enqueueBle('G:' + upper);
           el.textInput.value = '';
           showToast('Message Sent');
         });
 
-        // Text Style Toggle (Slide Scroll C:1 vs Flash Direct C:0)
         document.querySelectorAll('[data-txt-style]').forEach((b) => {
           b.addEventListener('click', () => {
-            vibrateNow([16, 24, 16]);
+            vibrateNow(25);
             const s = b.dataset.txtStyle;
             state.textStyle = s;
             document.querySelectorAll('[data-txt-style]').forEach((x) => x.classList.toggle('active', x === b));
@@ -4543,11 +4538,10 @@
           });
         });
 
-        // Letter Slide Speed Slider (1..10 -> W:<val>)
         let lastSpdNotch = state.slideSpeed;
         el.rngSpeed.addEventListener('input', () => {
           const v = parseInt(el.rngSpeed.value, 10);
-          if (v !== lastSpdNotch) { lastSpdNotch = v; vibrateNow(10); }
+          if (v !== lastSpdNotch) { lastSpdNotch = v; vibrateNow(12); }
           state.slideSpeed = v;
           el.badgeSpeed.textContent = `${v} · ${SPEED_LABELS[v] || 'Normal'}`;
           sendSlider('W', v, false);
@@ -4558,10 +4552,9 @@
           sendSlider('W', v, true);
         });
 
-        // 3 Looping Quick Message Toggle Buttons (Q:1 / Q:2 / Q:3 / Q:0)
         document.querySelectorAll('.quick-msg-btn').forEach((btn) => {
           btn.addEventListener('click', () => {
-            vibrateNow([18, 28, 18]);
+            vibrateNow(25);
             const id = parseInt(btn.dataset.quickId, 10);
             const txt = btn.dataset.quickText;
 
@@ -4571,20 +4564,19 @@
               state.halted = false;
               state.lockedAnim = -1;
               state.activeModeId = 0;
-              state.activeModeName = 'Auto Loop';
+              state.activeModeName = MODE_NAMES[0];
               highlightLockedTile();
               highlightModeButton(0);
-              el.modeBadge.textContent = 'Auto Loop';
+              el.modeBadge.textContent = MODE_NAMES[0];
               el.modeBadge.className = 'badge accent';
-              setHeroStatus('Auto Loop', false);
+              setHeroStatus(MODE_NAMES[0], false);
               syncConnectionUI();
-              enqueueBle('Q:0', null);
-              showToast('Message Loop Stopped');
+              enqueueBle('Q:0');
+              showToast('Quick Message Stopped');
               return;
             }
 
             clearQuickMsgState(false);
-            cancelGyroCalibration();
             state.halted = false;
             state.lockedAnim = -1;
             highlightLockedTile();
@@ -4593,96 +4585,80 @@
             state.activeQuickText = txt;
             btn.classList.add('active');
             const tag = btn.querySelector('.qm-tag');
-            if (tag) tag.textContent = 'Looping • Stop';
+            if (tag) tag.textContent = 'Looping · Stop';
             el.modeBadge.textContent = `Msg ${id} Loop`;
             el.modeBadge.className = 'badge accent';
             startHeroTextPreview(txt, true, `Msg ${id} Loop`);
             syncConnectionUI();
-            enqueueBle('Q:' + id, null);
+            enqueueBle('Q:' + id);
             showToast(`Looping Message ${id}`);
           });
         });
 
-        // Security Action Buttons (Arm M:9, Board Siren R:1, Clap Find M:7, Disarm All R:0)
-        el.btnArm.addEventListener('click', () => {
-          vibrateNow([20, 30, 20]);
-          activateDisplayMode(9, true);
-          showToast('Theft Guard Armed');
+        // Live Compass & Manual Direction Sensor (I:1 / I:0)
+        el.swDirection.addEventListener('change', () => {
+          vibrateNow(25);
+          state.dirEnabled = el.swDirection.checked;
+          if (!state.dirEnabled) {
+            state.compassHeading = -1;
+            enqueueBle('I:0', 'I');
+            if (state.activeModeId === 11) {
+              activateDisplayMode(0, true);
+            }
+            showToast('Direction Sensor OFF');
+          } else {
+            enqueueBle('I:1', 'I');
+            setTimeout(() => {
+              if (state.connected && state.dirEnabled) enqueueBle('S:1', 'S');
+            }, 120);
+            showToast('Direction Sensor ON');
+          }
+          syncDirectionUI();
         });
 
-        el.btnBoardSiren.addEventListener('click', () => {
-          vibrateNow([25, 30, 25]);
-          clearQuickMsgState(false);
-          clearTextPreview();
-          state.halted = false;
-          setHeroStatus('Board Siren', true);
-          enqueueBle('R:1', null);
-          showToast('Board Siren ON');
+        el.btnReZero.addEventListener('click', () => {
+          vibrateNow(25);
+          if (!state.dirEnabled) {
+            showToast('Turn Direction Sensor ON first');
+            return;
+          }
+          state.compassHeading = -1;
+          syncDirectionUI();
+          enqueueBle('I:1', 'I');
+          showToast('Direction Re-Zeroed');
         });
 
-        el.btnClapFind.addEventListener('click', () => {
-          vibrateNow([18, 25, 18]);
-          activateDisplayMode(7, true);
-          showToast('Clap Finder Active');
+        el.btnBoardCompass.addEventListener('click', () => {
+          vibrateNow(25);
+          if (!state.dirEnabled) {
+            showToast('Turn Direction Sensor ON first');
+            return;
+          }
+          enqueueBle('I:1', 'I');
+          activateDisplayMode(11, true);
+          enqueueBle('S:1', 'S');
+          showToast('Board Compass Active');
         });
 
-        el.btnDisarmAll.addEventListener('click', () => {
-          vibrateNow([18, 28, 18]);
-          MobileAlarm.stop(true);
-          setArmedUI(false);
-          clearQuickMsgState(false);
-          clearTextPreview();
-          state.halted = false;
-          state.activeModeId = 0;
-          state.activeModeName = 'Auto Loop';
-          highlightModeButton(0);
-          el.modeBadge.textContent = 'Auto Loop';
-          el.modeBadge.className = 'badge accent';
-          setHeroStatus('Auto Loop', false);
-          syncConnectionUI();
-          enqueueBle('R:0', null);
-          showToast('All Disarmed');
+        // Live Telemetry (S:1, Z:0, L:1/0)
+        el.btnRefresh.addEventListener('click', () => {
+          vibrateNow(25);
+          enqueueBle('S:1', 'S');
+          showToast('Refreshing Telemetry...');
         });
 
-        // Board Siren Tone (N:0 Classic, N:1 Pulse, N:2 Max Blast)
-        document.querySelectorAll('[data-tone]').forEach((b) => {
-          b.addEventListener('click', () => {
-            vibrateNow(16);
-            state.boardTone = Number(b.dataset.tone);
-            document.querySelectorAll('[data-tone]').forEach((x) => x.classList.toggle('active', x === b));
-            enqueueBle('N:' + state.boardTone, 'N');
-            showToast('Siren Tone: ' + b.textContent.trim());
-          });
+        el.btnResetSteps.addEventListener('click', () => {
+          vibrateNow(25);
+          updateSteps(0);
+          enqueueBle('Z:0');
+          showToast('Steps Reset to 0');
         });
 
-        // 8-Mode Mobile Alarm Engine
-        document.querySelectorAll('[data-alarm-mode]').forEach((b) => {
-          b.addEventListener('click', () => {
-            vibrateNow(16);
-            state.alarmMode = b.dataset.alarmMode;
-            document.querySelectorAll('[data-alarm-mode]').forEach((x) => x.classList.toggle('active', x === b));
-            el.alarmModeBadge.textContent = ALARM_MODES[state.alarmMode] || 'Siren';
-            if (MobileAlarm.active) MobileAlarm.trigger(el.alertReason.textContent, true);
-          });
-        });
-
-        let lastAlarmNotch = 9;
-        el.rngAlarmVol.addEventListener('input', () => {
-          const pct = parseInt(el.rngAlarmVol.value, 10);
-          const notch = Math.floor(pct / 10);
-          if (notch !== lastAlarmNotch) { lastAlarmNotch = notch; vibrateNow(10); }
-          el.badgeAlarmVol.textContent = pct + '%';
-          MobileAlarm.setVolume(pct / 100);
-        });
-
-        el.btnTestAlarm.addEventListener('click', () => {
-          vibrateNow([25, 35, 25]);
-          MobileAlarm.trigger('Test • ' + (ALARM_MODES[state.alarmMode] || 'Siren'), true);
-        });
-
-        el.btnSilence.addEventListener('click', () => {
-          vibrateNow(16);
-          MobileAlarm.stop(true);
+        el.swLive2s.addEventListener('change', () => {
+          vibrateNow(25);
+          state.live2s = el.swLive2s.checked;
+          enqueueBle(state.live2s ? 'L:1' : 'L:0', 'L');
+          showToast(state.live2s ? 'Live 2s Updates ON' : 'Live 2s Updates OFF');
         });
 
         window.addEventListener('resize', () => {
@@ -4698,18 +4674,30 @@
       initCanvases();
       buildAnimGrid();
 
-      let savedTheme = 'white-yellow';
+      let savedTheme = 'gold-white';
       let savedFont = 'normal';
       let savedMatrix = 'cyan';
+      let savedBoardTone = 2;
+      let savedMobileTone = 0;
+
       try {
-        savedTheme = localStorage.getItem('mb_kc_theme_v6') || 'white-yellow';
-        savedFont = localStorage.getItem('mb_kc_font_v6') || (savedTheme === 'nothing-os' ? 'nothing' : 'normal');
-        savedMatrix = localStorage.getItem('mb_kc_matrix_v6') || (savedTheme === 'nothing-os' ? 'nothing-bw' : 'cyan');
+        savedTheme = localStorage.getItem('mb_kc_theme_v9') || 'gold-white';
+        savedFont = localStorage.getItem('mb_kc_font_v9') || (savedTheme === 'nothing-os' ? 'nothing' : 'normal');
+        savedMatrix = localStorage.getItem('mb_kc_matrix_v9') || (savedTheme === 'nothing-os' ? 'nothing-bw' : 'cyan');
+        const bt = parseInt(localStorage.getItem('mb_kc_btone_v9'), 10);
+        if (bt >= 0 && bt <= 2) savedBoardTone = bt;
+        const mt = parseInt(localStorage.getItem('mb_kc_mtone_v9'), 10);
+        if (mt >= 0 && mt <= 7) savedMobileTone = mt;
       } catch (e) {}
+
+      state.boardTone = savedBoardTone;
+      state.mobileTone = savedMobileTone;
 
       applyTheme(savedTheme, false);
       applyFont(savedFont, false);
       applyMatrixStyle(savedMatrix, false);
+      syncSirenButtonsUI();
+      syncDirectionUI();
       bindEvents();
       syncConnectionUI();
       setKeepAlive(true, false);
