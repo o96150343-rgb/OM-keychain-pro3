@@ -1,0 +1,8 @@
+{
+  "appId": "com.chaos.keychainv11",
+  "appName": "CHAOS v11",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
