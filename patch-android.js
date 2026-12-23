@@ -1056,4 +1056,3 @@ if (!mf.includes('ChaosAlarmReceiver')) mf = mf.replace('</application>', `    <
 fs.writeFileSync(mfPath, mf);
 console.log('CHAOS v11.7 Final Android patch complete for', pkgName);
 // END PATCH-ANDROID
-o
