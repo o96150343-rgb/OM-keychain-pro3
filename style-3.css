@@ -1,0 +1,114 @@
+/* CHAOS PROMISE V13.7 — Part 1C: Tiles, 3D PCB, Tabs, Dev Portal, Locked Dock & Modals */
+.tile-btn {
+  border: 1px solid var(--bd); border-radius: var(--btn-r);
+  background: var(--surf); color: var(--txt);
+  box-shadow: 4px 4px 8px var(--sh-d), -4px -4px 8px var(--sh-l);
+  padding: 8px 4px; display: flex; flex-direction: column; align-items: center; gap: 4px;
+  font-size: 0.64em; font-weight: 700; cursor: pointer;
+}
+.tile-btn svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2; }
+.tile-btn.on { border-color: var(--acc); }
+
+/* Solid 12px 3D micro:bit V2 PCB */
+.pcb-stage {
+  height: 175px; border-radius: 22px; background: #101318; perspective: 720px;
+  display: grid; place-items: center; touch-action: none; cursor: grab; overflow: hidden;
+  box-shadow: inset 4px 4px 10px rgba(0,0,0,0.8);
+}
+.pcb-3d { width: 156px; height: 124px; position: relative; transform-style: preserve-3d; will-change: transform; }
+.pcb-face {
+  position: absolute; inset: 0; border-radius: 14px; background: #181c22; color: #eef2f6;
+  border: 1px solid rgba(255,255,255,0.12); backface-visibility: hidden;
+  display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 8px 10px 0;
+}
+.pcb-back { transform: rotateY(180deg) translateZ(12px); background: #13161b; padding: 10px; }
+.pcb-layer {
+  position: absolute; inset: 0; border-radius: 14px; background: #1c222a;
+  border: 1px solid rgba(212,167,44,0.35); pointer-events: none;
+}
+.pcb-pins { display: flex; gap: 8px; width: 88%; justify-content: space-between; }
+.pcb-pins i { flex: 1; height: 12px; background: #e5a928; border-radius: 4px 4px 0 0; }
+.pcb-3d[data-pcb="white"] .pcb-face { background: #e9ecee; color: #15181c; }
+.pcb-3d[data-pcb="cyan"]  .pcb-face { background: #0e6f82; }
+.pcb-3d[data-pcb="yellow"] .pcb-face { background: #c99212; }
+
+/* Inputs, Collapsibles, 99 Icons, 25-LED, Compass, Sonar, Terminal */
+.inp, select.inp, textarea.inp {
+  width: 100%; border: 0; border-radius: var(--btn-r); padding: 9px 11px;
+  background: var(--rec); color: var(--txt); font-size: 0.82em; outline: none;
+  box-shadow: inset 3px 3px 7px var(--sh-d), inset -3px -3px 7px var(--sh-l);
+}
+textarea.inp { min-height: 68px; resize: vertical; font-family: ui-monospace, monospace; font-size: 0.75em; }
+.acc-box { border-radius: 16px; padding: 9px 11px; margin-top: 8px; }
+.acc-box summary { font-weight: 700; font-size: 0.8em; cursor: pointer; list-style: none; }
+.dev-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 7px 0; border-bottom: 1px solid var(--rec); }
+.dev-row:last-child { border-bottom: 0; }
+
+.icon-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; max-height: 540px; overflow-y: auto; padding: 2px; }
+.icon-card { border-radius: 18px; padding: 8px 6px; text-align: center; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 5px; }
+.icon-card.on { outline: 2px solid var(--acc); }
+.icon-mini { width: 58px; height: 58px; padding: 6px; border-radius: 12px; gap: 3px; }
+.icon-name { font-size: 0.67em; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+
+.draw-pad { max-width: 256px; margin: 6px auto; gap: 9px; padding: 14px; border-radius: 24px; touch-action: none; }
+.draw-pad .led-dot { cursor: pointer; }
+
+.compass-ring {
+  width: 168px; height: 168px; margin: 6px auto; border-radius: 50%;
+  background: #14181e; color: #fff; position: relative; display: grid; place-items: center;
+  box-shadow: 6px 6px 14px var(--sh-d), -5px -5px 12px var(--sh-l); touch-action: none; cursor: grab;
+}
+.compass-ring[data-skin="white"]  { background: #f2f4f6; color: #15181c; }
+.compass-ring[data-skin="cyan"]   { background: #0c4d5b; color: #e8fcff; }
+.compass-ring[data-skin="yellow"] { background: #4a3a08; color: #fff4c2; }
+
+.sig-bars { display: flex; align-items: flex-end; gap: 4px; height: 22px; justify-content: center; }
+.sig-bars i { width: 5px; border-radius: 3px; background: var(--mut); opacity: 0.35; }
+.sig-bars i.on { background: var(--acc); opacity: 1; }
+
+.term-box {
+  height: 150px; overflow-y: auto; border-radius: 16px; padding: 10px;
+  background: #0d1014; color: #d4dde6; font-size: 0.72em; line-height: 1.45;
+  box-shadow: inset 3px 3px 8px rgba(0,0,0,0.8);
+}
+.cursor-pad {
+  height: 92px; border-radius: 18px; background: #101318; position: relative;
+  overflow: hidden; touch-action: none; margin-top: 8px; display: grid; place-items: center;
+}
+.cursor-dot {
+  position: absolute; width: 22px; height: 22px; border-radius: 50%;
+  border: 2.5px solid #fff; pointer-events: none; transform: translate(-50%,-50%);
+}
+
+/* Tabs + LOCKED Fixed Bottom Dock (Never Drops Down) */
+.view { display: none; }
+.view.active { display: block; }
+.dock {
+  position: fixed; left: 50%; bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+  transform: translateX(-50%); width: min(440px, calc(100vw - 20px));
+  border-radius: 999px; padding: 6px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; z-index: 900;
+}
+.dock-btn {
+  border: 0; background: transparent; color: var(--txt2); border-radius: 999px; padding: 7px 2px;
+  display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 0.65em; font-weight: 700; cursor: pointer;
+}
+.dock-btn.active { background: linear-gradient(135deg, var(--acc), var(--acc2)); color: var(--acc-fg); }
+
+.hub-fab {
+  position: fixed; right: 14px; bottom: calc(78px + env(safe-area-inset-bottom, 0px));
+  z-index: 910; border-radius: 999px; padding: 8px 13px; font-size: 0.76em; font-weight: 800;
+  cursor: pointer; display: flex; align-items: center; gap: 6px;
+}
+
+/* Neumorphism Modals (HUB, Alarm Popups, Splash, Cat Exit) */
+.modal-bg {
+  position: fixed; inset: 0; background: rgba(10,12,16,0.58); z-index: 1000;
+  display: none; align-items: flex-end; justify-content: center; padding: 12px;
+}
+.modal-bg.open { display: flex; }
+.modal-sheet { width: min(440px, 100%); max-height: 85vh; overflow-y: auto; border-radius: 30px; padding: 15px; }
+.overlay-full {
+  position: fixed; inset: 0; z-index: 1100; background: var(--bg);
+  display: none; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center;
+}
+.overlay-full.open { display: flex; }
