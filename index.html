@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en" data-mode="light" data-bg="mint" data-accent="orange" data-angle="soft" data-size="m">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#e6eae7">
+<title>CHAOS PROMISE V13.7</title>
+<link rel="manifest" href="manifest.json">
+<style>
+:root{
+  --bg:#e6eae7;--surf:#ecefed;--rec:#d8deda;
+  --sh-d:rgba(150,161,155,.52);--sh-l:rgba(255,255,255,.76);--bd:rgba(255,255,255,.52);
+  --txt:#1b1f1d;--txt2:#525c57;--mut:#7c8781;
+  --acc:#ff6b2b;--acc2:#ff453a;--led-bg:#14171a;--led-off:#272c31;
+  --btn-r:18px;--card-r:28px;--sl-h:36px;--fs:14px;color-scheme:light;
+}
+[data-mode="dark"]{
+  --bg:#191c20;--surf:#20242a;--rec:#13161a;
+  --sh-d:rgba(6,7,9,.78);--sh-l:rgba(54,60,70,.32);--bd:rgba(255,255,255,.04);
+  --txt:#eef1f4;--txt2:#a5aeb8;--mut:#707985;--led-bg:#0c0e11;--led-off:#1e2228;color-scheme:dark;
+}
+[data-bg="snow"]{--bg:#edeff2;--surf:#f4f6f8;--rec:#dde1e7}
+[data-bg="sand"]{--bg:#eae6df;--surf:#f1ede7;--rec:#d8d1c6}
+[data-bg="cyan"]{--bg:#e1ebed;--surf:#e9f2f4;--rec:#cddde1}
+[data-bg="rose"]{--bg:#ede4e6;--surf:#f4edee;--rec:#dcced1}
+[data-bg="sage"]{--bg:#e2ebe3;--surf:#eaf2eb;--rec:#ceddd1}
+[data-mode="dark"][data-bg="snow"]{--bg:#1b1e23;--surf:#23272e;--rec:#15181d}
+[data-mode="dark"][data-bg="sand"]{--bg:#1d1b18;--surf:#25221e;--rec:#161411}
+[data-mode="dark"][data-bg="cyan"]{--bg:#151d20;--surf:#1c262a;--rec:#101619}
+[data-mode="dark"][data-bg="rose"]{--bg:#1f181a;--surf:#271f22;--rec:#171214}
+[data-mode="dark"][data-bg="sage"]{--bg:#161d18;--surf:#1d2620;--rec:#111612}
+[data-accent="orange"]{--acc:#ff6b2b;--acc2:#ff453a}
+[data-accent="black"]{--acc:#1e2228;--acc2:#353b45}
+[data-accent="white"]{--acc:#68727c;--acc2:#8f99a3}
+[data-mode="dark"][data-accent="black"]{--acc:#cfd6de;--acc2:#9aa4b2}
+[data-mode="dark"][data-accent="white"]{--acc:#ffffff;--acc2:#d6dde4}
+[data-angle="sharp"]{--btn-r:9px;--card-r:18px}
+[data-angle="soft"]{--btn-r:18px;--card-r:28px}
+[data-angle="pill"]{--btn-r:999px;--card-r:32px}
+[data-size="s"]{--fs:12.5px;--sl-h:26px}
+[data-size="m"]{--fs:14px;--sl-h:36px}
+[data-size="l"]{--fs:15.5px;--sl-h:44px}
+[data-size="xl"]{--fs:16.5px;--sl-h:52px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none}
+input,textarea,select{user-select:text;font-family:inherit}
+html,body{
+  margin:0!important;padding:0!important;
+  background:var(--bg)!important;background-color:var(--bg)!important;color:var(--txt)!important;
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",Roboto,sans-serif;
+  font-size:var(--fs);line-height:1.3;overflow-x:hidden;min-height:100%;
+}
+.app{
+  max-width:460px;margin:0 auto;min-height:100vh;background:var(--bg)!important;
+  padding:calc(38px + env(safe-area-inset-top,0px)) 13px calc(114px + env(safe-area-inset-bottom,0px));
+}
+.neu{background:var(--surf);border:1px solid var(--bd);box-shadow:5px 5px 10px var(--sh-d),-5px -5px 10px var(--sh-l)}
+.neu-in{background:var(--rec);border:1px solid transparent;box-shadow:inset 4px 4px 8px var(--sh-d),inset -4px -4px 8px var(--sh-l)}
+.card{border-radius:var(--card-r);padding:13px;margin-bottom:12px;contain:layout style}
+.row{display:flex;align-items:center;gap:8px}.between{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.grid5{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
+.mt6{margin-top:6px}.mt8{margin-top:8px}.mt10{margin-top:10px}
+.lbl{font-size:.72em;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--txt2)}
+.sub{font-size:.74em;color:var(--mut)}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.topbar{border-radius:999px;padding:7px 9px;margin-bottom:12px;display:flex;align-items:center;gap:7px}
+.logo-orb{width:36px;height:36px;border-radius:50%;flex:0 0 36px;display:grid;place-items:center;cursor:pointer}
+.brand-col{flex:1;min-width:0}
+.brand-title{font-weight:800;font-size:.9em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand-sub{font-size:.67em;color:var(--mut);display:flex;align-items:center;gap:5px}
+.dot-live{width:7px;height:7px;border-radius:50%;background:#8e9894;display:inline-block}
+.dot-live.on{background:#22c55e}
+body.has-native-hub .hub-fab{display:none!important}
+.orb{width:34px;height:34px;border-radius:50%;border:1px solid var(--bd);background:var(--surf);color:var(--txt);box-shadow:4px 4px 8px var(--sh-d),-4px -4px 8px var(--sh-l);display:grid;place-items:center;cursor:pointer;padding:0;flex-shrink:0}
+.orb.on,.orb:active{background:var(--rec);color:var(--acc);border-color:transparent;box-shadow:inset 3px 3px 7px var(--sh-d),inset -3px -3px 7px var(--sh-l)}
+.orb svg,.btn svg,.dock-btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn{border:1px solid var(--bd);border-radius:var(--btn-r);background:var(--surf);color:var(--txt);box-shadow:4px 4px 8px var(--sh-d),-4px -4px 8px var(--sh-l);padding:8px 9px;font-size:.77em;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:5px;cursor:pointer;white-space:nowrap;transition:box-shadow .12s,background .12s}
+.btn.sm{padding:6px 8px;font-size:.71em}.btn.full{width:100%}.btn.primary{color:var(--acc)}
+.btn.on,.btn:active,.tile-btn.on,.tile-btn:active,.dock-btn.active{background:var(--rec)!important;color:var(--acc)!important;border-color:transparent!important;box-shadow:inset 4px 4px 8px var(--sh-d),inset -4px -4px 8px var(--sh-l)!important}
+.pill-ind{display:inline-block;width:14px;height:4px;border-radius:999px;background:var(--mut);opacity:.3}
+.on .pill-ind,.pill-ind.on{background:var(--acc);opacity:1}
+.hero-time{font-size:1.8em;font-weight:800;letter-spacing:-.03em;line-height:1.05}
+.hero-date{font-size:.86em;font-weight:700;color:var(--txt2)}
+.hero-groove{border-radius:999px;padding:7px 10px;margin:10px 0;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.hero-mid{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:stretch}
+.dial-wrap{aspect-ratio:1;border-radius:50%;position:relative;display:grid;place-items:center;touch-action:none;cursor:grab}
+.dial-ticks{position:absolute;inset:4px;width:calc(100% - 8px);height:calc(100% - 8px);pointer-events:none}
+.dial-needle{position:absolute;inset:0;pointer-events:none;will-change:transform}
+.dial-needle::after{content:"";position:absolute;left:50%;top:7px;width:0;height:0;transform:translateX(-50%);border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:12px solid var(--acc)}
+.dial-hub{width:54%;height:54%;border-radius:50%;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;text-align:center}
+.dial-hub b{font-size:1.05em;line-height:1.1}.dial-hub span{font-size:.65em;font-weight:700;color:var(--acc)}
+.led-box{display:flex;flex-direction:column;justify-content:space-between;gap:8px}
+.led-well{background:var(--led-bg);border-radius:20px;padding:10px;aspect-ratio:1;box-shadow:inset 3px 3px 8px rgba(0,0,0,.7);display:grid;grid-template-columns:repeat(5,1fr);gap:6px;align-items:center;justify-items:center}
+.led-dot{width:100%;aspect-ratio:1;border-radius:50%;background:var(--led-off);box-shadow:none!important}
+.led-dot.lit{background:#fff}
+.peanut{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;border-radius:999px;padding:4px;gap:4px}
+.peanut button{border:0;background:transparent;color:var(--txt);font-weight:800;font-size:.8em;padding:7px 6px;border-radius:999px;cursor:pointer}
+.peanut button:active{background:var(--rec);box-shadow:inset 2px 2px 5px var(--sh-d),inset -2px -2px 5px var(--sh-l);color:var(--acc)}
+.peanut .sep{width:4px;height:14px;border-radius:4px;background:var(--rec)}
+.action-groove{border-radius:999px;padding:6px 8px;display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.action-track{flex:1;border-radius:999px;padding:10px 12px;font-weight:700;font-size:.79em;color:var(--txt2);text-align:center;cursor:pointer}
+.trio{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px;margin-bottom:12px}
+.trio-col{border-radius:26px;padding:11px 8px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;min-height:172px}
+.v-slider{width:44px;height:106px;border-radius:999px;position:relative;overflow:hidden;touch-action:none;cursor:ns-resize;padding:4px}
+.v-fill{position:absolute;left:4px;right:4px;bottom:4px;height:64%;border-radius:999px;background:linear-gradient(180deg,var(--acc),var(--acc2));pointer-events:none}
+.core-pad{width:70px;height:70px;border-radius:50%;display:grid;place-items:center;cursor:pointer}
+.core-inner{width:34px;height:34px;border-radius:50%;display:grid;place-items:center}
+.core-dot{width:11px;height:11px;border-radius:50%;background:var(--acc)}
+.stack-col{display:flex;flex-direction:column;gap:9px;min-height:172px}
+.mini-card{flex:1;border-radius:22px;padding:9px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center}
+.ring-svg{width:50px;height:50px;transform:rotate(-90deg)}.ring-bg{fill:none;stroke:var(--rec);stroke-width:6}.ring-fg{fill:none;stroke:var(--acc);stroke-width:6;stroke-linecap:round}
+.sw{width:46px;height:26px;border-radius:999px;padding:3px;cursor:pointer;flex-shrink:0;border:0;background:var(--rec);box-shadow:inset 3px 3px 6px var(--sh-d),inset -3px -3px 6px var(--sh-l)}
+.sw i{display:block;width:20px;height:20px;border-radius:50%;background:var(--surf);box-shadow:2px 2px 4px var(--sh-d),-1px -1px 3px var(--sh-l);transition:transform .16s ease}
+.sw.on{background:var(--acc);box-shadow:inset 2px 2px 5px rgba(0,0,0,.22)}.sw.on i{transform:translateX(20px);background:#fff}
+.sl-wrap{margin-top:8px}.sl-head{display:flex;justify-content:space-between;font-size:.76em;font-weight:700;margin-bottom:5px}.sl-row{display:flex;align-items:center;gap:7px}
+.cap-track{flex:1;height:var(--sl-h);border-radius:999px;position:relative;overflow:hidden;touch-action:none;cursor:ew-resize;background:var(--rec);box-shadow:inset 3px 3px 7px var(--sh-d),inset -3px -3px 7px var(--sh-l)}
+.cap-fill{position:absolute;top:3px;bottom:3px;left:3px;width:50%;border-radius:999px;background:linear-gradient(90deg,var(--acc),var(--acc2));pointer-events:none}
+.cap-knob{position:absolute;top:50%;right:4px;transform:translateY(-50%);width:calc(var(--sl-h) - 12px);height:calc(var(--sl-h) - 12px);border-radius:50%;background:var(--surf);box-shadow:2px 2px 4px rgba(0,0,0,.25)}
+.tile-btn{border:1px solid var(--bd);border-radius:var(--btn-r);background:var(--surf);color:var(--txt);box-shadow:4px 4px 8px var(--sh-d),-4px -4px 8px var(--sh-l);padding:8px 3px;display:flex;flex-direction:column;align-items:center;gap:5px;font-size:.64em;font-weight:700;cursor:pointer}
+.pcb-stage{height:175px;border-radius:22px;background:#101318;perspective:720px;display:grid;place-items:center;touch-action:none;cursor:grab;overflow:hidden;box-shadow:inset 4px 4px 10px rgba(0,0,0,.8)}
+.pcb-3d{width:156px;height:124px;position:relative;transform-style:preserve-3d;will-change:transform}
+.pcb-face{position:absolute;inset:0;border-radius:14px;background:#181c22;color:#eef2f6;border:1px solid rgba(255,255,255,.12);backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:8px 10px 0}
+.pcb-back{transform:rotateY(180deg) translateZ(12px);background:#13161b;padding:10px}
+.pcb-layer{position:absolute;inset:0;border-radius:14px;background:#1c222a;border:1px solid rgba(212,167,44,.35);pointer-events:none}
+.pcb-pins{display:flex;gap:8px;width:88%;justify-content:space-between}.pcb-pins i{flex:1;height:12px;background:#e5a928;border-radius:4px 4px 0 0}
+.pcb-3d[data-pcb="white"] .pcb-face{background:#e9ecee;color:#15181c}.pcb-3d[data-pcb="cyan"] .pcb-face{background:#0e6f82}.pcb-3d[data-pcb="yellow"] .pcb-face{background:#c99212}
+.inp,select.inp,textarea.inp{width:100%;border:0;border-radius:var(--btn-r);padding:9px 11px;background:var(--rec);color:var(--txt);font-size:.82em;outline:none;box-shadow:inset 3px 3px 7px var(--sh-d),inset -3px -3px 7px var(--sh-l)}
+textarea.inp{min-height:68px;resize:vertical;font-family:ui-monospace,monospace;font-size:.75em}
+.acc-box{border-radius:16px;padding:9px 11px;margin-top:8px}.acc-box summary{font-weight:700;font-size:.8em;cursor:pointer;list-style:none}
+.dev-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid var(--rec)}.dev-row:last-child{border-bottom:0}
+.icon-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-height:540px;overflow-y:auto;padding:2px}
+.icon-card{border-radius:18px;padding:8px 6px;text-align:center;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:5px}
+.icon-card.on{background:var(--rec);box-shadow:inset 3px 3px 7px var(--sh-d),inset -3px -3px 7px var(--sh-l);color:var(--acc)}
+.icon-mini{width:58px;height:58px;padding:6px;border-radius:12px;gap:3px}.icon-name{font-size:.66em;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.draw-pad{max-width:256px;margin:6px auto;gap:9px;padding:14px;border-radius:24px;touch-action:none}.draw-pad .led-dot{cursor:pointer}
+.sig-bars{display:flex;align-items:flex-end;gap:4px;height:22px;justify-content:center}.sig-bars i{width:5px;border-radius:3px;background:var(--mut);opacity:.35}.sig-bars i.on{background:var(--acc);opacity:1}
+.term-box{height:150px;overflow-y:auto;border-radius:16px;padding:10px;background:#0d1014;color:#d4dde6;font-size:.72em;line-height:1.45;box-shadow:inset 3px 3px 8px rgba(0,0,0,.8)}
+.cursor-pad{height:92px;border-radius:18px;background:#101318;position:relative;overflow:hidden;touch-action:none;margin-top:8px;display:grid;place-items:center}
+.cursor-dot{position:absolute;width:22px;height:22px;border-radius:50%;border:2.5px solid #fff;pointer-events:none;transform:translate(-50%,-50%)}
+.view{display:none}.view.active{display:block}
+.dock{position:fixed;left:50%;bottom:calc(10px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(440px,calc(100vw - 20px));border-radius:999px;padding:6px;display:grid;grid-template-columns:repeat(5,1fr);gap:4px;z-index:900}
+.dock-btn{border:0;background:transparent;color:var(--txt2);border-radius:999px;padding:7px 2px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:.65em;font-weight:700;cursor:pointer}
+.hub-fab{position:fixed;right:14px;bottom:calc(78px + env(safe-area-inset-bottom,0px));z-index:910;border-radius:999px;padding:8px 13px;font-size:.75em;font-weight:800;cursor:pointer;display:flex;align-items:center;gap:6px}
+.modal-bg{position:fixed;inset:0;background:rgba(10,12,16,.58);z-index:1000;display:none;align-items:flex-end;justify-content:center;padding:12px}
+.modal-bg.open{display:flex}.modal-sheet{width:min(440px,100%);max-height:85vh;overflow-y:auto;border-radius:30px;padding:15px}
+.overlay-full{position:fixed;inset:0;z-index:1100;background:var(--bg);display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center}.overlay-full.open{display:flex}
+</style>
+<style id="customCssTag"></style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar neu">
+    <div class="logo-orb neu-in" onclick="CHAOS.logoIdx++;saveChaos();refreshAllUI()" title="Cycle Logo">
+      <svg id="logoSvg" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" fill="none" stroke-width="2"></svg>
+    </div>
+    <div class="brand-col">
+      <div id="brandTitle" class="brand-title">CHAOS PROMISE</div>
+      <div class="brand-sub"><i id="connDot" class="dot-live"></i><span id="connTxt">Offline</span><span>·</span><span id="fpsTxt">120 FPS</span></div>
+    </div>
+    <button class="orb" title="Background" onclick="CHAOS.bg=CHAOS.BG_LIST[(CHAOS.BG_LIST.indexOf(CHAOS.bg)+1)%CHAOS.BG_LIST.length];CHAOS.bgHex='';saveChaos();applyVisuals()"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/></svg></button>
+    <button class="orb" title="Light/Dark" onclick="CHAOS.mode=CHAOS.mode==='light'?'dark':'light';saveChaos();applyVisuals()"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    <button id="btnConn" class="orb" title="Connect" onclick="toggleConnect()"><svg viewBox="0 0 24 24"><path d="M12 2v10"/><path d="M18.4 6.6a9 9 0 1 1-12.8 0"/></svg></button>
+  </header>
+  <main>
+    <section id="view-control" class="view active"></section>
+    <section id="view-icons" class="view"></section>
+    <section id="view-led" class="view"></section>
+    <section id="view-sensors" class="view"></section>
+    <section id="view-manual" class="view"></section>
+    <div style="text-align:center;padding:8px 0 4px" class="sub"><span id="brandOwner">OM PRAKASH SAHOO · V13.7</span> · Technology by 3 Lab's</div>
+  </main>
+</div>
+<button class="hub-fab neu" onclick="document.getElementById('hubModal').classList.add('open')"><i class="dot-live on"></i>HUB</button>
+<nav class="dock neu">
+  <button class="dock-btn active" data-tab="control"><svg viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg>Deck</button>
+  <button class="dock-btn" data-tab="icons"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>99 Icons</button>
+  <button class="dock-btn" data-tab="led"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="1.5"/><circle cx="12" cy="6" r="1.5"/><circle cx="18" cy="6" r="1.5"/><circle cx="6" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="18" cy="12" r="1.5"/><circle cx="6" cy="18" r="1.5"/><circle cx="12" cy="18" r="1.5"/><circle cx="18" cy="18" r="1.5"/></svg>25-LED</button>
+  <button class="dock-btn" data-tab="sensors"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><polygon points="16 8 14 14 8 16 10 10 16 8"/></svg>Sensors</button>
+  <button class="dock-btn" data-tab="manual"><svg viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>Manual</button>
+</nav>
+<div id="modalsRoot"></div>
+<script>
+(function(){
+  const BG_LIST=['mint','snow','sand','cyan','rose','sage'],ACC_LIST=['orange','black','white'];
+  const DEF={
+    mode:'light',bg:'mint',accent:'orange',angle:'soft',size:'m',logoIdx:0,
+    title:'CHAOS PROMISE',owner:'OM PRAKASH SAHOO',connected:false,tx:0,rx:0,m:0,iconId:1,cycle:false,
+    display:true,sound:true,flip:false,eco:false,theft:false,clap:false,
+    boardSiren:0,phoneSiren:false,autoPhoneSiren:true,sirenTone:'wail',
+    vol:100,brt:100,tempo:5,textSpd:6,vMode:'brt',clk12:true,clkAuto:false,
+    msg:'OM PRAKASH SAHOO',loopText:false,scrollText:true,
+    slots:['OM PRAKASH SAHOO','DO NOT TOUCH','CHAOS PRO v13.7','BUSY NOW','CALL ME','HELLO!'],
+    mpu:false,pcbSkin:'black',pitch:0,roll:0,yaw:0,g:1.0,brush:255,customFrame:new Array(25).fill(0),
+    live2s:false,instant:false,sLight:false,sMic:false,sComp:false,
+    temp:27,light:0,mic:0,steps:0,volt:'3.12',cpu:'64',heading:0,sonar:false,rtt:0,dist:0,rssi:0,
+    sensStep:1280,sensTheft:220,sensClap:145,autoRec:true,wakeLock:false,remMode:'off',cam:'F',videoRec:false,
+    cursorType:'3',cursorColor:'#ff6b2b',speed:10,smooth:6,latency:200,scrollPause:'center',scrollPx:540,saveX:92,saveY:78,
+    multiTap:440,abDouble:900,holdATime:6000,holdBTime:6000,holdABTime:5000,holdAAct:'vol',holdBAct:'find',holdABAct:'vid',
+    tapsA:{},tapsB:{},extraModes:['','','',''],fullScreen:true,splashOn:false,splashMs:2500,uiScale:100,
+    accentHex:'',bgHex:'',txMode:'auto',txDelay:28,hbSec:9,wdSec:32,preScan:true,nativeRec:true,
+    t2A:true,t3A:true,t5A:true,t4Shot:true,t4F:true,t4B:true,tStamp:true,
+    hubAlerts:true,hubCalls:true,hubWa:true,hubMaps:true,hubBatt:true,hubPocket:false,hubFast:true,customCss:'',customJs:''
+  };
+  let saved={};try{saved=JSON.parse(localStorage.getItem('CHAOS_V13_7_CFG')||'{}');}catch(e){}
+  const S=window.CHAOS=Object.assign({},DEF,saved);
+  if(!Array.isArray(S.customFrame)||S.customFrame.length!==25)S.customFrame=new Array(25).fill(0);
+  S.BG_LIST=BG_LIST;S.ACC_LIST=ACC_LIST;
+  window.saveChaos=()=>{try{localStorage.setItem('CHAOS_V13_7_CFG',JSON.stringify(S));}catch(e){}};
+  window.esc=v=>String(v??'').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+  function shHex(h,a){const n=parseInt(h.slice(1),16),c=v=>Math.max(0,Math.min(255,v));return'#'+((1<<24)+(c((n>>16)+a)<<16)+(c(((n>>8)&255)+a)<<8)+c((n&255)+a)).toString(16).slice(1);}
+  window.applyVisuals=()=>{
+    const r=document.documentElement;
+    r.setAttribute('data-mode',S.mode);r.setAttribute('data-bg',S.bg);
+    r.setAttribute('data-accent',S.accent);r.setAttribute('data-angle',S.angle);r.setAttribute('data-size',S.size);
+    if(S.accentHex&&/^#[0-9a-f]{6}$/i.test(S.accentHex)){r.style.setProperty('--acc',S.accentHex);r.style.setProperty('--acc2',shHex(S.accentHex,-24));}
+    else{r.style.removeProperty('--acc');r.style.removeProperty('--acc2');}
+    if(S.bgHex&&/^#[0-9a-f]{6}$/i.test(S.bgHex)){
+      r.style.setProperty('--bg',S.bgHex);r.style.setProperty('--surf',shHex(S.bgHex,S.mode==='dark'?8:6));
+      r.style.setProperty('--rec',shHex(S.bgHex,S.mode==='dark'?-8:-12));
+    }else{r.style.removeProperty('--bg');r.style.removeProperty('--surf');r.style.removeProperty('--rec');}
+    const mt=document.querySelector('meta[name="theme-color"]');if(mt)mt.content=getComputedStyle(r).getPropertyValue('--bg').trim();
+    const t=document.getElementById('brandTitle'),o=document.getElementById('brandOwner'),ct=document.getElementById('customCssTag');
+    if(t)t.textContent=S.title||'CHAOS PROMISE';if(o)o.textContent=(S.owner||'OM PRAKASH SAHOO')+' · V13.7';
+    if(ct)ct.textContent=S.customCss||'';
+  };
+})();
+window.CHAOS_ICONS=[
+  {id:1,n:"Heart",c:"Classic",k:"love romance",f:["01010/11111/11111/01110/00100","00000/01010/01110/00100/00000"]},
+  {id:2,n:"Small Heart",c:"Classic",k:"love mini",f:["00000/01010/01110/00100/00000","01010/11111/11111/01110/00100"]},
+  {id:3,n:"Yes",c:"Signs",k:"ok tick",f:["00000/00001/00010/10100/01000","00001/00010/10100/01000/00000"]},
+  {id:4,n:"No",c:"Signs",k:"cross cancel",f:["10001/01010/00100/01010/10001","00000/01010/00100/01010/00000"]},
+  {id:5,n:"Happy",c:"Emojis",k:"smile joy",f:["00000/01010/00000/10001/01110","01010/00000/10001/01110/00000"]},
+  {id:6,n:"Sad",c:"Emojis",k:"cry frown",f:["00000/01010/00000/01110/10001","00000/01010/01000/01110/10001"]},
+  {id:7,n:"Confused",c:"Emojis",k:"huh weird",f:["00000/01010/00000/01010/10101","00000/01010/00000/10101/01010"]},
+  {id:8,n:"Angry",c:"Emojis",k:"mad rage",f:["10001/01010/00000/11111/10101","10001/01010/00000/01110/10001"]},
+  {id:9,n:"Asleep",c:"Emojis",k:"sleep zzz",f:["00000/11011/00000/01110/00000","00011/11001/00000/00100/00000"]},
+  {id:10,n:"Surprised",c:"Emojis",k:"wow omg",f:["01010/00000/00100/01010/00100","01010/00000/01110/01010/01110"]},
+  {id:11,n:"Silly",c:"Emojis",k:"tongue fun",f:["10001/00000/11111/00011/00011","10001/00000/11111/00001/00011"]},
+  {id:12,n:"Fabulous",c:"Emojis",k:"cool shades",f:["11111/11011/00000/01010/01110","11111/10001/00000/10001/01110"]},
+  {id:13,n:"Meh",c:"Emojis",k:"ok flat",f:["01010/00000/00010/00100/01000","01010/00000/00000/01110/00000"]},
+  {id:14,n:"T-Shirt",c:"Classic",k:"cloth wear",f:["11011/11111/01110/01110/01110","11011/01110/01110/01110/01110"]},
+  {id:15,n:"Roller Skate",c:"Classic",k:"shoe skate",f:["00011/00011/11111/11111/01010","00011/00011/11111/01010/00000"]},
+  {id:16,n:"Duck",c:"Classic",k:"bird pond",f:["01100/11100/01111/01110/00000","01100/11100/01111/01110/00100"]},
+  {id:17,n:"House",c:"Classic",k:"home roof",f:["00100/01110/11111/01110/01010","00100/01110/11111/01010/01110"]},
+  {id:18,n:"Tortoise",c:"Classic",k:"slow shell",f:["00000/01110/11111/01010/00000","01110/11111/01010/00000/00000"]},
+  {id:19,n:"Butterfly",c:"Classic",k:"wings bug",f:["11011/11111/01110/11111/11011","00000/11011/01110/11011/00000"]},
+  {id:20,n:"Stick Man",c:"Classic",k:"walk human",f:["00100/11111/00100/01010/10001","00100/01110/00100/01010/01010"]},
+  {id:21,n:"Ghost",c:"Emojis",k:"boo spooky",f:["01110/11111/10101/11111/10101","01110/11111/10101/11111/01010"]},
+  {id:22,n:"Sword",c:"Classic",k:"blade game",f:["00100/00100/00100/01110/00100","00001/00010/01100/01000/10100"]},
+  {id:23,n:"Giraffe",c:"Classic",k:"tall animal",f:["11000/01000/01000/01110/01010","11000/01000/01110/01010/00000"]},
+  {id:24,n:"Skull",c:"Emojis",k:"dead danger",f:["01110/10101/11111/01110/01110","01110/10101/11111/01110/01010"]},
+  {id:25,n:"Umbrella",c:"Classic",k:"rain cover",f:["01110/11111/00100/10100/01100","01110/11111/00100/00101/00110"]},
+  {id:26,n:"Snake",c:"Classic",k:"reptile game",f:["11000/11011/01010/01110/00000","00011/11011/01010/01110/00000"]},
+  {id:27,n:"Rabbit",c:"Classic",k:"bunny hop",f:["10100/10100/11110/11010/11110","10100/10100/11110/11110/11110"]},
+  {id:28,n:"Cow",c:"Classic",k:"moo farm",f:["10001/10001/11111/01110/00100","10001/11111/10101/01110/00100"]},
+  {id:29,n:"Note",c:"Classic",k:"music song",f:["00100/00110/00101/01100/01100","00100/00111/00100/01100/01100"]},
+  {id:30,n:"Notes",c:"Classic",k:"audio beat",f:["00110/00101/00100/01100/01100","01110/01010/01010/11011/11011"]},
+  {id:31,n:"Pitchfork",c:"Classic",k:"fork tool",f:["10101/10101/11111/00100/00100","01010/01010/01110/00100/00100"]},
+  {id:32,n:"Target",c:"Classic",k:"aim game",f:["01110/10001/10101/10001/01110","01110/10101/11011/10101/01110"]},
+  {id:33,n:"Triangle",c:"Classic",k:"play shape",f:["00000/00100/01010/11111/00000","00100/01010/10001/11111/00000"]},
+  {id:34,n:"Left Tri",c:"Classic",k:"arrow shape",f:["10000/11000/10100/10010/11111","00000/10000/11000/10100/11111"]},
+  {id:35,n:"Chess",c:"Classic",k:"board grid",f:["10101/01010/10101/01010/10101","01010/10101/01010/10101/01010"]},
+  {id:36,n:"Diamond",c:"Classic",k:"gem shape",f:["00100/01010/10001/01010/00100","00000/00100/01010/00100/00000"]},
+  {id:37,n:"Sm Diamond",c:"Classic",k:"mini gem",f:["00000/00100/01010/00100/00000","00100/01010/10001/01010/00100"]},
+  {id:38,n:"Square",c:"Classic",k:"box frame",f:["11111/10001/10001/10001/11111","00000/01110/01010/01110/00000"]},
+  {id:39,n:"Sm Square",c:"Classic",k:"mini box",f:["00000/01110/01010/01110/00000","11111/10001/10001/10001/11111"]},
+  {id:40,n:"Scissors",c:"Classic",k:"cut tool",f:["11001/11010/00100/11010/11001","11000/11011/00100/11011/11000"]},
+  {id:41,n:"Pac-Man",c:"Classic",k:"arcade retro",f:["01110/11011/11100/11111/01110","01110/11011/11111/11111/01110"]},
+  {id:42,n:"Star",c:"Classic",k:"shine fav",f:["00100/01110/11111/01110/01010","00100/10101/01110/10101/00100"]},
+  {id:43,n:"Alien",c:"Emojis",k:"space sci-fi",f:["01010/11111/10101/11111/01010","10001/01110/10101/11111/10101"]},
+  {id:44,n:"Shield",c:"Classic",k:"guard lock",f:["11111/11111/11111/01110/00100","11111/10001/10101/01010/00100"]},
+  {id:45,n:"Crown",c:"Classic",k:"king boss",f:["00000/10101/11111/11111/00000","10101/11111/11111/11111/00000"]},
+  {id:46,n:"Flame",c:"Classic",k:"fire hot",f:["00100/01100/01110/11011/01110","00100/00110/01110/11011/01110"]},
+  {id:47,n:"Sparkle",c:"Classic",k:"magic glow",f:["00100/00100/11111/00100/00100","10001/01010/00100/01010/10001"]},
+  {id:48,n:"Bolt",c:"Signs",k:"power charge",f:["00110/01100/11111/00110/01100","00010/00100/01110/00100/01000"]},
+  {id:49,n:"Rocket",c:"Classic",k:"launch fast",f:["00100/01110/01110/11111/10101","00100/01110/11111/10101/00100"]},
+  {id:50,n:"Planet",c:"Classic",k:"saturn orbit",f:["00110/01111/11110/01110/10000","00001/01110/01111/11110/00000"]},
+  {id:51,n:"Moon",c:"Classic",k:"night dark",f:["01110/11000/11000/11000/01110","00110/01100/01100/01100/00110"]},
+  {id:52,n:"Sun",c:"Classic",k:"day bright",f:["10101/01110/11111/01110/10101","00100/01110/11111/01110/00100"]},
+  {id:53,n:"Cloud",c:"Classic",k:"weather sky",f:["00000/01100/11110/11111/00000","00000/00110/01111/11111/00000"]},
+  {id:54,n:"Rain",c:"Classic",k:"storm drop",f:["01110/11111/00000/10101/01010","01110/11111/01010/00000/10101"]},
+  {id:55,n:"Snow",c:"Classic",k:"winter ice",f:["10101/01110/11011/01110/10101","01010/10101/01110/10101/01010"]},
+  {id:56,n:"Tree",c:"Classic",k:"pine xmas",f:["00100/01110/11111/00100/00100","00100/01110/01110/11111/00100"]},
+  {id:57,n:"Flower",c:"Classic",k:"plant bloom",f:["01010/11111/01110/00100/01110","00100/01010/00100/00100/01110"]},
+  {id:58,n:"Leaf",c:"Classic",k:"eco green",f:["00111/01111/11110/01100/10000","00110/01111/11110/01100/01000"]},
+  {id:59,n:"Anchor",c:"Classic",k:"sea ship",f:["00100/01110/00100/10101/01110","00100/00100/10101/10101/01110"]},
+  {id:60,n:"Boat",c:"Classic",k:"sail water",f:["00100/00110/00111/11111/01110","00000/00100/00110/11111/01110"]},
+  {id:61,n:"Car",c:"Classic",k:"drive rc",f:["00000/01110/11111/11111/01010","01110/11111/11111/01010/00000"]},
+  {id:62,n:"Plane",c:"Classic",k:"fly jet",f:["00100/00100/11111/00100/01110","00100/01110/11111/00100/01010"]},
+  {id:63,n:"Key",c:"Classic",k:"keychain",f:["01100/10010/01111/00001/00011","01100/10010/01111/00010/00010"]},
+  {id:64,n:"Lock",c:"Classic",k:"safe guard",f:["01110/01010/11111/11011/11111","01110/01000/11111/11011/11111"]},
+  {id:65,n:"Clock",c:"Classic",k:"time timer",f:["01110/10101/10111/10001/01110","01110/10101/10101/10101/01110"]},
+  {id:66,n:"Bell",c:"Classic",k:"alarm ring",f:["00100/01110/01110/11111/00100","00100/01110/01110/11111/01000"]},
+  {id:67,n:"Gift",c:"Classic",k:"box party",f:["01010/11111/10101/11111/10101","00100/11111/10101/11111/10101"]},
+  {id:68,n:"Cake",c:"Classic",k:"sweet food",f:["01010/00000/11111/10101/11111","00100/01010/11111/10101/11111"]},
+  {id:69,n:"Coffee",c:"Classic",k:"cup drink",f:["01010/00000/11110/11111/01110","00100/01010/11110/11111/01110"]},
+  {id:70,n:"Apple",c:"Classic",k:"fruit food",f:["00110/01110/11111/11111/01110","00100/01110/11111/11111/01010"]},
+  {id:71,n:"Fish",c:"Classic",k:"swim sea",f:["00000/01101/11111/01101/00000","00000/10110/11111/10110/00000"]},
+  {id:72,n:"Cat",c:"Classic",k:"kitty pet",f:["10001/11111/10101/11111/01110","10001/11111/11111/11111/01010"]},
+  {id:73,n:"Dog",c:"Classic",k:"puppy pet",f:["10001/11111/10101/01110/01010","01010/11111/10101/01110/00100"]},
+  {id:74,n:"Bird",c:"Classic",k:"fly flappy",f:["00000/01010/10101/00000/00000","10001/01010/00100/00000/00000"]},
+  {id:75,n:"Spider",c:"Classic",k:"web bug",f:["10101/01110/11111/01110/10101","01010/11111/01110/11111/01010"]},
+  {id:76,n:"Frog",c:"Classic",k:"jump green",f:["01010/11111/10101/11111/10001","01010/11111/11111/10001/10001"]},
+  {id:77,n:"Crab",c:"Classic",k:"beach sea",f:["10001/01110/11111/01110/10001","01010/11111/01110/10101/00000"]},
+  {id:78,n:"Trophy",c:"Classic",k:"win cup",f:["11111/11111/01110/00100/01110","10101/11111/01110/00100/01110"]},
+  {id:79,n:"Dice",c:"Classic",k:"luck game",f:["10001/00000/00100/00000/10001","10001/00000/10001/00000/10001"]},
+  {id:80,n:"Gamepad",c:"Classic",k:"play retro",f:["00000/01110/11011/10101/10001","00000/01110/10101/11011/10001"]},
+  {id:81,n:"Robot",c:"Emojis",k:"bot ai",f:["00100/11111/10101/11111/01010","00100/11111/10101/10001/01110"]},
+  {id:82,n:"Eye",c:"Emojis",k:"watch look",f:["00000/01110/10101/01110/00000","00000/00000/11111/00000/00000"]},
+  {id:83,n:"Ear",c:"Emojis",k:"hear mic",f:["01110/10001/10101/01001/00110","01110/10001/10011/01001/00110"]},
+  {id:84,n:"Foot",c:"Emojis",k:"step walk",f:["01110/01110/00110/00110/01100","01110/01110/01100/01100/00110"]},
+  {id:85,n:"Wink",c:"Emojis",k:"blink fun",f:["00000/01000/00011/10001/01110","00000/01010/00000/10001/01110"]},
+  {id:86,n:"Arrow Up",c:"Arrows",k:"north dir",f:["00100/01110/10101/00100/00100","00100/01110/10101/00100/00000"]},
+  {id:87,n:"Arrow Down",c:"Arrows",k:"south dir",f:["00100/00100/10101/01110/00100","00000/00100/10101/01110/00100"]},
+  {id:88,n:"Arrow Left",c:"Arrows",k:"west dir",f:["00100/01000/11111/01000/00100","01000/10000/11110/10000/01000"]},
+  {id:89,n:"Arrow Right",c:"Arrows",k:"east dir",f:["00100/00010/11111/00010/00100","00010/00001/01111/00001/00010"]},
+  {id:90,n:"NE Arrow",c:"Arrows",k:"northeast",f:["01111/00011/00101/01001/10000","00111/00011/00101/01000/00000"]},
+  {id:91,n:"SE Arrow",c:"Arrows",k:"southeast",f:["10000/01001/00101/00011/01111","00000/01000/00101/00011/00111"]},
+  {id:92,n:"SW Arrow",c:"Arrows",k:"southwest",f:["00001/10010/10100/11000/11110","00000/00010/10100/11000/11100"]},
+  {id:93,n:"NW Arrow",c:"Arrows",k:"northwest",f:["11110/11000/10100/10010/00001","11100/11000/10100/00010/00000"]},
+  {id:94,n:"Exclaim",c:"Signs",k:"alert warn",f:["00100/00100/00100/00000/00100","00100/00100/00000/00000/00100"]},
+  {id:95,n:"Question",c:"Signs",k:"help ask",f:["01110/10001/00110/00000/00100","01110/00001/00110/00000/00100"]},
+  {id:96,n:"Infinity",c:"Signs",k:"loop ever",f:["00000/01010/10101/01010/00000","00000/10101/01010/10101/00000"]},
+  {id:97,n:"Wave",c:"Signs",k:"rf signal",f:["00000/01000/10101/00010/00000","00000/00010/10101/01000/00000"]},
+  {id:98,n:"Solid",c:"Signs",k:"flash all",f:["11111/11111/11111/11111/11111","01110/11111/11111/11111/01110"]},
+  {id:99,n:"Chaos",c:"Signs",k:"om pro",f:["10101/01110/11011/01110/10101","01010/10101/01110/10101/01010"]}
+];
+window.CHAOS_FONT={A:[6,9,15,9,9],B:[14,9,14,9,14],C:[7,8,8,8,7],D:[14,9,9,9,14],E:[15,8,14,8,15],F:[15,8,14,8,8],G:[7,8,11,9,7],H:[9,9,15,9,9],I:[7,2,2,2,7],J:[3,1,1,9,6],K:[9,10,12,10,9],L:[8,8,8,8,15],M:[17,27,21,17,17],N:[9,13,11,9,9],O:[6,9,9,9,6],P:[14,9,14,8,8],Q:[6,9,9,10,5],R:[14,9,14,10,9],S:[7,8,6,1,14],T:[7,2,2,2,2],U:[9,9,9,9,6],V:[9,9,9,6,6],W:[17,17,21,27,17],X:[9,6,6,6,9],Y:[9,9,6,2,2],Z:[15,2,4,8,15],0:[6,9,9,9,6],1:[2,6,2,2,7],2:[14,1,6,8,15],3:[14,1,6,1,14],4:[9,9,15,1,1],5:[15,8,14,1,14],6:[7,8,14,9,6],7:[15,1,2,4,4],8:[6,9,6,9,6],9:[6,9,7,1,14],':':[0,2,0,2,0],'-':[0,0,7,0,0],'!':[2,2,2,0,2],'.':[0,0,0,0,2],' ':[0,0,0,0,0],'°':[6,6,0,0,0],'/':[1,2,2,4,8]};
+window.parseIcon5=s=>{const o=new Uint8Array(25),r=s.split('/');for(let i=0;i<5;i++)for(let c=0;c<5;c++)o[i*5+c]=(r[i]||'')[c]==='1'?255:0;return o;};
+window.buildTextCols=t=>{const col=[0,0,0,0,0],s=(t||'CHAOS').toUpperCase();for(let i=0;i<s.length;i++){const g=window.CHAOS_FONT[s[i]]||window.CHAOS_FONT[' '],w=(s[i]==='M'||s[i]==='W')?5:4;for(let c=w-1;c>=0;c--){let m=0;for(let r=0;r<5;r++)if((g[r]>>c)&1)m|=(1<<r);col.push(m);}col.push(0);}return col.concat([0,0,0,0,0]);};
+
+(function(){
+  const S=window.CHAOS,SVC='6e400001-b5a3-f393-e0a9-e50e24dcca9e',TX='6e400003-b5a3-f393-e0a9-e50e24dcca9e',RX='6e400002-b5a3-f393-e0a9-e50e24dcca9e';
+  let bleDev=null,bleTx=null,wakeObj=null,hbTimer=null,pingAt=0;
+  window.logUart=(dir,msg)=>{
+    const ln=`[${new Date().toTimeString().slice(0,8)}] ${dir}: ${msg}`;
+    ['termLog','devUartLog'].forEach(id=>{const e=document.getElementById(id);if(!e)return;const d=document.createElement('div');d.textContent=ln;e.appendChild(d);while(e.children.length>90)e.removeChild(e.firstChild);e.scrollTop=e.scrollHeight;});
+  };
+  window.handleUartRx=raw=>{
+    const l=String(raw||'').trim();if(!l)return;
+    S.rx++;const rxE=document.getElementById('rxCnt');if(rxE)rxE.textContent=S.rx;logUart('RX',l);
+    if(l.startsWith('PONG')||l==='K'){S.rtt=pingAt?Math.max(8,Date.now()-pingAt):24;S.rssi=-48-Math.min(40,Math.round(S.rtt/3));S.dist=+(Math.max(.3,(Math.abs(S.rssi)-45)*.28)).toFixed(1);}
+    if(l.includes('THEFT')&&window.triggerAlarm)triggerAlarm('theft');
+    if(l.includes('CLAP')&&window.triggerAlarm)triggerAlarm('clap');
+    const kv=Object.fromEntries(l.split(/[,\s]+/).map(p=>p.split(':')).filter(a=>a.length===2));
+    if(kv.T)S.temp=+kv.T;if(kv.L)S.light=+kv.L;if(kv.S)S.mic=+kv.S;if(kv.C)S.heading=(+kv.C)%360;if(kv.ST)S.steps=+kv.ST;if(kv.P)S.pitch=+kv.P;if(kv.R)S.roll=+kv.R;if(kv.Y)S.yaw=+kv.Y;
+    if(window.updateSensorUI)updateSensorUI();
+  };
+  window.hookNativeRx=()=>{
+    if(window.__rxWrapped)return;
+    if(typeof window.onNativeRx==='function'&&window.onNativeRx!==window.handleUartRx){const orig=window.onNativeRx;window.onNativeRx=r=>{try{orig(r);}catch(e){}handleUartRx(r);};window.__rxWrapped=true;}
+    else if(!window.onNativeRx)window.onNativeRx=window.handleUartRx;
+  };
+  // Calls cap-ble.js sendNativeLine directly — NEVER overwrites it
+  window.sendCmd=async cmd=>{
+    const c=String(cmd||'').trim();if(!c)return;
+    S.tx++;const txE=document.getElementById('txCnt');if(txE)txE.textContent=S.tx;
+    if(c==='K')pingAt=Date.now();logUart('TX',c);
+    if(window.syncVirtualCmd)syncVirtualCmd(c);
+    try{
+      if(typeof window.sendNativeLine==='function')await window.sendNativeLine(c);
+      else if(window.CapBle&&typeof window.CapBle.send==='function')await window.CapBle.send(c+'\n');
+      else if(window.AndroidBridge&&typeof window.AndroidBridge.sendUart==='function')window.AndroidBridge.sendUart(c+'\n');
+      else if(bleTx){const d=new TextEncoder().encode(c+'\n');if(bleTx.writeValueWithoutResponse)await bleTx.writeValueWithoutResponse(d);else await bleTx.writeValue(d);}
+      else if(c==='K')setTimeout(()=>handleUartRx('PONG'),20);
+    }catch(e){logUart('ERR',e.message||e);}
+  };
+  window.disarmAll=()=>{
+    S.boardSiren=0;S.theft=false;S.clap=false;S.phoneSiren=false;
+    if(window.stopSirenAudio)stopSirenAudio();
+    try{if(navigator.vibrate)navigator.vibrate(0);}catch(e){}
+    const am=document.getElementById('alarmModal');if(am)am.classList.remove('open');
+    try{
+      if(window.AndroidBridge)['stopAlarm','stopSiren','stopBuzzer','disarm'].forEach(f=>{if(typeof window.AndroidBridge[f]==='function')window.AndroidBridge[f]();});
+      if(window.CapBle)['stopAlarm','stopSiren','disarm'].forEach(f=>{if(typeof window.CapBle[f]==='function')window.CapBle[f]();});
+      if(typeof window.stopNativeAlarm==='function')window.stopNativeAlarm();
+    }catch(e){}
+    sendCmd('X');sendCmd('P:0');if(window.refreshAllUI)refreshAllUI();
+  };
+  window.toggleConnect=async force=>{
+    const nat=[...document.querySelectorAll('button')].find(b=>b.id!=='btnConn'&&!b.closest('.modal-bg,.card,.dock,.view')&&/\b(connect|disconnect)\b/i.test(b.textContent));
+    if(nat){nat.click();return;}
+    if(S.connected&&!force){try{if(bleDev&&bleDev.gatt.connected)bleDev.gatt.disconnect();}catch(e){}S.connected=false;updateConnUI();return;}
+    try{
+      if(navigator.bluetooth){
+        bleDev=await navigator.bluetooth.requestDevice({filters:[{namePrefix:'BBC micro:bit'},{namePrefix:'CHAOS'}],optionalServices:[SVC]});
+        bleDev.addEventListener('gattserverdisconnected',()=>{S.connected=false;updateConnUI();});
+        const g=await bleDev.gatt.connect(),sv=await g.getPrimaryService(SVC);bleTx=await sv.getCharacteristic(TX);
+        const rx=await sv.getCharacteristic(RX);await rx.startNotifications();
+        rx.addEventListener('characteristicvaluechanged',e=>handleUartRx(new TextDecoder().decode(e.target.value)));
+        S.connected=true;updateConnUI();clearInterval(hbTimer);
+        hbTimer=setInterval(()=>{if(S.connected&&S.wakeLock&&!S.sonar)sendCmd('K');},Math.max(5,S.hbSec||12)*1000);
+      }
+    }catch(e){logUart('ERR',e.message||'BLE Cancelled');}
+  };
+  window.updateConnUI=()=>{
+    const d=document.getElementById('connDot'),t=document.getElementById('connTxt'),b=document.getElementById('btnConn');
+    if(d)d.classList.toggle('on',S.connected);if(t)t.textContent=S.connected?'Connected':'Offline';if(b)b.classList.toggle('on',S.connected);
+  };
+  window.setWakeLock=async on=>{S.wakeLock=!!on;saveChaos();try{if(on&&navigator.wakeLock)wakeObj=await navigator.wakeLock.request('screen');else if(wakeObj){await wakeObj.release();wakeObj=null;}}catch(e){}};
+})();
+(function(){
+  const S=window.CHAOS;
+  window.MODE_NAMES=['Normal','Text','Fade','Blink','Mic Row','Mic Fill','Row Scroll','Clap Guard','Pedometer','Anti-Theft','BT Beacon','Compass'];
+  let tCols=[],tPos=0,tLast=0,tUntil=0,cUntil=0,lastF=0,fpsN=0,fpsT=performance.now(),vidStart=0;
+  window.triggerLedText=(str,ms)=>{tCols=buildTextCols(String(str||'').toUpperCase());tPos=0;tLast=performance.now();tUntil=ms?performance.now()+ms:0;};
+  window.syncVirtualCmd=c=>{
+    if(c.startsWith('M:')){S.m=Math.max(0,Math.min(11,parseInt(c.slice(2))||0));tUntil=0;}
+    else if(c.startsWith('A:')){const id=parseInt(c.slice(2));if(id===0)S.cycle=!S.cycle;else if(id>=1&&id<=99){S.iconId=id;S.m=0;tUntil=0;cUntil=0;}}
+    else if(c.startsWith('G:')){S.msg=c.slice(2);S.m=1;triggerLedText(S.msg,0);}
+    else if(c.startsWith('B:'))S.brt=Math.round((parseInt(c.slice(2))||255)/2.55);
+    else if(c.startsWith('V:'))S.vol=Math.round((parseInt(c.slice(2))||255)/2.55);
+    else if(c.startsWith('F:'))S.tempo=Math.max(1,Math.min(10,parseInt(c.slice(2))||5));
+    else if(c.startsWith('W:'))S.textSpd=Math.max(1,Math.min(10,parseInt(c.slice(2))||6));
+    else if(c.startsWith('D:'))S.display=c.slice(2)!=='0';
+    else if(c.startsWith('P:'))S.boardSiren=parseInt(c.slice(2))||0;
+    else if(c==='T:1')triggerLedText(S.temp+'C',4500);
+    else if(c==='X'){S.boardSiren=0;S.theft=false;S.clap=false;stopSirenAudio();const m=document.getElementById('alarmModal');if(m)m.classList.remove('open');}
+    else if(c.startsWith('E:')){const h=c.slice(2).trim();for(let i=0;i<25;i++)S.customFrame[i]=parseInt(h[i]||'0',16)*17;cUntil=performance.now()+12000;}
+    if(window.refreshAllUI)refreshAllUI();
+  };
+  function iconF(id,tick){const ls=window.CHAOS_ICONS,ic=ls[(id-1+ls.length)%ls.length]||ls[0];return parseIcon5(ic.f[Math.floor(tick)%ic.f.length]);}
+  function fin(a,sc){const r=new Uint8Array(25);for(let i=0;i<25;i++)r[S.flip?24-i:i]=Math.round(a[i]*sc);return r;}
+  function compute(now){
+    const o=new Uint8Array(25);if(!S.display)return o;
+    const sc=(S.eco?.45:1)*(Math.max(5,S.brt)/100),tMs=Math.max(110,820-S.tempo*68),tk=now/tMs;
+    if(S.videoRec){
+      const el=(now-vidStart)/1000;
+      if(el<5){const col=buildTextCols(String(5-Math.floor(el)));for(let c=0;c<5;c++){const m=col[c+5]||0;for(let r=0;r<5;r++)if((m>>r)&1)o[r*5+c]=255;}}
+      else{const sw=Math.floor((now/120)%25);for(let i=0;i<=sw;i++)o[i]=255;}
+      return fin(o,sc);
+    }
+    if(S.boardSiren>0){const hf=Math.floor(now/(S.boardSiren===3?90:180))%2;for(let r=0;r<5;r++)for(let c=0;c<5;c++)if((hf===0&&c<2)||(hf===1&&c>2))o[r*5+c]=255;return fin(o,sc);}
+    if(cUntil>now){for(let i=0;i<25;i++)o[i]=S.customFrame[i];return fin(o,sc);}
+    if(S.remMode!=='off'&&tUntil<now&&S.m===0){const col=buildTextCols(S.remMode==='media'?'M':S.remMode==='scroll'?'S':'A');for(let c=0;c<5;c++){const m=col[c+5]||0;for(let r=0;r<5;r++)if((m>>r)&1)o[r*5+c]=255;}return fin(o,sc);}
+    if(S.m===1||tUntil>now){
+      if(!tCols.length)tCols=buildTextCols(S.msg||'CHAOS');
+      if(now-tLast>Math.max(45,250-S.textSpd*19)){tLast=now;tPos++;if(tPos>=tCols.length-4){if(S.loopText||S.m===1)tPos=0;else tUntil=0;}}
+      for(let c=0;c<5;c++){const m=tCols[tPos+c]||0;for(let r=0;r<5;r++)if((m>>r)&1)o[r*5+c]=255;}
+      return fin(o,sc);
+    }
+    const base=iconF(S.cycle?(Math.floor(now/1500)%99)+1:S.iconId,tk);
+    if(S.m===0)o.set(base);
+    else if(S.m===2){const a=.25+.75*(.5+.5*Math.sin(now/(tMs*.8)));for(let i=0;i<25;i++)o[i]=Math.round(base[i]*a);}
+    else if(S.m===3){if(Math.floor(tk)%2===0)o.set(base);}
+    else if(S.m===4){const lv=S.sMic?Math.max(1,Math.round(S.mic/51)):(1+Math.floor(Math.abs(Math.sin(now/180))*5));for(let c=0;c<5;c++){const h=Math.min(5,Math.max(1,lv-Math.abs(c-2)+(Math.floor(now/140+c)%2)));for(let r=5-h;r<5;r++)o[r*5+c]=255;}}
+    else if(S.m===5){const n=S.sMic?Math.round((S.mic/255)*25):Math.floor((.5+.5*Math.sin(now/260))*25);for(let i=0;i<n;i++)o[24-i]=255;}
+    else if(S.m===6){const sh=Math.floor(tk)%5;for(let r=0;r<5;r++)for(let c=0;c<5;c++)o[((r+sh)%5)*5+c]=base[r*5+c];}
+    else if(S.m===7)o.set(iconF(Math.floor(tk)%2?83:44,0));
+    else if(S.m===8)o.set(iconF(84,tk));
+    else if(S.m===9)o.set(iconF(64,tk));
+    else if(S.m===10){const rg=Math.floor(tk)%3;for(let r=0;r<5;r++)for(let c=0;c<5;c++)if(Math.max(Math.abs(r-2),Math.abs(c-2))===rg)o[r*5+c]=255;}
+    else if(S.m===11){const map=[86,90,89,91,87,92,88,93];o.set(iconF(map[Math.round(((S.heading%360)+360)%360/45)%8],0));}
+    return fin(o,sc);
+  }
+  function paint(id,m){const e=document.getElementById(id);if(!e||e.children.length!==25)return;for(let i=0;i<25;i++){const d=e.children[i],v=m[i];if(v>10){d.classList.add('lit');d.style.opacity=(.28+(v/255)*.72).toFixed(2);}else{d.classList.remove('lit');d.style.opacity='1';}}}
+  window.setVideoRec=on=>{S.videoRec=!!on;if(on)vidStart=performance.now();sendCmd(on?'VID:START:'+S.cam:'VID:STOP');if(window.refreshAllUI)refreshAllUI();};
+  window.startLedEngine=()=>{const lp=now=>{fpsN++;if(now-fpsT>=600){const f=document.getElementById('fpsTxt');if(f)f.textContent=Math.min(120,Math.round(fpsN*1000/(now-fpsT)))+' FPS';fpsN=0;fpsT=now;}if(now-lastF>=16){lastF=now;const m=compute(now);paint('heroLed',m);paint('pcbLed',m);paint('clkLed',m);}requestAnimationFrame(lp);};requestAnimationFrame(lp);};
+
+  let ac=null,so=null,sg=null,si=null;
+  const ga=()=>{if(!ac)ac=new(window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();return ac;};
+  window.playBeep=(f,ms)=>{if(!S.sound)return;try{const c=ga(),o=c.createOscillator(),g=c.createGain();o.frequency.value=f||880;g.gain.value=(S.vol/100)*.16;o.connect(g);g.connect(c.destination);o.start();setTimeout(()=>{try{o.stop();}catch(e){}},ms||90);}catch(e){}};
+  window.stopSirenAudio=()=>{clearInterval(si);si=null;try{if(so)so.stop();}catch(e){}so=null;S.phoneSiren=false;};
+  window.playSirenAudio=(tone,dur)=>{stopSirenAudio();try{const c=ga();so=c.createOscillator();sg=c.createGain();so.type=/horn|klaxon|panic/.test(tone)?'sawtooth':'triangle';sg.gain.value=(S.vol/100)*.24;so.connect(sg);sg.connect(c.destination);so.start();S.phoneSiren=true;let t=0;const cfg={wail:[520,1180,60],yelp:[600,1400,25],hilo:[660,880,320],cyber:[440,1760,45],horn:[320,410,180],raid:[380,1250,90],klaxon:[280,560,140],panic:[700,1900,30]}[tone||S.sirenTone]||[520,1180,60];si=setInterval(()=>{if(!so)return;t+=.18;const v=tone==='hilo'?(Math.floor(t)%2?cfg[1]:cfg[0]):cfg[0]+(cfg[1]-cfg[0])*(.5+.5*Math.sin(t));so.frequency.setTargetAtTime(v,c.currentTime,.02);},cfg[2]);if(dur)setTimeout(()=>{stopSirenAudio();if(window.refreshAllUI)refreshAllUI();},dur);}catch(e){}};
+})();
+document.getElementById('view-control').insertAdjacentHTML('beforeend',`
+  <div class="card neu">
+    <div class="between">
+      <div><div id="heroDate" class="hero-date">SAT, 02 JAN</div><div id="heroTime" class="hero-time">12:00 PM</div></div>
+      <div class="row"><div id="clkLed" class="led-well" style="width:48px;height:48px;padding:5px;border-radius:50%;gap:2px"></div><div class="sub mono" style="font-size:.65em">TX <b id="txCnt">0</b><br>RX <b id="rxCnt">0</b></div></div>
+    </div>
+    <div class="hero-groove neu-in">
+      <div><div class="sub" style="font-size:.62em">CURRENT BLOCK</div><b id="heroBlock" style="font-size:.86em">M:00 · Normal</b></div>
+      <div class="row">
+        <button id="btn12h" class="btn sm" onclick="CHAOS.clk12=!CHAOS.clk12;saveChaos();refreshAllUI()">12H</button>
+        <button class="btn sm primary" onclick="sendCmd('G:'+new Date().toTimeString().slice(0,5))">Sync</button>
+        <button id="btnAutoClk" class="btn sm" onclick="CHAOS.clkAuto=!CHAOS.clkAuto;saveChaos();refreshAllUI()">Auto</button>
+      </div>
+    </div>
+    <div class="hero-mid">
+      <div id="dialWrap" class="dial-wrap neu-in">
+        <svg class="dial-ticks" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-opacity=".18" stroke-width="2" stroke-dasharray="1.5 6.5"/>
+          <text x="50" y="13" text-anchor="middle" font-size="7" font-weight="800" fill="var(--acc)">N</text>
+          <text x="50" y="93" text-anchor="middle" font-size="6.5" fill="var(--mut)">S</text>
+          <text x="10" y="52.5" text-anchor="middle" font-size="6.5" fill="var(--mut)">W</text>
+          <text x="90" y="52.5" text-anchor="middle" font-size="6.5" fill="var(--mut)">E</text>
+        </svg>
+        <div id="dialNeedle" class="dial-needle"></div>
+        <div class="dial-hub neu"><b id="dialVal">0°</b><span id="dialSub">N</span></div>
+      </div>
+      <div class="led-box">
+        <div id="heroLed" class="led-well"></div>
+        <div class="peanut neu">
+          <button onclick="CHAOS.iconId=(CHAOS.iconId%99)+1;sendCmd('A:'+CHAOS.iconId);playBeep(700,45)">A</button>
+          <i class="sep"></i>
+          <button onclick="CHAOS.m=(CHAOS.m+1)%12;sendCmd('M:'+CHAOS.m);playBeep(820,45)">B</button>
+        </div>
+      </div>
+    </div>
+    <div class="grid2 mt8">
+      <button class="btn sm" onclick="sendCmd('T:1');playBeep(940,55)">LOGO · Temp</button>
+      <button class="btn sm" onclick="disarmAll();playBeep(520,60)">A+B · Disarm</button>
+    </div>
+  </div>
+  <div class="action-groove neu">
+    <div id="btnActionVid" class="action-track neu-in" onclick="setVideoRec(!CHAOS.videoRec)">+ Start Unlimited Video (Hold A+B 5s)</div>
+    <button class="orb" onclick="disarmAll();playBeep(520,60)" title="Disarm"><svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+  </div>
+  <div class="trio">
+    <div class="trio-col neu">
+      <div style="text-align:center;cursor:pointer" onclick="CHAOS.vMode=CHAOS.vMode==='brt'?'vol':'brt';refreshAllUI()"><b id="vVal" style="font-size:1.05em">100%</b><div id="vModeLbl" class="sub" style="font-size:.64em">BRIGHT</div></div>
+      <div id="vSlider" class="v-slider neu-in"><div id="vFill" class="v-fill"></div></div>
+    </div>
+    <div class="trio-col neu">
+      <div style="text-align:center"><b style="font-size:.8em">Pulse</b><div class="sub" style="font-size:.62em">Ping / Siren</div></div>
+      <div class="core-pad neu-in" onclick="sendCmd('K');playBeep(1040,50)" oncontextmenu="event.preventDefault();sendCmd('P:1')"><div class="core-inner neu"><i class="core-dot"></i></div></div>
+      <div class="sub" style="font-size:.64em">Tap · Hold</div>
+    </div>
+    <div class="stack-col">
+      <div class="mini-card neu"><div class="lbl" style="font-size:.62em">ANTI-THEFT</div><button id="swTheftHero" class="sw" onclick="CHAOS.theft=!CHAOS.theft;CHAOS.theft?sendCmd('M:9'):disarmAll();refreshAllUI()"><i></i></button></div>
+      <div class="mini-card neu" style="cursor:pointer" onclick="CHAOS.m=(CHAOS.m+1)%12;sendCmd('M:'+CHAOS.m)">
+        <div style="position:relative;display:grid;place-items:center"><svg class="ring-svg" viewBox="0 0 50 50"><circle class="ring-bg" cx="25" cy="25" r="22"/><circle id="modeRingFg" class="ring-fg" cx="25" cy="25" r="22" stroke-dasharray="138" stroke-dashoffset="126"/></svg><b id="modeRingNum" style="position:absolute;font-size:.78em">00</b></div>
+        <div id="modeRingName" class="sub" style="font-size:.62em">Normal</div>
+      </div>
+    </div>
+  </div>
+  <div class="card neu">
+    <div class="between"><span class="lbl">UI STYLE &amp; MANUAL COLOR</span><button class="btn sm" onclick="CHAOS.accentHex='';CHAOS.bgHex='';CHAOS.accent='orange';CHAOS.bg='mint';saveChaos();refreshAllUI()">Reset</button></div>
+    <div class="grid3 mt6">
+      <button class="btn sm acc-opt" data-acc="orange" onclick="CHAOS.accentHex='';CHAOS.accent='orange';saveChaos();refreshAllUI()">Orange</button>
+      <button class="btn sm acc-opt" data-acc="black" onclick="CHAOS.accentHex='';CHAOS.accent='black';saveChaos();refreshAllUI()">Black</button>
+      <button class="btn sm acc-opt" data-acc="white" onclick="CHAOS.accentHex='';CHAOS.accent='white';saveChaos();refreshAllUI()">White</button>
+    </div>
+    <div class="grid2 mt6">
+      <label class="between neu-in" style="border-radius:14px;padding:5px 9px;font-size:.74em;font-weight:700"><span>Custom Accent</span><input id="pickAcc" type="color" value="#ff6b2b" style="border:0;background:none;width:28px;height:24px" oninput="CHAOS.accentHex=this.value;saveChaos();applyVisuals()"></label>
+      <label class="between neu-in" style="border-radius:14px;padding:5px 9px;font-size:.74em;font-weight:700"><span>Custom BG</span><input id="pickBg" type="color" value="#e6eae7" style="border:0;background:none;width:28px;height:24px" oninput="CHAOS.bgHex=this.value;saveChaos();applyVisuals()"></label>
+    </div>
+    <div class="grid4 mt6">${['s','m','l','xl'].map(z=>`<button class="btn sm sz-opt" data-sz="${z}" onclick="CHAOS.size='${z}';saveChaos();refreshAllUI()">${z.toUpperCase()}</button>`).join('')}</div>
+    <div class="grid3 mt6">${['sharp','soft','pill'].map(a=>`<button class="btn sm ang-opt" data-ang="${a}" onclick="CHAOS.angle='${a}';saveChaos();refreshAllUI()">${a[0].toUpperCase()+a.slice(1)}</button>`).join('')}</div>
+  </div>
+  <div class="card neu">
+    <div class="grid5">
+      <button id="tile-display" class="tile-btn" onclick="CHAOS.display=!CHAOS.display;sendCmd('D:'+(CHAOS.display?1:0))"><i class="pill-ind"></i><span>Display</span></button>
+      <button id="tile-sound" class="tile-btn" onclick="CHAOS.sound=!CHAOS.sound;sendCmd('U:'+(CHAOS.sound?1:0));refreshAllUI()"><i class="pill-ind"></i><span>Sound</span></button>
+      <button id="tile-flip" class="tile-btn" onclick="CHAOS.flip=!CHAOS.flip;sendCmd('R:'+(CHAOS.flip?1:0));refreshAllUI()"><i class="pill-ind"></i><span>Flip</span></button>
+      <button id="tile-eco" class="tile-btn" onclick="CHAOS.eco=!CHAOS.eco;sendCmd('O:'+(CHAOS.eco?1:0));refreshAllUI()"><i class="pill-ind"></i><span>Eco</span></button>
+      <button class="tile-btn" onclick="sendCmd('SNAP');playBeep(1200,40)"><i class="pill-ind"></i><span>Shutter</span></button>
+      <button id="tile-theft" class="tile-btn" onclick="CHAOS.theft=!CHAOS.theft;CHAOS.theft?sendCmd('M:9'):disarmAll();refreshAllUI()"><i class="pill-ind"></i><span>Theft</span></button>
+      <button id="tile-clap" class="tile-btn" onclick="CHAOS.clap=!CHAOS.clap;CHAOS.clap?sendCmd('M:7'):disarmAll();refreshAllUI()"><i class="pill-ind"></i><span>Clap</span></button>
+      <button id="tile-bsiren" class="tile-btn" onclick="sendCmd(CHAOS.boardSiren?'P:0':'P:1')"><i class="pill-ind"></i><span>B-Siren</span></button>
+      <button id="tile-psiren" class="tile-btn" onclick="CHAOS.phoneSiren?stopSirenAudio():playSirenAudio(CHAOS.sirenTone);refreshAllUI()"><i class="pill-ind"></i><span>P-Siren</span></button>
+      <button class="tile-btn" onclick="disarmAll();playBeep(480,60)"><i class="pill-ind"></i><span>Disarm</span></button>
+    </div>
+    <div class="sl-wrap"><div class="sl-head"><span>VOLUME</span><span id="outVol" class="mono">100%</span></div><div class="sl-row"><div id="sl-vol" class="cap-track" data-min="0" data-max="100" data-out="outVol" data-unit="%"><div class="cap-fill"><i class="cap-knob"></i></div></div><button class="orb" onclick="CHAOS.vol=100;sendCmd('V:255')"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></button></div></div>
+    <div class="sl-wrap"><div class="sl-head"><span>BRIGHTNESS</span><span id="outBrt" class="mono">100%</span></div><div class="sl-row"><div id="sl-brt" class="cap-track" data-min="0" data-max="100" data-out="outBrt" data-unit="%"><div class="cap-fill"><i class="cap-knob"></i></div></div><button class="orb" onclick="CHAOS.brt=100;sendCmd('B:255')"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></button></div></div>
+  </div>
+`);
+document.getElementById('view-control').insertAdjacentHTML('beforeend',`
+  <div class="card neu">
+    <div class="between"><span class="lbl">KEEP-ALIVE &amp; AUTO-RECONNECT</span><button class="btn sm" onclick="toggleConnect(true)">Force Reconnect</button></div>
+    <div class="dev-row mt6"><div><b>Auto-Reconnect</b><div class="sub">Up to 6 retries on drop</div></div><button id="swAutoRec" class="sw" onclick="CHAOS.autoRec=!CHAOS.autoRec;saveChaos();refreshAllUI()"><i></i></button></div>
+    <div class="dev-row"><div><b>Keep-Alive &amp; Wake Lock</b><div class="sub">12s K heartbeat (pauses on Sonar)</div></div><button id="swWake" class="sw" onclick="setWakeLock(!CHAOS.wakeLock);refreshAllUI()"><i></i></button></div>
+  </div>
+  <div class="card neu">
+    <div class="between"><span class="lbl">3D LIVE TILT (SOLID 12PX V2 PCB)</span><button id="swMpu" class="sw" onclick="CHAOS.mpu=!CHAOS.mpu;sendCmd('Q:'+(CHAOS.mpu?1:0));refreshAllUI()"><i></i></button></div>
+    <div id="pcbStage" class="pcb-stage mt8"><div id="pcb3d" class="pcb-3d" data-pcb="black"><div class="pcb-face"><div class="between" style="width:100%;font-size:.58em;font-weight:800"><span>V2</span><span style="color:#e5a928">LOGO</span><span>MIC</span></div><div id="pcbLed" class="led-well" style="width:58px;height:58px;padding:5px;border-radius:10px;gap:3px"></div><div class="pcb-pins"><i></i><i></i><i></i><i></i><i></i></div></div><div class="pcb-face pcb-back"><div class="sub" style="color:#9aa4b2;font-size:.6em">nRF52833 · V2 BACK<br>USB · JST · SPEAKER</div></div></div></div>
+    <div class="grid4 mt8">${['black','white','cyan','yellow'].map(k=>`<button class="btn sm" onclick="document.getElementById('pcb3d').dataset.pcb='${k}'">${k[0].toUpperCase()+k.slice(1)}</button>`).join('')}</div>
+    <div class="grid4 mt8" style="text-align:center">
+      <div class="neu-in" style="border-radius:12px;padding:6px"><div class="sub">PITCH</div><b id="valPitch">0°</b></div>
+      <div class="neu-in" style="border-radius:12px;padding:6px"><div class="sub">ROLL</div><b id="valRoll">0°</b></div>
+      <div class="neu-in" style="border-radius:12px;padding:6px"><div class="sub">YAW</div><b id="valYaw">0°</b></div>
+      <div class="neu-in" style="border-radius:12px;padding:6px"><div class="sub">G-FORCE</div><b id="valG">1.00g</b></div>
+    </div>
+  </div>
+  <div class="card neu">
+    <div class="lbl">DISPLAY MODES (12)</div>
+    <div class="grid3 mt8">${window.MODE_NAMES.map((n,i)=>`<button class="btn sm mode-btn" data-m="${i}" onclick="sendCmd('M:${i}')">M:${i} ${n}</button>`).join('')}</div>
+    <div class="sl-wrap"><div class="sl-head"><span>ANIM TEMPO</span><span id="outTempo" class="mono">5</span></div><div class="sl-row"><div id="sl-tempo" class="cap-track" data-min="1" data-max="10" data-out="outTempo"><div class="cap-fill"><i class="cap-knob"></i></div></div><button class="orb" onclick="CHAOS.tempo=5;sendCmd('F:5')"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></button></div></div>
+    <div class="sl-wrap"><div class="sl-head"><span>TEXT SPEED</span><span id="outTxtSpd" class="mono">6</span></div><div class="sl-row"><div id="sl-textspd" class="cap-track" data-min="1" data-max="10" data-out="outTxtSpd"><div class="cap-fill"><i class="cap-knob"></i></div></div><button class="orb" onclick="CHAOS.textSpd=6;sendCmd('W:6')"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></button></div></div>
+  </div>
+  <div class="card neu">
+    <div class="between"><span class="lbl">MESSAGES &amp; QUICK PHRASES</span><button class="btn sm primary" onclick="sendCmd('M:0')">Stop</button></div>
+    <div class="row mt8"><input id="msgInp" class="inp" placeholder="Type message for micro:bit..."><button class="btn primary" onclick="sendCmd('G:'+(document.getElementById('msgInp').value||'CHAOS'))">Send</button></div>
+    <div class="dev-row mt6"><span>Loop Text (Q:1/0)</span><button id="swLoop" class="sw" onclick="CHAOS.loopText=!CHAOS.loopText;sendCmd('Q:'+(CHAOS.loopText?1:0));refreshAllUI()"><i></i></button></div>
+    <div class="dev-row"><span>Scroll Text (2:1/0)</span><button id="swScroll" class="sw" onclick="CHAOS.scrollText=!CHAOS.scrollText;sendCmd('2:'+(CHAOS.scrollText?1:0));refreshAllUI()"><i></i></button></div>
+    <div class="grid3 mt8"><button class="btn sm" onclick="sendCmd('G:SILENT')">Silent</button><button class="btn sm" onclick="sendCmd('A:1')">Heart</button><button class="btn sm" onclick="sendCmd('G:KEEP DISTANCE')">Distance</button></div>
+    <div class="mt8" style="display:flex;flex-direction:column;gap:6px">${CHAOS.slots.map((txt,i)=>`<div class="row"><input class="inp" value="${esc(txt)}" onchange="CHAOS.slots[${i}]=this.value;saveChaos()"><button class="btn sm primary" onclick="sendCmd('G:'+CHAOS.slots[${i}])">Send</button></div>`).join('')}</div>
+  </div>
+  <div class="card neu">
+    <div class="between"><span class="lbl">SIREN &amp; MOBILE ALARM STUDIO</span><div class="row"><button class="btn sm primary" onclick="playSirenAudio(CHAOS.sirenTone,3000)">Test 3s</button><button class="btn sm" onclick="disarmAll()">Stop</button></div></div>
+    <div class="dev-row mt6"><span>Board Siren (P:1-3 / P:0)</span><button id="swBoardSiren" class="sw" onclick="sendCmd(CHAOS.boardSiren?'P:0':'P:1')"><i></i></button></div>
+    <div class="grid3 mt6"><button class="btn sm bsiren-btn" data-p="1" onclick="sendCmd('P:1')">Police P:1</button><button class="btn sm bsiren-btn" data-p="2" onclick="sendCmd('P:2')">High P:2</button><button class="btn sm bsiren-btn" data-p="3" onclick="sendCmd('P:3')">Rapid P:3</button></div>
+    <div class="dev-row mt6"><span>Phone Siren (Mobile Speaker)</span><button id="swPhoneSiren" class="sw" onclick="CHAOS.phoneSiren?stopSirenAudio():playSirenAudio(CHAOS.sirenTone);refreshAllUI()"><i></i></button></div>
+    <div class="dev-row"><span>Auto Phone Siren on Theft / Clap</span><button id="swAutoPhoneSiren" class="sw" onclick="CHAOS.autoPhoneSiren=!CHAOS.autoPhoneSiren;saveChaos();refreshAllUI()"><i></i></button></div>
+    <div class="grid2 mt8"><button class="btn sm" onclick="triggerAlarm('theft')">Test Theft Popup</button><button class="btn sm" onclick="triggerAlarm('clap')">Test Clap Popup</button></div>
+    <div class="lbl mt8">NORMAL ALERTS (4)</div>
+    <div class="grid2 mt6">${[['wail','Wail Police'],['yelp','Yelp Pursuit'],['hilo','Hi-Lo Euro'],['cyber','Cyber Alert']].map(([k,l])=>`<button class="btn sm psiren-btn" data-s="${k}" onclick="CHAOS.sirenTone='${k}';playSirenAudio('${k}',2500);refreshAllUI()">${l}</button>`).join('')}</div>
+    <div class="lbl mt8">MAX POWER SIRENS (4)</div>
+    <div class="grid2 mt6">${[['horn','Dual Air Horn'],['raid','Air Raid'],['klaxon','Dive Klaxon'],['panic','Panic Breach']].map(([k,l])=>`<button class="btn sm psiren-btn" data-s="${k}" onclick="CHAOS.sirenTone='${k}';playSirenAudio('${k}',2500);refreshAllUI()">${l}</button>`).join('')}</div>
+  </div>
+`);
+document.getElementById('view-icons').innerHTML=`<div class="card neu"><div class="between"><span class="lbl">99 ICONS · OFFLINE AI STUDIO</span><button class="btn sm primary" onclick="sendCmd('A:0');this.classList.toggle('on',CHAOS.cycle)">Unlock Cycle</button></div><input id="iconSearch" class="inp mt8" placeholder="Search or AI keyword (love, smile, arrow...)"><div class="grid5 mt8">${['All','Classic','Emojis','Arrows','Signs'].map((c,i)=>`<button class="btn sm cat-btn${i===0?' on':''}" data-cat="${c}">${c}</button>`).join('')}</div><div id="iconGrid" class="icon-grid mt10"></div></div>`;
+
+window.setLedPreset=t=>{const b=CHAOS.brush||255,m={heart:1,skull:24,arrow:86,smile:5,chaos:99};if(t==='clear')CHAOS.customFrame.fill(0);else if(t==='fill')CHAOS.customFrame.fill(b);else if(t==='invert')CHAOS.customFrame=CHAOS.customFrame.map(v=>v?0:b);else if(m[t]){const ic=window.CHAOS_ICONS.find(x=>x.id===m[t]);if(ic)CHAOS.customFrame=Array.from(parseIcon5(ic.f[0])).map(v=>v?b:0);}renderDrawPad(true);};
+
+document.getElementById('view-led').innerHTML=`<div class="card neu"><div class="between"><span class="lbl">25-LED LIVE CANVAS (AUTO-SYNC)</span><span class="sub mono">E: INSTANT</span></div><div id="drawPad" class="led-well draw-pad mt8"></div><div class="sl-wrap"><div class="sl-head"><span>LED BRUSH PWM</span><span id="outBrush" class="mono">255</span></div><div id="sl-brush" class="cap-track" data-min="15" data-max="255" data-out="outBrush"><div class="cap-fill"><i class="cap-knob"></i></div></div></div><div class="grid4 mt8">${['clear','fill','invert','heart','skull','arrow','smile','chaos'].map(p=>`<button class="btn sm" onclick="setLedPreset('${p}')">${p[0].toUpperCase()+p.slice(1)}</button>`).join('')}</div><div id="ledHexOut" class="neu-in mono mt8" style="border-radius:14px;padding:9px 11px;font-size:.74em;overflow-x:auto">E:0000000000000000000000000</div><button class="btn primary full mt8" onclick="sendCmd(document.getElementById('ledHexOut').textContent);playBeep(880,60)">Resend E: Frame Now</button></div>`;
+
+window.setAllSensors=on=>{CHAOS.sLight=CHAOS.sMic=CHAOS.sComp=CHAOS.mpu=!!on;['Y:','1:','I:','Q:'].forEach(p=>sendCmd(p+(on?1:0)));refreshAllUI();};
+
+document.getElementById('view-sensors').innerHTML=`
+  <div class="card neu"><div class="between"><span class="lbl">MASTER SENSOR SWITCH</span><span id="sensCount" class="sub mono">0/4 ON · MANUAL</span></div><div class="grid2 mt8"><button class="btn primary" onclick="setAllSensors(true)">All Sensors ON</button><button class="btn" onclick="setAllSensors(false)">All Sensors OFF</button><button class="btn sm" onclick="sendCmd('S')">Instant Read</button><button class="btn sm" onclick="CHAOS.mpu=!CHAOS.mpu;sendCmd('Q:'+(CHAOS.mpu?1:0));refreshAllUI()">3D MPU Toggle</button></div></div>
+  <div class="card neu">
+    <div class="between"><span class="lbl">SENSOR CONTROLS</span><button class="btn sm primary" onclick="sendCmd('S')">Read Once</button></div>
+    <div class="grid2 mt8"><div class="between neu-in" style="border-radius:16px;padding:7px 10px"><b style="font-size:.8em">Live 2s</b><button id="swLive2s" class="sw" onclick="CHAOS.live2s=!CHAOS.live2s;refreshAllUI()"><i></i></button></div><div class="between neu-in" style="border-radius:16px;padding:7px 10px"><b style="font-size:.8em">Instant</b><button id="swInstant" class="sw" onclick="CHAOS.instant=!CHAOS.instant;if(CHAOS.instant)sendCmd('S');refreshAllUI()"><i></i></button></div></div>
+    <div class="dev-row mt6"><div><b>Light Sensor</b><div class="sub">Y:0/1 · Prevents LED flicker</div></div><button id="swLight" class="sw" onclick="CHAOS.sLight=!CHAOS.sLight;sendCmd('Y:'+(CHAOS.sLight?1:0));refreshAllUI()"><i></i></button></div>
+    <div class="dev-row"><div><b>Manual Mic Sensor</b><div class="sub">1:0/1 · V2 mic toggle</div></div><button id="swMic" class="sw" onclick="CHAOS.sMic=!CHAOS.sMic;sendCmd('1:'+(CHAOS.sMic?1:0));refreshAllUI()"><i></i></button></div>
+    <div class="dev-row"><div><b>Direction / Compass</b><div class="sub">I:0/1 · Magnetometer</div></div><button id="swComp" class="sw" onclick="CHAOS.sComp=!CHAOS.sComp;sendCmd('I:'+(CHAOS.sComp?1:0));refreshAllUI()"><i></i></button></div>
+    <div class="grid2 mt8">
+      <div class="neu-in" style="border-radius:16px;padding:9px"><div class="between"><span class="sub">TEMP</span><button class="btn sm" onclick="sendCmd('T:1')">Show</button></div><b id="valTemp">27 °C</b></div>
+      <div class="neu-in" style="border-radius:16px;padding:9px"><div class="sub">LIGHT LEVEL</div><b id="valLight">OFF /255</b></div>
+      <div class="neu-in" style="border-radius:16px;padding:9px"><div class="sub">SOUND / MIC</div><b id="valMic">OFF /255</b></div>
+      <div class="neu-in" style="border-radius:16px;padding:9px"><div class="between"><span class="sub">STEPS</span><button class="btn sm" onclick="CHAOS.steps=0;sendCmd('SR');updateSensorUI()">Reset</button></div><b id="valSteps">0 stp</b></div>
+      <div class="neu-in" style="border-radius:16px;padding:9px"><div class="sub">CORE VOLTAGE</div><b id="valVolt">3.12 V</b></div>
+      <div class="neu-in" style="border-radius:16px;padding:9px"><div class="sub">CPU LOAD / CLK</div><b id="valCpu">64 MHz</b></div>
+    </div>
+  </div>
+  <div class="card neu" style="text-align:center">
+    <div class="between"><span class="lbl">AVIATION COMPASS DIAL</span><span class="sub mono">M:11</span></div>
+    <div id="compassRing" class="dial-wrap neu-in" style="width:184px;height:184px;margin:10px auto">
+      <svg class="dial-ticks" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-opacity=".22" stroke-width="2.2" stroke-dasharray="1.3 4.7"/><circle cx="50" cy="50" r="39" fill="none" stroke="currentColor" stroke-opacity=".1" stroke-width="1"/><text x="50" y="15" text-anchor="middle" font-size="8" font-weight="800" fill="var(--acc)">N</text><text x="50" y="92" text-anchor="middle" font-size="7" font-weight="700" fill="var(--txt2)">S</text><text x="11" y="53" text-anchor="middle" font-size="7" font-weight="700" fill="var(--txt2)">W</text><text x="89" y="53" text-anchor="middle" font-size="7" font-weight="700" fill="var(--txt2)">E</text></svg>
+      <div id="compassNeedle" class="dial-needle"></div>
+      <div class="dial-hub neu" style="width:52%;height:52%"><b id="compassDegHub" style="font-size:1.25em">0°</b><span id="compassDirHub" style="font-size:.75em">N</span></div>
+    </div>
+    <b id="compassRead">0° N</b><div id="compassLvl" class="sub mono mt6">LEVEL · P:0° R:0°</div>
+    <div class="grid2 mt8"><button class="btn sm" onclick="CHAOS.heading=0;sendCmd('R');updateSensorUI()">Re-Zero (R)</button><button class="btn sm primary" onclick="sendCmd('M:11')">Board Compass (M:11)</button></div>
+  </div>
+  <div class="card neu">
+    <div class="between"><span class="lbl">RF SIGNAL &amp; 500MS SONAR</span><div class="row"><button class="btn sm" onclick="playBeep(1150,70);sendCmd('K')">Test 500ms</button><button class="btn sm primary" onclick="sendCmd('K')">Ping</button></div></div>
+    <div class="dev-row mt6"><div><b>500ms Out-of-Range Sonar</b><div class="sub">Beep + Disarm alert on drop</div></div><button id="swSonar" class="sw" onclick="CHAOS.sonar=!CHAOS.sonar;refreshAllUI()"><i></i></button></div>
+    <div class="grid3 mt8" style="text-align:center"><div class="neu-in" style="border-radius:14px;padding:8px"><div class="sub">SIGNAL</div><div id="sigBars" class="sig-bars"><i style="height:6px"></i><i style="height:10px"></i><i style="height:14px"></i><i style="height:18px"></i><i style="height:22px"></i></div></div><div class="neu-in" style="border-radius:14px;padding:8px"><div class="sub">PING RTT</div><b id="valRtt">-- ms</b></div><div class="neu-in" style="border-radius:14px;padding:8px"><div class="sub">EST. DIST</div><b id="valDist">-- m</b></div></div>
+    <div id="valRssi" class="sub mono mt6">Est RSSI: -- dBm</div>
+  </div>
+  <div class="card neu">
+    <div class="between"><span class="lbl">MANUAL SENSITIVITY</span><div class="row"><button class="btn sm primary" onclick="sendCmd('SENS:'+CHAOS.sensStep+','+CHAOS.sensTheft+','+CHAOS.sensClap)">Apply</button><button class="btn sm" onclick="CHAOS.sensStep=1280;CHAOS.sensTheft=220;CHAOS.sensClap=145;refreshAllUI()">Reset</button></div></div>
+    <div class="sl-wrap"><div class="sl-head"><span>STEP</span><span id="outStep" class="mono">1280 mg</span></div><div id="sl-step" class="cap-track" data-min="500" data-max="2500" data-out="outStep" data-unit=" mg"><div class="cap-fill"><i class="cap-knob"></i></div></div></div>
+    <div class="sl-wrap"><div class="sl-head"><span>THEFT</span><span id="outTheft" class="mono">220 mg</span></div><div id="sl-theft" class="cap-track" data-min="50" data-max="800" data-out="outTheft" data-unit=" mg"><div class="cap-fill"><i class="cap-knob"></i></div></div></div>
+    <div class="sl-wrap"><div class="sl-head"><span>CLAP</span><span id="outClap" class="mono">145</span></div><div id="sl-clap" class="cap-track" data-min="30" data-max="255" data-out="outClap"><div class="cap-fill"><i class="cap-knob"></i></div></div></div>
+(function(){
+  const S=window.CHAOS,LOGOS=[
+    '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.8" fill="currentColor"/>',
+    '<circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/>',
+    '<circle cx="12" cy="12" r="9"/><path d="M12 3v9l6 3"/>',
+    '<circle cx="12" cy="12" r="9"/><path d="M6 12c2-4 4 4 6 0s4 4 6 0"/>'
+  ];
+  const buildWell=id=>{const e=document.getElementById(id);if(!e)return;e.innerHTML='';for(let i=0;i<25;i++){const d=document.createElement('i');d.className='led-dot';d.dataset.i=i;e.appendChild(d);}};
+  window.updateCapFill=(el,v)=>{if(!el)return;const mn=+el.dataset.min||0,mx=+el.dataset.max||100,p=Math.max(10,Math.min(100,((v-mn)/(mx-mn))*100)),f=el.querySelector('.cap-fill');if(f)f.style.width=`calc(${p}% - 6px)`;const o=document.getElementById(el.dataset.out);if(o)o.textContent=v+(el.dataset.unit||'');};
+  const bindSl=(el,fn)=>{if(!el)return;const mn=+el.dataset.min||0,mx=+el.dataset.max||100,sx=x=>{const r=el.getBoundingClientRect(),v=Math.round(mn+Math.max(0,Math.min(1,(x-r.left)/r.width))*(mx-mn));updateCapFill(el,v);fn(v);};el.addEventListener('pointerdown',e=>{el.setPointerCapture(e.pointerId);sx(e.clientX);});el.addEventListener('pointermove',e=>{if(e.buttons)sx(e.clientX);});};
+  const bindRot=(el,fn)=>{if(!el)return;const u=e=>{const r=el.getBoundingClientRect();fn((Math.round(Math.atan2(e.clientY-(r.top+r.height/2),e.clientX-(r.left+r.width/2))*180/Math.PI)+450)%360);};el.addEventListener('pointerdown',e=>{el.setPointerCapture(e.pointerId);u(e);});el.addEventListener('pointermove',e=>{if(e.buttons)u(e);});};
+  let curCat='All',ledT=null;
+  window.renderIcons=()=>{
+    const g=document.getElementById('iconGrid');if(!g)return;const q=(document.getElementById('iconSearch')?.value||'').trim().toLowerCase();
+    g.innerHTML='';const fr=document.createDocumentFragment();
+    window.CHAOS_ICONS.filter(ic=>(curCat==='All'||ic.c===curCat)&&(!q||ic.n.toLowerCase().includes(q)||ic.k.includes(q)||String(ic.id)===q)).forEach(ic=>{
+      const c=document.createElement('div');c.className='icon-card neu'+(S.iconId===ic.id?' on':'');
+      const m=parseIcon5(ic.f[0]);let dt='';for(let i=0;i<25;i++)dt+=`<i class="led-dot${m[i]?' lit':''}"></i>`;
+      c.innerHTML=`<div class="led-well icon-mini">${dt}</div><div class="icon-name">${ic.id}. ${ic.n}</div>`;
+      c.onclick=()=>{S.iconId=ic.id;S.m=0;sendCmd('A:'+ic.id);playBeep(740,45);renderIcons();};fr.appendChild(c);
+    });g.appendChild(fr);
+  };
+  window.renderDrawPad=auto=>{
+    const p=document.getElementById('drawPad');if(!p)return;let hx='E:';
+    for(let i=0;i<25;i++){const v=S.customFrame[i]||0,d=p.children[i];if(d){d.classList.toggle('lit',v>0);d.style.opacity=v>0?(.3+(v/255)*.7).toFixed(2):'1';}hx+=Math.min(15,Math.round(v/17)).toString(16).toUpperCase();}
+    const o=document.getElementById('ledHexOut');if(o)o.textContent=hx;
+    if(auto!==false){syncVirtualCmd(hx);clearTimeout(ledT);ledT=setTimeout(()=>sendCmd(hx),65);}
+  };
+  window.updateSensorUI=()=>{
+    const st=(id,v)=>{const e=document.getElementById(id);if(e)e.textContent=v;};
+    const dirs=['N','NE','E','SE','S','SW','W','NW'],dn=dirs[Math.round(S.heading/45)%8];
+    st('valTemp',S.temp+' °C');st('valLight',S.sLight?S.light+' /255':'OFF /255');st('valMic',S.sMic?S.mic+' /255':'OFF /255');
+    st('valSteps',S.steps+' stp');st('valVolt',S.volt+' V');st('valCpu',S.cpu+' MHz');
+    st('valPitch',Math.round(S.pitch)+'°');st('valRoll',Math.round(S.roll)+'°');st('valYaw',Math.round(S.yaw)+'°');st('valG',S.g.toFixed(2)+'g');
+    st('compassRead',Math.round(S.heading)+'° '+dn);st('compassDegHub',Math.round(S.heading)+'°');st('compassDirHub',dn);
+    st('compassLvl',`LEVEL · P:${Math.round(S.pitch)}° R:${Math.round(S.roll)}°`);st('dialVal',Math.round(S.heading)+'°');st('dialSub',dn);
+    const cn=document.getElementById('compassNeedle'),dl=document.getElementById('dialNeedle');
+    if(cn)cn.style.transform=`rotate(${S.heading}deg)`;if(dl)dl.style.transform=`rotate(${S.heading}deg)`;
+    st('valRtt',S.rtt?S.rtt+' ms':'-- ms');st('valDist',S.dist?S.dist+' m':'-- m');st('valRssi','Est RSSI: '+(S.rssi?S.rssi+' dBm':'-- dBm'));
+    const sb=document.getElementById('sigBars');if(sb){const b=S.connected?Math.max(1,Math.min(5,Math.round((100+(S.rssi||-65))/10))):0;[...sb.children].forEach((x,i)=>x.classList.toggle('on',i<b));}
+    st('sensCount',[S.sLight,S.sMic,S.sComp,S.mpu].filter(Boolean).length+'/4 ON · MANUAL');
+  };
+  window.refreshAllUI=()=>{
+    applyVisuals();updateConnUI();updateSensorUI();
+    const sc=(id,on)=>{const e=document.getElementById(id);if(e)e.classList.toggle('on',!!on);};
+    [['tile-display',S.display],['tile-sound',S.sound],['tile-flip',S.flip],['tile-eco',S.eco],['tile-theft',S.theft],['tile-clap',S.clap],['tile-bsiren',S.boardSiren>0],['tile-psiren',S.phoneSiren],
+     ['btn12h',S.clk12],['btnAutoClk',S.clkAuto],['swAutoRec',S.autoRec],['swWake',S.wakeLock],['swMpu',S.mpu],['swLoop',S.loopText],['swScroll',S.scrollText],
+     ['swTheftHero',S.theft],['swBoardSiren',S.boardSiren>0],['swPhoneSiren',S.phoneSiren],['swAutoPhoneSiren',S.autoPhoneSiren],['swLive2s',S.live2s],['swInstant',S.instant],['swLight',S.sLight],['swMic',S.sMic],['swComp',S.sComp],['swSonar',S.sonar]].forEach(([i,v])=>sc(i,v));
+    document.querySelectorAll('.mode-btn').forEach(b=>b.classList.toggle('on',+b.dataset.m===S.m));
+    document.querySelectorAll('.rem-btn').forEach(b=>b.classList.toggle('on',b.dataset.rem===S.remMode));
+    document.querySelectorAll('.cam-btn').forEach(b=>b.classList.toggle('on',b.dataset.cam===S.cam));
+    document.querySelectorAll('.bsiren-btn').forEach(b=>b.classList.toggle('on',+b.dataset.p===(S.boardSiren||1)&&S.boardSiren>0));
+    document.querySelectorAll('.psiren-btn').forEach(b=>b.classList.toggle('on',b.dataset.s===S.sirenTone));
+    document.querySelectorAll('.acc-opt').forEach(b=>b.classList.toggle('on',!S.accentHex&&b.dataset.acc===S.accent));
+    document.querySelectorAll('.sz-opt').forEach(b=>b.classList.toggle('on',b.dataset.sz===S.size));
+    document.querySelectorAll('.ang-opt').forEach(b=>b.classList.toggle('on',b.dataset.ang===S.angle));
+    const vv=S.vMode==='brt'?S.brt:S.vol,vf=document.getElementById('vFill'),vt=document.getElementById('vVal'),vl=document.getElementById('vModeLbl');
+    if(vf)vf.style.height=Math.max(8,vv)+'%';if(vt)vt.textContent=vv+'%';if(vl)vl.textContent=S.vMode==='brt'?'BRIGHT':'VOLUME';
+    const rn=document.getElementById('modeRingNum'),rm=document.getElementById('modeRingName'),rf=document.getElementById('modeRingFg');
+    if(rn)rn.textContent=String(S.m).padStart(2,'0');if(rm)rm.textContent=MODE_NAMES[S.m];if(rf)rf.style.strokeDashoffset=(138-138*(S.m+1)/12).toFixed(1);
+    const hb=document.getElementById('heroBlock');if(hb)hb.textContent=`M:${String(S.m).padStart(2,'0')} · ${MODE_NAMES[S.m]}`;
+    const av=document.getElementById('btnActionVid');if(av)av.textContent=S.videoRec?'● Recording Video (Tap Stop)':'+ Start Unlimited Video (Hold A+B 5s)';
+    const hm=document.getElementById('hubModeStat');if(hm)hm.textContent=`Mode: ${S.remMode.toUpperCase()} · Vid: ${S.cam==='F'?'FRONT [F]':'BACK [B]'}`;
+    const lo=document.getElementById('logoSvg');if(lo)lo.innerHTML=LOGOS[S.logoIdx%LOGOS.length];
+    Object.entries({'sl-vol':S.vol,'sl-brt':S.brt,'sl-tempo':S.tempo,'sl-textspd':S.textSpd,'sl-brush':S.brush,'sl-step':S.sensStep,'sl-theft':S.sensTheft,'sl-clap':S.sensClap,'sl-speed':S.speed,'sl-smooth':S.smooth,'sl-lat':S.latency}).forEach(([id,v])=>updateCapFill(document.getElementById(id),v));
+  };
+  window.triggerAlarm=t=>{const m=document.getElementById('alarmModal'),h=document.getElementById('alarmTitle');if(h)h.textContent=t==='theft'?'ANTI-THEFT BREACH':t==='clap'?'CLAP GUARD':'FIND MY PHONE';if(m)m.classList.add('open');if(S.autoPhoneSiren)playSirenAudio(S.sirenTone);try{if(navigator.vibrate)navigator.vibrate([300,150,300]);}catch(e){}};
+  window.playCatExit=()=>{const o=document.getElementById('catOverlay');if(!o)return;o.classList.add('open');playBeep(660,120);setTimeout(()=>o.classList.remove('open'),4500);};
+  window.initChaosApp=()=>{
+    ['heroLed','pcbLed','clkLed','drawPad'].forEach(buildWell);
+    const pcb=document.getElementById('pcb3d'),st=document.getElementById('pcbStage');
+    if(pcb&&st){for(let z=1;z<=11;z++){const l=document.createElement('div');l.className='pcb-layer';l.style.transform=`translateZ(-${z}px)`;pcb.appendChild(l);}let rx=-14,ry=18,lx=0,ly=0;const up=()=>{pcb.style.transform=`rotateX(${rx}deg) rotateY(${ry}deg)`;S.pitch=rx;S.roll=ry;updateSensorUI();};up();st.addEventListener('pointerdown',e=>{st.setPointerCapture(e.pointerId);lx=e.clientX;ly=e.clientY;});st.addEventListener('pointermove',e=>{if(!e.buttons)return;ry+=(e.clientX-lx)*.7;rx-=(e.clientY-ly)*.7;lx=e.clientX;ly=e.clientY;up();});}
+    const vs=document.getElementById('vSlider');if(vs){const sv=y=>{const r=vs.getBoundingClientRect(),v=Math.round(Math.max(0,Math.min(1,1-(y-r.top)/r.height))*100);if(S.vMode==='brt'){S.brt=v;sendCmd('B:'+Math.round(v*2.55));}else{S.vol=v;sendCmd('V:'+Math.round(v*2.55));}refreshAllUI();};vs.addEventListener('pointerdown',e=>{vs.setPointerCapture(e.pointerId);sv(e.clientY);});vs.addEventListener('pointermove',e=>{if(e.buttons)sv(e.clientY);});}
+    [['sl-vol',v=>{S.vol=v;sendCmd('V:'+Math.round(v*2.55));}],['sl-brt',v=>{S.brt=v;sendCmd('B:'+Math.round(v*2.55));}],['sl-tempo',v=>{S.tempo=v;sendCmd('F:'+v);}],['sl-textspd',v=>{S.textSpd=v;sendCmd('W:'+v);}],['sl-brush',v=>{S.brush=v;}],['sl-step',v=>{S.sensStep=v;}],['sl-theft',v=>{S.sensTheft=v;}],['sl-clap',v=>{S.sensClap=v;}],['sl-speed',v=>{S.speed=v;saveChaos();}],['sl-smooth',v=>{S.smooth=v;saveChaos();}],['sl-lat',v=>{S.latency=v;saveChaos();}]].forEach(([i,f])=>bindSl(document.getElementById(i),f));
+    const onH=d=>{S.heading=d;updateSensorUI();};bindRot(document.getElementById('dialWrap'),onH);bindRot(document.getElementById('compassRing'),onH);
+    const pad=document.getElementById('drawPad');if(pad){let pv=255;const pt=(x,y)=>{const el=document.elementFromPoint(x,y);if(el&&el.parentElement===pad&&S.customFrame[+el.dataset.i]!==pv){S.customFrame[+el.dataset.i]=pv;renderDrawPad(true);}};pad.addEventListener('pointerdown',e=>{pad.setPointerCapture(e.pointerId);const i=+e.target.dataset.i;if(isNaN(i))return;pv=S.customFrame[i]>0?0:S.brush;pt(e.clientX,e.clientY);});pad.addEventListener('pointermove',e=>{if(e.buttons)pt(e.clientX,e.clientY);});}
+    const cp=document.getElementById('cursorPad'),cd=document.getElementById('cursorDot');if(cp&&cd){const mc=e=>{const r=cp.getBoundingClientRect();cd.style.left=Math.max(10,Math.min(r.width-10,e.clientX-r.left))+'px';cd.style.top=Math.max(10,Math.min(r.height-10,e.clientY-r.top))+'px';cd.style.borderColor=S.cursorColor;};cp.addEventListener('pointerdown',e=>{cp.setPointerCapture(e.pointerId);mc(e);});cp.addEventListener('pointermove',e=>{if(e.buttons)mc(e);});}
+    document.querySelectorAll('.cat-btn').forEach(b=>b.onclick=()=>{curCat=b.dataset.cat;document.querySelectorAll('.cat-btn').forEach(x=>x.classList.toggle('on',x===b));renderIcons();});
+    const is=document.getElementById('iconSearch');if(is)is.oninput=renderIcons;
+    document.querySelectorAll('.dock-btn').forEach(b=>b.onclick=()=>{document.querySelectorAll('.dock-btn').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id==='view-'+b.dataset.tab));window.scrollTo({top:0,behavior:'instant'});});
+    ['A','B'].forEach(bt=>{const bx=document.getElementById('btnStudio'+bt);if(!bx)return;let h='';for(let i=1;i<=10;i++)h+=`<div class="dev-row"><span class="sub">${i}×${bt}</span><input class="inp" style="max-width:65%" value="${esc((bt==='A'?S.tapsA:S.tapsB)[i]||'')}" placeholder="UART" onchange="CHAOS.taps${bt}[${i}]=this.value;saveChaos()"></div>`;bx.innerHTML=h;});
+    setInterval(()=>{const d=new Date();let h=d.getHours(),ap=h>=12?'PM':'AM';if(S.clk12)h=h%12||12;const hh=String(h).padStart(2,'0'),mm=String(d.getMinutes()).padStart(2,'0');const ht=document.getElementById('heroTime'),hd=document.getElementById('heroDate');if(ht)ht.textContent=`${hh}:${mm}${S.clk12?' '+ap:''}`;if(hd)hd.textContent=d.toLocaleDateString(undefined,{weekday:'short',day:'2-digit',month:'short'}).toUpperCase();if(S.clkAuto&&d.getSeconds()===0)sendCmd(`G:${hh}:${mm}`);if(S.live2s&&d.getSeconds()%2===0)sendCmd('S');const nh=[...document.querySelectorAll('button,div')].some(el=>!el.classList.contains('hub-fab')&&!el.closest('#modalsRoot,.dock,.app')&&el.children.length<=2&&/^(\s*●?\s*)?HUB\s*$/i.test(el.textContent)&&getComputedStyle(el).position==='fixed');document.body.classList.toggle('has-native-hub',nh);},1000);
+    setInterval(()=>{if(S.sonar){sendCmd('K');playBeep(1100,45);}},500);
+    renderIcons();renderDrawPad(false);refreshAllUI();startLedEngine();hookNativeRx();setTimeout(hookNativeRx,600);setTimeout(hookNativeRx,2200);
+    if(S.splashOn){const sp=document.getElementById('splashOverlay');if(sp){sp.classList.add('open');setTimeout(()=>sp.classList.remove('open'),Math.min(4000,S.splashMs||1800));}}
+  };
+})();
+</script>
+<script src="cap-ble.js"></script>
+<script>window.addEventListener('DOMContentLoaded',()=>{initChaosApp();if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});});</script>
+</body>
+</html>
+  </div>`;
+(function(){
+  const S=window.CHAOS;
+  const chk=(k,l)=>`<div class="dev-row"><span>${l}</span><button class="sw${S[k]?' on':''}" onclick="CHAOS['${k}']=!CHAOS['${k}'];this.classList.toggle('on',CHAOS['${k}']);saveChaos()"><i></i></button></div>`;
+  const fld=(k,l,t='text')=>`<div><div class="sub">${l}</div><input type="${t}" class="inp mt6" value="${esc(S[k]??'')}" onchange="CHAOS['${k}']=this.type==='number'?+this.value:this.value;saveChaos();applyVisuals()"></div>`;
+  window.applyDevAll=()=>{S.customCss=document.getElementById('devCss').value;S.customJs=document.getElementById('devJs').value;saveChaos();applyVisuals();if(S.customJs.trim()){try{new Function(S.customJs)();}catch(e){logUart('JS ERR',e.message);}}if(window.CapBle&&CapBle.applyConfig)CapBle.applyConfig(S);logUart('SYS','Dev config applied');playBeep(960,60);};
+  window.copyDevJson=()=>{navigator.clipboard?.writeText(JSON.stringify(S,null,2));logUart('SYS','JSON copied');playBeep(820,50);};
+  window.resetDevAll=()=>{localStorage.removeItem('CHAOS_V13_7_CFG');location.reload();};
+  window.callNative=(fn,l)=>{try{if(window.AndroidBridge&&typeof AndroidBridge[fn]==='function')AndroidBridge[fn]();else if(window.CapBle&&typeof CapBle[fn]==='function')CapBle[fn]();logUart('HUB',l||fn);playBeep(860,45);}catch(e){logUart('ERR',e.message);}};
+
+  document.getElementById('view-manual').insertAdjacentHTML('beforeend',`
+    <div class="card neu">
+      <div class="between"><div><div class="lbl">LIVE OVERRIDE ENGINE · V13.7</div><b>Developer Portal</b></div><button class="btn sm primary" onclick="resetDevAll()">Reset All</button></div>
+      <div class="lbl mt10">REMOTE MODES, VIDEO &amp; CURSORS</div>
+      <div class="grid4 mt6"><button class="btn sm rem-btn" data-rem="off" onclick="const w=CHAOS.remMode==='mouse';CHAOS.remMode='off';sendCmd('RM:0');refreshAllUI();if(w)playCatExit()">Off</button><button class="btn sm rem-btn" data-rem="media" onclick="CHAOS.remMode='media';sendCmd('RM:1');refreshAllUI()">Media</button><button class="btn sm rem-btn" data-rem="scroll" onclick="CHAOS.remMode='scroll';sendCmd('RM:2');refreshAllUI()">Scroll</button><button class="btn sm rem-btn" data-rem="mouse" onclick="CHAOS.remMode='mouse';sendCmd('RM:3');refreshAllUI()">Air Mouse</button></div>
+      <div class="grid3 mt6"><button class="btn sm cam-btn" data-cam="F" onclick="CHAOS.cam='F';saveChaos();refreshAllUI()">Front [F]</button><button class="btn sm cam-btn" data-cam="B" onclick="CHAOS.cam='B';saveChaos();refreshAllUI()">Back [B]</button><button class="btn sm primary" onclick="setVideoRec(!CHAOS.videoRec)">Start Video</button></div>
+      <div class="grid2 mt8"><div><div class="sub">Cursor (5 Types)</div><select class="inp mt6" onchange="CHAOS.cursorType=this.value;saveChaos()"><option value="1">1. Neon Dot</option><option value="2">2. Crosshair</option><option value="3" selected>3. Round Halo</option><option value="4">4. Arrow</option><option value="5">5. Pulse Ring</option></select></div><div><div class="sub">Cursor Glow Color</div><input type="color" class="inp mt6" style="height:36px;padding:3px" value="${S.cursorColor}" onchange="CHAOS.cursorColor=this.value;saveChaos()"></div></div>
+      <div id="cursorPad" class="cursor-pad"><span class="sub">DRAG TO TEST 120HZ CURSOR</span><i id="cursorDot" class="cursor-dot" style="left:50%;top:50%"></i></div>
+      <div class="sl-wrap"><div class="sl-head"><span>Air Mouse Speed</span><span id="outSpd" class="mono">${S.speed}</span></div><div id="sl-speed" class="cap-track" data-min="1" data-max="10" data-out="outSpd"><div class="cap-fill"><i class="cap-knob"></i></div></div></div>
+      <div class="sl-wrap"><div class="sl-head"><span>Smoothness</span><span id="outSm" class="mono">${S.smooth}</span></div><div id="sl-smooth" class="cap-track" data-min="1" data-max="10" data-out="outSm"><div class="cap-fill"><i class="cap-knob"></i></div></div></div>
+      <div class="sl-wrap"><div class="sl-head"><span>Remote Latency</span><span id="outLat" class="mono">${S.latency}ms</span></div><div id="sl-lat" class="cap-track" data-min="0" data-max="400" data-out="outLat" data-unit="ms"><div class="cap-fill"><i class="cap-knob"></i></div></div></div>
+      <div class="grid2 mt8"><div><div class="sub">Scroll 4×B Pause</div><select class="inp mt6" onchange="CHAOS.scrollPause=this.value;saveChaos()"><option value="center">Center Tap</option><option value="media">Media Key</option></select></div>${fld('scrollPx','Scroll Swipe (px)','number')}${fld('saveX','Save Reel X%','number')}${fld('saveY','Save Reel Y%','number')}</div>
+      <div class="between mt10"><span class="lbl">BUTTON STUDIO (1–10 TAPS)</span><button class="btn sm" onclick="CHAOS.tapsA={};CHAOS.tapsB={};saveChaos();location.reload()">Reset</button></div>
+      <div class="grid2 mt6">${fld('multiTap','Multi-Tap (ms)','number')}${fld('abDouble','A+B Double (ms)','number')}${fld('holdATime','Hold A (ms)','number')}${fld('holdBTime','Hold B (ms)','number')}${fld('holdABTime','Hold A+B (ms)','number')}<div><div class="sub">Hold A+B</div><select class="inp mt6" onchange="CHAOS.holdABAct=this.value;saveChaos()"><option value="vid">Video Unlimited</option><option value="disarm">Disarm</option></select></div></div>
+      <details class="acc-box neu-in"><summary>▸ Button A Taps (1×A–10×A)</summary><div id="btnStudioA" class="mt6"></div></details>
+      <details class="acc-box neu-in"><summary>▸ Button B Taps (1×B–10×B)</summary><div id="btnStudioB" class="mt6"></div></details>
+      <details class="acc-box neu-in"><summary>▸ 4 Extra Modes (UART)</summary><div class="grid2 mt6">${[0,1,2,3].map(i=>`<input class="inp" value="${esc(S.extraModes[i]||'')}" placeholder="Mode ${i+1} UART" onchange="CHAOS.extraModes[${i}]=this.value;saveChaos()">`).join('')}</div></details>
+      <button class="btn primary full mt8" onclick="saveChaos();sendCmd('SYNC:BTN');playBeep(900,55)">Save &amp; Sync Button Studio</button>
+      <div class="lbl mt10">DISPLAY, BT &amp; TRIGGERS</div>
+      ${chk('fullScreen','Full-Screen Edge-to-Edge')}${chk('splashOn','Entry Splash')}${chk('preScan','BLE Pre-Scan')}${chk('nativeRec','Native Auto-Reconnect')}
+      ${chk('t2A','2×A Lock Screen')}${chk('t3A','3×A Silent Toggle')}${chk('t5A','5×A DND Toggle')}${chk('t4Shot','4×A Pic 1: Screenshot')}${chk('t4F','4×A Pic 2: Front [F]')}${chk('t4B','4×A Pic 3: Back [B]')}${chk('tStamp','Date/Time Stamp')}
+      <div class="grid2 mt6">${fld('title','Header Title')}${fld('owner','Owner Name')}${fld('hbSec','Heartbeat (s)','number')}${fld('wdSec','Watchdog (s)','number')}</div>
+      <div class="row mt8"><input id="devUartInp" class="inp" placeholder="P:1, D:0, G:HI, S"><button class="btn primary" onclick="sendCmd(document.getElementById('devUartInp').value)">Send</button></div>
+      <div id="devUartLog" class="term-box mono mt6">[SYS] V13.7 Bridge ready</div>
+      <div class="sub mt8">Custom CSS</div><textarea id="devCss" class="inp mt6">${esc(S.customCss||'')}</textarea>
+      <div class="sub mt8">Custom JS</div><textarea id="devJs" class="inp mt6">${esc(S.customJs||'')}</textarea>
+      <button class="btn primary full mt8" onclick="applyDevAll()">Save &amp; Apply All</button>
+      <div class="grid2 mt8"><button class="btn sm" onclick="copyDevJson()">Copy JSON</button><button class="btn sm" onclick="resetDevAll()">Reset Default</button></div>
+    </div>
+    <div class="card neu">
+      <div class="between"><span class="lbl">RAW UART TERMINAL</span><button class="btn sm" onclick="document.getElementById('termLog').innerHTML=''">Clear</button></div>
+      <div id="termLog" class="term-box mono mt8">[SYS] CHAOS PROMISE V13.7 Ready</div>
+      <div class="row mt8"><input id="uartInp" class="inp" placeholder="UART cmd (S,K,M:0,P:1)..."><button class="btn primary" onclick="const i=document.getElementById('uartInp');sendCmd(i.value);i.value=''">Send</button></div>
+      <div class="row mt8" style="flex-wrap:wrap">${[['S','S'],['K','K'],['A:0','Cycle'],['T:1','Temp'],['P:1','Siren'],['P:0','Mute'],['X','Disarm']].map(([c,l])=>`<button class="btn sm" onclick="${c==='X'?'disarmAll()':`sendCmd('${c}')`}">${l}</button>`).join('')}</div>
+    </div>
+  `);
+  document.getElementById('modalsRoot').innerHTML=`
+    <div id="hubModal" class="modal-bg" onclick="if(event.target===this)this.classList.remove('open')"><div class="modal-sheet neu">
+      <div class="between"><b>CHAOS PROMISE · V13.7</b><button class="btn sm" onclick="document.getElementById('hubModal').classList.remove('open')">Done</button></div>
+      <div id="hubEngStat" class="neu-in sub mt8" style="border-radius:14px;padding:8px 10px">Native Engine: Ready</div>
+      <div id="hubModeStat" class="neu-in sub mt6" style="border-radius:14px;padding:8px 10px">Mode: OFF · Vid: FRONT [F]</div>
+      <div class="mt6">${chk('hubAlerts','Alerts Master')}${chk('hubCalls','Incoming Calls')}${chk('hubWa','WhatsApp & SMS')}${chk('hubMaps','Maps Arrows')}${chk('hubBatt','Battery 100%/15%')}${chk('hubPocket','Pocket Remote')}${chk('hubFast','Fast Reconnect')}</div>
+      <div style="display:flex;flex-direction:column;gap:7px" class="mt8">
+        <button class="btn primary full" onclick="toggleConnect()">Connect / Disconnect micro:bit</button>
+        <button class="btn full" onclick="callNative('grantAllPermissions','Grant Permissions')">Grant All Permissions</button>
+        <button class="btn full" onclick="callNative('requestOverlay','Overlay Access')">Allow Popup Over Apps</button>
+        <button class="btn full" onclick="callNative('requestNotifAccess','Notif Access')">Enable Notification Access</button>
+      </div>
+      <div class="grid2 mt8">
+        <button class="btn sm" onclick="callNative('requestDnd','DND Access')">DND Access</button><button class="btn sm" onclick="callNative('requestAccessibility','Lock Access')">Accessibility</button>
+        <button class="btn sm" onclick="callNative('openAppSettings','Settings')">App Settings</button><button class="btn sm" onclick="callNative('openLastSeenMap','Map')">Last Seen Map</button>
+        <button class="btn sm primary" onclick="disarmAll();setVideoRec(false)">Stop Alarm / Rec</button><button class="btn sm" onclick="callNative('forgetDevice','Forget');toggleConnect()">Forget Board</button>
+      </div>
+    </div></div>
+    <div id="alarmModal" class="modal-bg"><div class="modal-sheet neu" style="text-align:center"><div class="core-pad neu-in" style="margin:0 auto 10px"><div class="core-inner neu"><i class="core-dot"></i></div></div><b id="alarmTitle" style="font-size:1.15em">SECURITY ALERT</b><div id="alarmSub" class="sub mt6">Micro:bit V2 alert active</div><button class="btn primary full mt10" onclick="disarmAll()">DISARM &amp; STOP SIREN</button></div></div>
+    <div id="splashOverlay" class="overlay-full"><div class="core-pad neu"><div class="core-inner neu-in"><i class="core-dot"></i></div></div><b style="font-size:1.3em;letter-spacing:.12em">CHAOS PROMISE</b><div class="sub">V13.7 · OM PRAKASH SAHOO</div></div>
+    <div id="catOverlay" class="overlay-full" style="background:#0d0f12;color:#b8ff2c"><div style="font-size:1.4em;font-weight:800">AIR MOUSE EXITED</div><div class="sub" style="color:#8da36a">Returning to Normal Mode</div></div>`;
+})();
